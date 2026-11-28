@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T13:08:58Z",
+  "generated_at": "2026-11-28T20:59:08Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,13 +26,13 @@
     },
     {
       "source": "GDELT",
-      "ok": false,
-      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
+      "ok": true,
+      "count": 15
     },
     {
       "source": "한국은행 ECOS",
-      "ok": true,
-      "count": 2
+      "ok": false,
+      "reason": "RuntimeError: ECOS 전체 실패 — 722Y001: URLError: <urlopen error timed out> / 731Y001: URLError: <urlopen error timed out>"
     },
     {
       "source": "한국투자증권",
@@ -182,6 +182,24 @@
         "alert_threshold": 3.0,
         "indicator": "wti"
       }
+    },
+    {
+      "id": "news-461a9691ffcb",
+      "title": "Iran War Day 274 : U . S ., Iran Trade Tanker Strikes",
+      "url": "https://www.theamericanconservative.com/iran-war-day-274-u-s-iran-trade-tanker-strikes/",
+      "source": "theamericanconservative.com",
+      "source_type": "news",
+      "published_at": "2026-11-28T20:30:00Z",
+      "categories": [
+        "oil",
+        "geopolitics"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
     },
     {
       "id": "news-70b2b7ab8118",
@@ -456,17 +474,237 @@
       "change_condition": null
     },
     {
-      "id": "news-488c4f06a49c",
-      "title": "AI rout continues as market exuberance fades over Huang Nvidia return",
-      "url": "https://www.dailylocal.com/2026/11/25/ai-nvidia-wall-street/",
-      "source": "dailylocal.com",
+      "id": "news-479c95c6a2a2",
+      "title": "Το νέο ενεργειακό στοίχημα της Ευρώπης : Επάρκεια καυσίμων για πολίτες και στρατούς σε περίπτωση μακράς κρίσης",
+      "url": "https://www.protothema.gr/economy/article/1918636/to-neo-energeiako-stoihima-tis-europis-eparkeia-kausimon-gia-polites-kai-stratous-se-periptosi-paratetamenis-krisis/",
+      "source": "protothema.gr",
       "source_type": "news",
-      "published_at": "2026-11-25T14:15:00Z",
+      "published_at": "2026-11-28T20:30:00Z",
       "categories": [
-        "rates",
-        "semis"
+        "oil"
       ],
-      "importance": 4,
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-9e7d77fa689c",
+      "title": "Der FuW - Morgen - Report vom 28 . November 2026 : Was Sie zum Schluss der Börsenwoche wissen müssen",
+      "url": "https://www.fuw.ch/der-fuw-morgen-report-vom-28-november-2026-was-sie-zum-schluss-der-boersenwoche-wissen-muessen-839673079849",
+      "source": "fuw.ch",
+      "source_type": "news",
+      "published_at": "2026-11-28T20:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-91206f035d35",
+      "title": "سنتكوم تفند ادعاءات إيرانية باستهداف الحاملة",
+      "url": "https://www.alanba.com.kw/1387010/",
+      "source": "alanba.com.kw",
+      "source_type": "news",
+      "published_at": "2026-11-28T20:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-83c5d4c2b3af",
+      "title": "Удари по нафтових об  єктах Росії - станції Самара , Нурліно та Новошахтинський НПЗ",
+      "url": "https://zn.ua/ukr/war/henshtab-povidomiv-pro-urazhennja-stantsij-samara-j-nurlino-ta-novoshakhtinskoho-npz.html",
+      "source": "zn.ua",
+      "source_type": "news",
+      "published_at": "2026-11-28T20:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-887f55374def",
+      "title": "Russia and Ukraine strike energy infrastructure , as attacks kill 10 - Grenada Chronicle – Daily Grenada And Caribbean News",
+      "url": "https://grenadachronicle.com/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10/",
+      "source": "grenadachronicle.com",
+      "source_type": "news",
+      "published_at": "2026-11-28T20:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-092515b81892",
+      "title": "Kiújult a konfliktus Argentína és az Egyesült Királyság között : megérkezett a kemény üzenet",
+      "url": "https://www.portfolio.hu/global/20261128/kiujult-a-konfliktus-argentina-es-az-egyesult-kiralysag-kozott-megerkezett-a-kemeny-uzenet-879902",
+      "source": "portfolio.hu",
+      "source_type": "news",
+      "published_at": "2026-11-28T20:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1dd7887e8c46",
+      "title": "La OPEP+ se reúne este domingo para acordar su oferta petrolera en 2027",
+      "url": "https://ultimasnoticias.com.ve/economia/petroleo/la-opep-se-reune-este-domingo-para-acordar-su-oferta-petrolera-en-2027/",
+      "source": "ultimasnoticias.com.ve",
+      "source_type": "news",
+      "published_at": "2026-11-28T20:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7f18ffc993d2",
+      "title": "Prospera Energy Provides Update on Environmental Progress",
+      "url": "https://www.cantechletter.com/newswires/prospera-energy-provides-update-on-environmental-progress/",
+      "source": "cantechletter.com",
+      "source_type": "news",
+      "published_at": "2026-11-28T19:45:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-d57102da4c3d",
+      "title": "США спростували заяву Ірану щодо  відбитих  танкерів",
+      "url": "https://news.bigmir.net/ua/world/10473798-ssha-sprostuvali-zayavu-iranu-schodo-vidbitikh-tankeriv",
+      "source": "news.bigmir.net",
+      "source_type": "news",
+      "published_at": "2026-11-28T19:45:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-04313cc77be4",
+      "title": "OPEP+ se reúne este domingo para fijar cuotas de producción petrolera para 2027",
+      "url": "https://avn.info.ve/opep-se-reune-este-domingo-para-fijar-cuotas-de-produccion-petrolera-para-2027/",
+      "source": "avn.info.ve",
+      "source_type": "news",
+      "published_at": "2026-11-28T19:45:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-2ad53084f6ed",
+      "title": "汽柴油連11週不調價 平史上最長不變紀錄",
+      "url": "https://n.yam.com/Article/20261129740079",
+      "source": "n.yam.com",
+      "source_type": "news",
+      "published_at": "2026-11-28T19:45:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-8ea6ad946db0",
+      "title": "Sahyadri Successfully Concludes Third International Conference COSMIC - 2026 with Valedictory Ceremony",
+      "url": "https://www.mangalorean.com/sahyadri-successfully-concludes-third-international-conference-cosmic-2026-with-valedictory-ceremony/",
+      "source": "mangalorean.com",
+      "source_type": "news",
+      "published_at": "2026-11-28T19:45:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-c96f0e550028",
+      "title": "Gérard Depardieu will stand trial on an alleged rape charge after losing an appeal - 29 - Nov - 2026",
+      "url": "https://home.nzcity.co.nz/news/article.aspx?id=458830&fm=psp,tst",
+      "source": "home.nzcity.co.nz",
+      "source_type": "news",
+      "published_at": "2026-11-28T19:45:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-cb9732a37636",
+      "title": "The Gods Do Not Vote , Nigerians Do : Will History Repeat Itself ? Is Tinubu Facing the Same Political Storm That Swept Away Goodluck Jonathan in 2015 ? - By Daniel Nduka Okonkwo",
+      "url": "https://www.opinionnigeria.com/the-gods-do-not-vote-nigerians-do-will-history-repeat-itself-is-tinubu-facing-the-same-political-storm-that-swept-away-goodluck-jonathan-in-2015-by-daniel-nduka-okonkwo/",
+      "source": "opinionnigeria.com",
+      "source_type": "news",
+      "published_at": "2026-11-28T19:45:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -533,244 +771,6 @@
       "published_at": "2026-11-28T02:30:00Z",
       "categories": [
         "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d6e147cf3be1",
-      "title": "Elecciones en Taiwán : entre la distancia con China y el futuro de la energía nuclear",
-      "url": "https://www.ambito.com/mundo/elecciones-taiwan-la-distancia-china-y-el-futuro-la-energia-nuclear-n6350276",
-      "source": "ambito.com",
-      "source_type": "news",
-      "published_at": "2026-11-28T02:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-48ebd74457ed",
-      "title": "Black Friday shoppers undeterred by inflation and bad weather",
-      "url": "https://www.2news.com/news/national/black-friday-shoppers-undeterred-by-inflation-and-bad-weather/article_f823aad6-a6c4-558d-b2be-eaa391666b55.html",
-      "source": "2news.com",
-      "source_type": "news",
-      "published_at": "2026-11-28T02:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-8a0957e8c18c",
-      "title": "Reinfo bajo cuestionamiento : demandantes alertan que las sucesivas ampliaciones favorecen la minería ilegal y agravan los daños ambientales",
-      "url": "https://inforegion.pe/reinfo-bajo-cuestionamiento-demandantes-alertan-que-las-sucesivas-ampliaciones-favorecen-la-mineria-ilegal-y-agravan-los-danos-ambientales/",
-      "source": "inforegion.pe",
-      "source_type": "news",
-      "published_at": "2026-11-28T02:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-6f16143707ca",
-      "title": "Iran issues new threats as war stalemate drags on",
-      "url": "https://foxreno.com/news/nation-world/iran-issues-new-threats-as-war-stalemate-drags-on",
-      "source": "foxreno.com",
-      "source_type": "news",
-      "published_at": "2026-11-28T02:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-ecfd03107a35",
-      "title": "Les oligarques de la tech ( volet 2 ), Trump et Musk super stars !",
-      "url": "https://mondafrique.com/decryptage/les-oligarques-de-la-tech-volet-2-trump-super-star-mais-instrumentalise/",
-      "source": "mondafrique.com",
-      "source_type": "news",
-      "published_at": "2026-11-28T02:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-e37f693c684e",
-      "title": "Brasileiro cai em golpe de R$ 500 mil para lutar na Rússia - 27 / 11 / 2026 - Mundo",
-      "url": "https://www1.folha.uol.com.br/mundo/2026/11/com-ofertas-de-ate-r-500-mil-brasileiros-relatam-como-cairam-em-golpe-para-lutar-pela-russia.shtml",
-      "source": "folha.uol.com.br",
-      "source_type": "news",
-      "published_at": "2026-11-28T02:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-02aa57c08453",
-      "title": "DeepSeek给智能装上了电表 - 钛媒体官方网站",
-      "url": "https://www.tmtpost.com/8220986.html",
-      "source": "tmtpost.com",
-      "source_type": "news",
-      "published_at": "2026-11-28T02:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-caba2631efd4",
-      "title": "JLR prépare un Defender électrique pour 2027 - L  Écho de Maskinongé",
-      "url": "https://www.lechodemaskinonge.com/actualites-automobile/jlr-prepare-un-defender-electrique-pour-2027/",
-      "source": "lechodemaskinonge.com",
-      "source_type": "news",
-      "published_at": "2026-11-28T02:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-59f2b30618fc",
-      "title": "Pese a los tarifazos los subsidios a las eléctricas aumentaron más de 160 mil millones",
-      "url": "https://www.lapoliticaonline.com:443/energia/la-reforma-electrica-de-milei-les-dejo-usd-391-millones-extra-a-las-generadoras-y-disparo-un-61-los-subsidios/",
-      "source": "lapoliticaonline.com",
-      "source_type": "news",
-      "published_at": "2026-11-28T02:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-bfbe69d9b167",
-      "title": "住9500平大院 ， 给欧豪下跪 ， 儿子是男版谷爱凌 ， 她才是名门千金",
-      "url": "https://www.163.com/dy/article/LCO0PMVH05564YMQ.html",
-      "source": "163.com",
-      "source_type": "news",
-      "published_at": "2026-11-28T02:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-13c46ad1755c",
-      "title": "DeepSeek给智能装上了电表",
-      "url": "https://www.163.com/dy/article/LCQIQF7005118O92.html",
-      "source": "163.com",
-      "source_type": "news",
-      "published_at": "2026-11-28T02:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-76118dba434f",
-      "title": "Bitcoin Rises 1 . 63 % to US$61 , 482 as Stocks Rally",
-      "url": "https://www.riotimesonline.com/crypto-markets-bitcoin-majors-friday-november-27-2026/",
-      "source": "riotimesonline.com",
-      "source_type": "news",
-      "published_at": "2026-11-28T01:45:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-2148ad03522e",
-      "title": "International Business : Global markets rally as end of bruising month approaches",
-      "url": "https://www.gdnonline.com:443/Details/1414181",
-      "source": "gdnonline.com",
-      "source_type": "news",
-      "published_at": "2026-11-28T01:45:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-3d3c634bea8e",
-      "title": "President Trump floats 10 percent credit card interest rate cap",
-      "url": "https://www.wsfa.com/2026/11/27/president-trump-floats-10-percent-credit-card-interest-rate-cap/",
-      "source": "wsfa.com",
-      "source_type": "news",
-      "published_at": "2026-11-28T01:45:00Z",
-      "categories": [
-        "rates"
       ],
       "importance": 3,
       "facts": null,
