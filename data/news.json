@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T10:33:28Z",
+  "generated_at": "2026-11-29T19:21:27Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 15
+      "count": 30
     },
     {
       "source": "한국은행 ECOS",
@@ -184,6 +184,60 @@
       }
     },
     {
+      "id": "news-758926359617",
+      "title": "Iran currency hits another record low , and other Mideast news",
+      "url": "http://www.thegazette.com/news/national/irans-currency-hits-another-record-low-and-other-mideast-news/article_9eedc548-7245-5bfc-99fb-e09f3d3bcfa8.html",
+      "source": "thegazette.com",
+      "source_type": "news",
+      "published_at": "2026-11-29T18:45:00Z",
+      "categories": [
+        "geopolitics",
+        "fx"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-bcb98a28e839",
+      "title": "粮食ETF华泰柏瑞 : 华泰柏瑞国证粮食产业交易型开放式指数证券投资基金招募说明书 - CFi . CN 中财网",
+      "url": "http://www.cfi.net.cn/p20261129001264.html",
+      "source": "cfi.net.cn",
+      "source_type": "news",
+      "published_at": "2026-11-29T16:30:00Z",
+      "categories": [
+        "rates",
+        "etf"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-578e8ec43572",
+      "title": "Dollar Holds Firm : Can the Stock Market Rebound Last ?",
+      "url": "https://www.dailyforex.com/forex-technical-analysis/2026/11/30th-to-4th-december-weekly-pairs-in-focus/252280",
+      "source": "dailyforex.com",
+      "source_type": "news",
+      "published_at": "2026-11-29T16:15:00Z",
+      "categories": [
+        "rates",
+        "fx"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
       "id": "news-2e886eebaa45",
       "title": "UAE Residents : Latest Updates on US - Iran Tensions , Saudi Missile Interception , and Flight Disruptions",
       "url": "https://gulfnews.com/world/mena/uae-residents-updates-us-iran-tensions-pakistan-deploys-troops-to-saudi-arabia-and-flight-cancellations-1.500764862",
@@ -329,17 +383,16 @@
       "change_condition": null
     },
     {
-      "id": "news-ea94671b02d7",
-      "title": "한은 긴축 고삐 더 죈다 … 기준금리 3 . 25 % 로 인상",
-      "url": "https://www.busan.com/view/busan/view.php?code=2026112618091898775",
-      "source": "busan.com",
+      "id": "news-fdb0e2727d38",
+      "title": "银价回撤近七成 ， 幅度近黄金两倍 ， 为何超跌 ？ _ 东方财富网",
+      "url": "https://finance.eastmoney.com/a/202611293942544812.html",
+      "source": "finance.eastmoney.com",
       "source_type": "news",
-      "published_at": "2026-11-26T12:45:00Z",
+      "published_at": "2026-11-29T18:45:00Z",
       "categories": [
-        "fx",
         "rates"
       ],
-      "importance": 4,
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -347,32 +400,14 @@
       "change_condition": null
     },
     {
-      "id": "news-141e12fcc553",
-      "title": "Άνοδος στις ευρωπαϊκές αγορές , με ώθηση από τράπεζες και τεχνολογία - Στο +1 , 7 % ο DAX , στα 91 δολ . το Brent",
-      "url": "https://www.bankingnews.gr/diethni/articles/913345/anodos-stis-evropaikes-agores-me-othisi-apo-trapezes-kai-texnologia-sto-1-8-o-dax-sta-90-dol-to-brent%20title=",
-      "source": "bankingnews.gr",
+      "id": "news-ee1b31634641",
+      "title": "中信建投 ： 国常会  托市 ， 意味着什么 ？ _ 东方财富网",
+      "url": "https://finance.eastmoney.com/a/202611293942539686.html",
+      "source": "finance.eastmoney.com",
       "source_type": "news",
-      "published_at": "2026-11-26T12:45:00Z",
+      "published_at": "2026-11-29T18:45:00Z",
       "categories": [
-        "rates",
-        "oil"
-      ],
-      "importance": 4,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-6d97ba7279e4",
-      "title": "Alertă maritimă în Marea Neagră : Tancul petrolier KAIROS eșuat pe stânci în apropiere de Sozopol",
-      "url": "https://www.radioconstanta.ro/2026/11/29/alerta-maritima-in-marea-neagra-tancul-petrolier-kairos-esuat-pe-stanci-in-apropiere-de-sozopol/",
-      "source": "radioconstanta.ro",
-      "source_type": "news",
-      "published_at": "2026-11-29T09:45:00Z",
-      "categories": [
-        "oil"
+        "rates"
       ],
       "importance": 3,
       "facts": null,
@@ -382,14 +417,14 @@
       "change_condition": null
     },
     {
-      "id": "news-2e6276d76934",
-      "title": "بعد توقف دام شهرين .. أمريكا تستأنف استيراد النفط العراقي",
-      "url": "https://www.shorouknews.com/news/view.aspx?cdate=29112026&id=0257cb8e-f47e-4222-8344-bff61092480b",
-      "source": "shorouknews.com",
+      "id": "news-d25f0b27979b",
+      "title": "Trump tariffs threaten India again : The tough choice between trade and politics",
+      "url": "https://economictimes.indiatimes.com/opinion/et-commentary/trump-tariffs-threaten-india-again-the-tough-choice-between-trade-and-politics/articleshow/136272950.cms",
+      "source": "economictimes.indiatimes.com",
       "source_type": "news",
-      "published_at": "2026-11-29T09:45:00Z",
+      "published_at": "2026-11-29T18:45:00Z",
       "categories": [
-        "oil"
+        "geopolitics"
       ],
       "importance": 3,
       "facts": null,
@@ -399,14 +434,14 @@
       "change_condition": null
     },
     {
-      "id": "news-6ab018405bd2",
-      "title": "Russlands Diesel - Exporte brechen ein – Putins Deal mit Trump stockt",
-      "url": "http://www.wa.de/wirtschaft/russlands-diesel-exporte-brechen-ein-putins-deal-mit-trump-stockt-zr-94613092.html",
-      "source": "wa.de",
+      "id": "news-7637ff19b64e",
+      "title": "川普的  仇友亲敌  是国际政治博弈的大棋 - 云易发表于 时事述评 - 论坛",
+      "url": "https://bbs.wenxuecity.com/currentevent/4112557.html",
+      "source": "bbs.wenxuecity.com",
       "source_type": "news",
-      "published_at": "2026-11-29T09:45:00Z",
+      "published_at": "2026-11-29T18:45:00Z",
       "categories": [
-        "oil"
+        "geopolitics"
       ],
       "importance": 3,
       "facts": null,
@@ -416,14 +451,14 @@
       "change_condition": null
     },
     {
-      "id": "news-a83496595023",
-      "title": "Україна знайшла слабкі місця в ППО Росії та змушує Москву платити за війну – ISW",
-      "url": "https://war.obozrevatel.com/ukr/section-war/news-ukrayina-znayshla-shparyny-v-rosiyskiy-ppo-i-zmushuye-rf-platyty-za-viynu-isw-29-11-2026.html",
-      "source": "war.obozrevatel.com",
+      "id": "news-f03a213a6c3b",
+      "title": "[ 사설 ] 與野 허구한 날 계파충돌 … 국민 안중에 있긴 한가",
+      "url": "https://www.segye.com:443/newsView/20261129508990",
+      "source": "segye.com",
       "source_type": "news",
-      "published_at": "2026-11-29T09:45:00Z",
+      "published_at": "2026-11-29T18:45:00Z",
       "categories": [
-        "oil"
+        "geopolitics"
       ],
       "importance": 3,
       "facts": null,
@@ -433,133 +468,14 @@
       "change_condition": null
     },
     {
-      "id": "news-07cd61f7927b",
-      "title": "最大回撤40 %， 黄金何去何从 ？ 最新解读",
-      "url": "https://finance.ifeng.com/c/8yRuMRfseXJ",
-      "source": "finance.ifeng.com",
-      "source_type": "news",
-      "published_at": "2026-11-29T09:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1f9c85d92572",
-      "title": "আজ বৈঠকে বসছে ওপেক প্লাস : Daily Naya Diganta ( দৈনিক নয়া দিগন্ত )",
-      "url": "https://www.dailynayadiganta.com/post/international/1073838",
-      "source": "dailynayadiganta.com",
-      "source_type": "news",
-      "published_at": "2026-11-29T09:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-95c90bffc3f5",
-      "title": "Üzent a jegybank , erősödött a forint – de újabb próbatétel jön",
-      "url": "https://www.blikk.hu/gazdasag/magyar-nemzeti-bank-uzent-megmozdult-a-piac-ujabb-probatetel-jon/5fp0d8t",
-      "source": "blikk.hu",
-      "source_type": "news",
-      "published_at": "2026-11-29T09:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-0f88e7b769f0",
-      "title": "Awami League activist killed in Bangladesh clashes amid two - day lockdown",
-      "url": "https://www.orissapost.com/awami-league-activist-killed-in-bangladesh-clashes-amid-two-day-lockdown/",
-      "source": "orissapost.com",
-      "source_type": "news",
-      "published_at": "2026-11-29T09:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-947d460e9f2b",
-      "title": "赤诚 ， 镌刻岁月 走近  七一勋章  获得者 （ 上 ）- 新华网",
-      "url": "https://www.news.cn/politics/20261129/c46eaeed55d14ca2bff492e8e4cfe167/c.html",
-      "source": "news.cn",
-      "source_type": "news",
-      "published_at": "2026-11-29T09:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-68e860db1d93",
-      "title": "Double - tap  attacks : How Iran is making Strait of Hormuz riskier for ships",
-      "url": "https://timesofindia.indiatimes.com/world/middle-east/double-tap-attacks-how-iran-is-making-strait-of-hormuz-riskier-for-ships/articleshow/136263248.cms",
-      "source": "timesofindia.indiatimes.com",
-      "source_type": "news",
-      "published_at": "2026-11-29T09:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-b1984de2e84d",
-      "title": "Nigeria , Poland Target $78 . 5bn Investment Projects as Oyedele Woos Polish Investors – THISDAYLIVE",
-      "url": "https://www.thisdaylive.com/2026/11/26/nigeria-poland-target-78-5bn-investment-projects-as-oyedele-woos-polish-investors/",
-      "source": "thisdaylive.com",
-      "source_type": "news",
-      "published_at": "2026-11-29T09:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1915a1ff045f",
-      "title": "Pétrole  : lArabie saoudite , la Russie et les 19 membres de lOpep + face au casse - tête des quotas de production pour 2027",
-      "url": "https://www.sudouest.fr:443/international/moyen-orient/petrole-l-arabie-saoudite-la-russie-et-les-19-membres-de-l-opep-face-au-casse-tete-des-quotas-de-production-pour-2027-31715321.php",
+      "id": "news-c4dc016c6e81",
+      "title": "Il y a 100 000 euros à injecter dans cette auto  : à Bordeaux , Clément Brouzes fait le pari de restaurer un coupé Motobloc sorti de la grange",
+      "url": "https://www.sudouest.fr/economie/auto-moto/il-y-a-100-000-euros-a-injecter-dans-cette-auto-a-bordeaux-clement-brouzes-fait-le-pari-de-restaurer-un-coupe-motobloc-sorti-de-la-grange-31657386.php",
       "source": "sudouest.fr",
       "source_type": "news",
-      "published_at": "2026-11-29T09:45:00Z",
+      "published_at": "2026-11-29T18:45:00Z",
       "categories": [
-        "oil"
+        "geopolitics"
       ],
       "importance": 3,
       "facts": null,
@@ -569,14 +485,14 @@
       "change_condition": null
     },
     {
-      "id": "news-058f722a3463",
-      "title": "Il peso vero dei Paesi",
-      "url": "https://www.notiziegeopolitiche.net/il-peso-vero-dei-paesi/",
-      "source": "notiziegeopolitiche.net",
+      "id": "news-89305ec4a678",
+      "title": "Uber drivers are flocking to EVs amid high gas prices - Governor Wind Energy Coalition",
+      "url": "https://governorswindenergycoalition.org/uber-drivers-are-flocking-to-evs-amid-high-gas-prices/",
+      "source": "governorswindenergycoalition.org",
       "source_type": "news",
-      "published_at": "2026-11-29T09:45:00Z",
+      "published_at": "2026-11-29T18:45:00Z",
       "categories": [
-        "oil"
+        "geopolitics"
       ],
       "importance": 3,
       "facts": null,
@@ -586,14 +502,14 @@
       "change_condition": null
     },
     {
-      "id": "news-9658f398f778",
-      "title": "Index - Gazdaság - Üzent a Magyar Nemzeti Bank , azonnal megmozdult a piac , de most jöhet az újabb próbatétel",
-      "url": "https://index.hu/gazdasag/2026/11/29/forintarfolyam-forint-devizaarfolyam-devizapiac-karman-andras-tozsde-arfolyam/",
-      "source": "index.hu",
+      "id": "news-9c923c5c601a",
+      "title": "زنان مهاجر و پناه‌جو ؛ گریخته از جنگ و خشونت ، اما هنوز محروم از امنیت",
+      "url": "https://kar-online.com/122032/",
+      "source": "kar-online.com",
       "source_type": "news",
-      "published_at": "2026-11-29T09:30:00Z",
+      "published_at": "2026-11-29T18:45:00Z",
       "categories": [
-        "oil"
+        "geopolitics"
       ],
       "importance": 3,
       "facts": null,
@@ -603,12 +519,148 @@
       "change_condition": null
     },
     {
-      "id": "news-85fcfa8be853",
-      "title": "金價波動 兆豐投信 ： 短期利率壓力不改長多格局 | 金融要聞 | 產經",
-      "url": "https://udn.com/news/story/7239/9908679",
-      "source": "udn.com",
+      "id": "news-f6f8305030d5",
+      "title": "Jutarnji list - Najveći naftni kartel puca po šavovima",
+      "url": "https://www.jutarnji.hr/vijesti/svijet/najveci-naftni-kartel-puca-po-savovima-15770036",
+      "source": "jutarnji.hr",
       "source_type": "news",
-      "published_at": "2026-11-29T01:45:00Z",
+      "published_at": "2026-11-29T18:45:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-2e3918453a3f",
+      "title": "La OPEP+ mantendrá la oferta de petróleo en el arranque de 2027 por la elevada incertidumbre",
+      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/opep-mantendra-oferta-petroleo-arranque-2027-por-elevada-incertidumbre_7067264_0.html",
+      "source": "20minutos.es",
+      "source_type": "news",
+      "published_at": "2026-11-29T18:45:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-81819b040715",
+      "title": "What the Blue Wave Could Mean for California Economy",
+      "url": "https://sonomasun.com/2026/11/29/what-the-blue-wave-could-mean-for-californias-economy/",
+      "source": "sonomasun.com",
+      "source_type": "news",
+      "published_at": "2026-11-29T18:45:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-46224ce33c45",
+      "title": "Market Sell - Off : 3 Bargain Stocks Id Buy Before 2027",
+      "url": "https://www.aol.com/articles/market-sell-off-3-bargain-174702000.html",
+      "source": "aol.com",
+      "source_type": "news",
+      "published_at": "2026-11-29T18:45:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-5dc1c44edf29",
+      "title": "龙珠随笔 ： 四种力量的交互作用 - 龙珠雷达z发表于 几曾回首 - 论坛",
+      "url": "https://bbs.wenxuecity.com/memory/1954205.html",
+      "source": "bbs.wenxuecity.com",
+      "source_type": "news",
+      "published_at": "2026-11-29T18:45:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-eac4e8a76f7b",
+      "title": "पाकिस्तान में दवाओं का गंभीर संकट , 21 . 5 % घटा उत्पादन ; कैंसर , डायबिटीज और हृदय रोग के मरीज परेशान - severe medicine crisis in pakistan production drops by 21 5",
+      "url": "https://www.punjabkesari.in/international/news/severe-medicine-crisis-in-pakistan-production-drops-by-21-5-2404310",
+      "source": "punjabkesari.in",
+      "source_type": "news",
+      "published_at": "2026-11-29T18:45:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7c8d35dc0657",
+      "title": "Zastupnik AfD - a : Kraj EU je blizu , Balkan će biti srce nove Europe",
+      "url": "https://www.index.hr/vijesti/clanak/zastupnik-afda-kraj-eu-je-blizu-balkan-ce-biti-srce-nove-europe/2862477.aspx?index_tid=1238604&index_ref=naslovnica_vijesti_ostalo_d_1",
+      "source": "index.hr",
+      "source_type": "news",
+      "published_at": "2026-11-29T18:45:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-365a24544867",
+      "title": "Итоги торгов на Мосбирже с 23 по 27 ноября",
+      "url": "https://www.vedomosti.ru/investments/articles/2026/11/29/1416342-itogi-torgov",
+      "source": "vedomosti.ru",
+      "source_type": "news",
+      "published_at": "2026-11-29T18:45:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-6c18362d9279",
+      "title": "관람객 45 % 가 40 · 50대 … 62 % 는 1년 이내 투자할 계획",
+      "url": "https://biz.chosun.com/stock/stock_general/2026/11/30/GJSWIZRQHEZGEMBXMQ4DOOBWGE/",
+      "source": "biz.chosun.com",
+      "source_type": "news",
+      "published_at": "2026-11-29T18:30:00Z",
       "categories": [
         "rates"
       ],
@@ -620,12 +672,12 @@
       "change_condition": null
     },
     {
-      "id": "news-e897b7776d69",
-      "title": "下周重磅日程 ： 美非农 、 黄仁勋听证会 、 特斯拉股东大会 、 亚马逊与英伟达AI大会",
-      "url": "https://www.163.com/dy/article/LCT1I0E605198NMR.html",
-      "source": "163.com",
+      "id": "news-468d059ce862",
+      "title": "증안펀드 최대 40조까지 몸집 키우나",
+      "url": "https://biz.chosun.com/stock/stock_general/2026/11/30/GVQTAMTBG4YDCZDFGY3GMNZTMI/",
+      "source": "biz.chosun.com",
       "source_type": "news",
-      "published_at": "2026-11-29T01:45:00Z",
+      "published_at": "2026-11-29T18:30:00Z",
       "categories": [
         "rates"
       ],
@@ -637,14 +689,14 @@
       "change_condition": null
     },
     {
-      "id": "news-497fc70464d4",
-      "title": "SK , K - AI 얼라이언스 제대로 … 100개사 · 기업가치 100조 목표",
-      "url": "http://inews24.com/view/2031560",
-      "source": "inews24.com",
+      "id": "news-7469d9b9cdde",
+      "title": "Brasil precisa se preparar para participar da 4ª Revoluo Industrial , diz Marco Rocha",
+      "url": "https://correio.rac.com.br/campinasermc/brasil-precisa-se-preparar-para-participar-da-4-revoluc-o-industrial-diz-marco-rocha-1.1883981",
+      "source": "correio.rac.com.br",
       "source_type": "news",
-      "published_at": "2026-11-29T01:45:00Z",
+      "published_at": "2026-11-29T18:30:00Z",
       "categories": [
-        "semis"
+        "rates"
       ],
       "importance": 3,
       "facts": null,
@@ -654,14 +706,14 @@
       "change_condition": null
     },
     {
-      "id": "news-98399469d205",
-      "title": "[ 사이드B ] 메모리 초호황의 과실 , 이제 주주에게",
-      "url": "http://inews24.com/view/2031440",
-      "source": "inews24.com",
+      "id": "news-048904c946a1",
+      "title": "金澤茶屋街美食下午茶 - OK忠訓 負債100萬如何還款dcard , 連江二胎 ,【 高雄代書貸款 】",
+      "url": "https://blog.udn.com:443/ky44wq28g/193175792",
+      "source": "blog.udn.com",
       "source_type": "news",
-      "published_at": "2026-11-29T01:45:00Z",
+      "published_at": "2026-11-29T18:30:00Z",
       "categories": [
-        "semis"
+        "rates"
       ],
       "importance": 3,
       "facts": null,
@@ -671,14 +723,14 @@
       "change_condition": null
     },
     {
-      "id": "news-88eb89e91974",
-      "title": "美国新规可能加速AI泡沫破裂 | www . wenxuecity . com",
-      "url": "https://www.wenxuecity.com/blog/202611/70246/22324.html",
-      "source": "wenxuecity.com",
+      "id": "news-678bd22763b2",
+      "title": "AI Bubble Burst Is The Headline , But Not In The Fundamentals",
+      "url": "http://www.zerohedge.com/markets/ai-bubble-burst-headline-not-fundamentals",
+      "source": "zerohedge.com",
       "source_type": "news",
-      "published_at": "2026-11-28T22:30:00Z",
+      "published_at": "2026-11-29T18:15:00Z",
       "categories": [
-        "semis"
+        "rates"
       ],
       "importance": 3,
       "facts": null,
@@ -688,14 +740,14 @@
       "change_condition": null
     },
     {
-      "id": "news-507b22ef7e48",
-      "title": "美国新规可能加速AI泡沫破裂 - 博客",
-      "url": "https://blog.wenxuecity.com/myblog/70246/202611/22324.html",
-      "source": "blog.wenxuecity.com",
+      "id": "news-406696f0ad84",
+      "title": "SocGen says stocks wont see a sustained rally until March , and shares 2 smart trades to make in the meantime",
+      "url": "https://www.aol.com/articles/socgen-says-stocks-won-t-151001000.html",
+      "source": "aol.com",
       "source_type": "news",
-      "published_at": "2026-11-28T22:30:00Z",
+      "published_at": "2026-11-29T16:45:00Z",
       "categories": [
-        "semis"
+        "rates"
       ],
       "importance": 3,
       "facts": null,
@@ -705,65 +757,14 @@
       "change_condition": null
     },
     {
-      "id": "news-708b1b1dfd79",
-      "title": "Jensen Huang faces Congress . Trump  made the deal  to restore the CEO of $25M ballroom donor Nvidia",
-      "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/",
-      "source": "fortune.com",
+      "id": "news-2b24a1b6c44a",
+      "title": "Nem várt lépésre készül az Egyesült Államok : a forint is megérezheti a hatását , mi lesz az árfolyammal ?",
+      "url": "https://www.penzcentrum.hu/gazdasag/20261129/nem-vart-lepesre-keszul-az-egyesult-allamok-a-forint-is-megerezheti-a-hatasat-mi-lesz-az-arfolyammal-1209901",
+      "source": "penzcentrum.hu",
       "source_type": "news",
-      "published_at": "2026-11-28T22:15:00Z",
+      "published_at": "2026-11-29T16:45:00Z",
       "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-cbba162376aa",
-      "title": "Oliver Curtis and Firmus : Inside the high - stakes gamble to build an AI data centre empire as debts mount",
-      "url": "https://www.smh.com.au/technology/450-000-in-debt-a-day-how-long-does-australia-s-ai-champion-have-left-20261129-p61gjp.html",
-      "source": "smh.com.au",
-      "source_type": "news",
-      "published_at": "2026-11-28T20:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-479c95c6a2a2",
-      "title": "Το νέο ενεργειακό στοίχημα της Ευρώπης : Επάρκεια καυσίμων για πολίτες και στρατούς σε περίπτωση μακράς κρίσης",
-      "url": "https://www.protothema.gr/economy/article/1918636/to-neo-energeiako-stoihima-tis-europis-eparkeia-kausimon-gia-polites-kai-stratous-se-periptosi-paratetamenis-krisis/",
-      "source": "protothema.gr",
-      "source_type": "news",
-      "published_at": "2026-11-28T20:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-9e7d77fa689c",
-      "title": "Der FuW - Morgen - Report vom 28 . November 2026 : Was Sie zum Schluss der Börsenwoche wissen müssen",
-      "url": "https://www.fuw.ch/der-fuw-morgen-report-vom-28-november-2026-was-sie-zum-schluss-der-boersenwoche-wissen-muessen-839673079849",
-      "source": "fuw.ch",
-      "source_type": "news",
-      "published_at": "2026-11-28T20:30:00Z",
-      "categories": [
-        "oil"
+        "rates"
       ],
       "importance": 3,
       "facts": null,
