@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T20:59:08Z",
+  "generated_at": "2026-11-29T02:11:38Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,12 +27,12 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 15
+      "count": 30
     },
     {
       "source": "한국은행 ECOS",
-      "ok": false,
-      "reason": "RuntimeError: ECOS 전체 실패 — 722Y001: URLError: <urlopen error timed out> / 731Y001: URLError: <urlopen error timed out>"
+      "ok": true,
+      "count": 2
     },
     {
       "source": "한국투자증권",
@@ -182,6 +182,24 @@
         "alert_threshold": 3.0,
         "indicator": "wti"
       }
+    },
+    {
+      "id": "news-f11e2dbd840f",
+      "title": "USA wetten 7 Billionen Dollar auf die KI – Schweiz wird hineingezogen",
+      "url": "https://www.watson.ch/wirtschaft/international/418231908-usa-wetten-7-billionen-dollar-auf-die-ki-schweiz-wird-hineingezogen",
+      "source": "watson.ch",
+      "source_type": "news",
+      "published_at": "2026-11-28T22:15:00Z",
+      "categories": [
+        "rates",
+        "fx"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
     },
     {
       "id": "news-461a9691ffcb",
@@ -456,17 +474,135 @@
       "change_condition": null
     },
     {
-      "id": "news-837a32ce675d",
-      "title": "[ 속보 ] 한은 , 올해 성장률 3 . 9 %· 내년 4 . 1 % 로 대폭 상향 … 반도체 호황 덕",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=02158246645649656&mediaCodeNo=257",
-      "source": "edaily.co.kr",
+      "id": "news-85fcfa8be853",
+      "title": "金價波動 兆豐投信 ： 短期利率壓力不改長多格局 | 金融要聞 | 產經",
+      "url": "https://udn.com/news/story/7239/9908679",
+      "source": "udn.com",
       "source_type": "news",
-      "published_at": "2026-11-26T01:45:00Z",
+      "published_at": "2026-11-29T01:45:00Z",
       "categories": [
-        "fx",
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-e897b7776d69",
+      "title": "下周重磅日程 ： 美非农 、 黄仁勋听证会 、 特斯拉股东大会 、 亚马逊与英伟达AI大会",
+      "url": "https://www.163.com/dy/article/LCT1I0E605198NMR.html",
+      "source": "163.com",
+      "source_type": "news",
+      "published_at": "2026-11-29T01:45:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-497fc70464d4",
+      "title": "SK , K - AI 얼라이언스 제대로 … 100개사 · 기업가치 100조 목표",
+      "url": "http://inews24.com/view/2031560",
+      "source": "inews24.com",
+      "source_type": "news",
+      "published_at": "2026-11-29T01:45:00Z",
+      "categories": [
         "semis"
       ],
-      "importance": 4,
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-98399469d205",
+      "title": "[ 사이드B ] 메모리 초호황의 과실 , 이제 주주에게",
+      "url": "http://inews24.com/view/2031440",
+      "source": "inews24.com",
+      "source_type": "news",
+      "published_at": "2026-11-29T01:45:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-88eb89e91974",
+      "title": "美国新规可能加速AI泡沫破裂 | www . wenxuecity . com",
+      "url": "https://www.wenxuecity.com/blog/202611/70246/22324.html",
+      "source": "wenxuecity.com",
+      "source_type": "news",
+      "published_at": "2026-11-28T22:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-507b22ef7e48",
+      "title": "美国新规可能加速AI泡沫破裂 - 博客",
+      "url": "https://blog.wenxuecity.com/myblog/70246/202611/22324.html",
+      "source": "blog.wenxuecity.com",
+      "source_type": "news",
+      "published_at": "2026-11-28T22:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-708b1b1dfd79",
+      "title": "Jensen Huang faces Congress . Trump  made the deal  to restore the CEO of $25M ballroom donor Nvidia",
+      "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/",
+      "source": "fortune.com",
+      "source_type": "news",
+      "published_at": "2026-11-28T22:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-cbba162376aa",
+      "title": "Oliver Curtis and Firmus : Inside the high - stakes gamble to build an AI data centre empire as debts mount",
+      "url": "https://www.smh.com.au/technology/450-000-in-debt-a-day-how-long-does-australia-s-ai-champion-have-left-20261129-p61gjp.html",
+      "source": "smh.com.au",
+      "source_type": "news",
+      "published_at": "2026-11-28T20:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -593,131 +729,12 @@
       "change_condition": null
     },
     {
-      "id": "news-7f18ffc993d2",
-      "title": "Prospera Energy Provides Update on Environmental Progress",
-      "url": "https://www.cantechletter.com/newswires/prospera-energy-provides-update-on-environmental-progress/",
-      "source": "cantechletter.com",
+      "id": "news-5afff4f3d5f3",
+      "title": "Inflation report to provide Fed preferred gauge of prices ahead of possible rate hike – KTBB News , Weather , Talk",
+      "url": "https://ktbb.com/post/?p=1564998",
+      "source": "ktbb.com",
       "source_type": "news",
       "published_at": "2026-11-28T19:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d57102da4c3d",
-      "title": "США спростували заяву Ірану щодо  відбитих  танкерів",
-      "url": "https://news.bigmir.net/ua/world/10473798-ssha-sprostuvali-zayavu-iranu-schodo-vidbitikh-tankeriv",
-      "source": "news.bigmir.net",
-      "source_type": "news",
-      "published_at": "2026-11-28T19:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-04313cc77be4",
-      "title": "OPEP+ se reúne este domingo para fijar cuotas de producción petrolera para 2027",
-      "url": "https://avn.info.ve/opep-se-reune-este-domingo-para-fijar-cuotas-de-produccion-petrolera-para-2027/",
-      "source": "avn.info.ve",
-      "source_type": "news",
-      "published_at": "2026-11-28T19:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-2ad53084f6ed",
-      "title": "汽柴油連11週不調價 平史上最長不變紀錄",
-      "url": "https://n.yam.com/Article/20261129740079",
-      "source": "n.yam.com",
-      "source_type": "news",
-      "published_at": "2026-11-28T19:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-8ea6ad946db0",
-      "title": "Sahyadri Successfully Concludes Third International Conference COSMIC - 2026 with Valedictory Ceremony",
-      "url": "https://www.mangalorean.com/sahyadri-successfully-concludes-third-international-conference-cosmic-2026-with-valedictory-ceremony/",
-      "source": "mangalorean.com",
-      "source_type": "news",
-      "published_at": "2026-11-28T19:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c96f0e550028",
-      "title": "Gérard Depardieu will stand trial on an alleged rape charge after losing an appeal - 29 - Nov - 2026",
-      "url": "https://home.nzcity.co.nz/news/article.aspx?id=458830&fm=psp,tst",
-      "source": "home.nzcity.co.nz",
-      "source_type": "news",
-      "published_at": "2026-11-28T19:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-cb9732a37636",
-      "title": "The Gods Do Not Vote , Nigerians Do : Will History Repeat Itself ? Is Tinubu Facing the Same Political Storm That Swept Away Goodluck Jonathan in 2015 ? - By Daniel Nduka Okonkwo",
-      "url": "https://www.opinionnigeria.com/the-gods-do-not-vote-nigerians-do-will-history-repeat-itself-is-tinubu-facing-the-same-political-storm-that-swept-away-goodluck-jonathan-in-2015-by-daniel-nduka-okonkwo/",
-      "source": "opinionnigeria.com",
-      "source_type": "news",
-      "published_at": "2026-11-28T19:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-748a91f2284a",
-      "title": "Novo Levy ou novo Meirelles ? As consideraes das redes sobre o futuro ministro da Fazenda",
-      "url": "https://www.estadao.com.br/politica/sergio-denicoli/novo-levy-ou-novo-meirelles-as-consideracoes-das-redes-sobre-o-futuro-ministro-da-fazenda/",
-      "source": "estadao.com.br",
-      "source_type": "news",
-      "published_at": "2026-11-28T02:30:00Z",
       "categories": [
         "rates"
       ],
@@ -729,14 +746,14 @@
       "change_condition": null
     },
     {
-      "id": "news-75ab01c35b67",
-      "title": "Folha prepara novos formatos de eventos em 2027",
-      "url": "https://c-level.folha.uol.com.br/negocios/2026/11/folha-prepara-novos-formatos-de-eventos-em-2027.shtml",
-      "source": "c-level.folha.uol.com.br",
+      "id": "news-d680da473224",
+      "title": "GDP report to provide revision of 3rd quarter data in latest snapshot of economy – KTBB News , Weather , Talk",
+      "url": "https://ktbb.com/post/?p=1564994",
+      "source": "ktbb.com",
       "source_type": "news",
-      "published_at": "2026-11-28T02:30:00Z",
+      "published_at": "2026-11-28T19:45:00Z",
       "categories": [
-        "geopolitics"
+        "rates"
       ],
       "importance": 3,
       "facts": null,
@@ -746,31 +763,14 @@
       "change_condition": null
     },
     {
-      "id": "news-d6dfcc4f1c01",
-      "title": "耐克全球供应链再次受到考验 - 钛媒体官方网站",
-      "url": "https://www.tmtpost.com/8220973.html",
-      "source": "tmtpost.com",
+      "id": "news-c64ab303109c",
+      "title": "The Comprehensive Guide to Encrypted Inference with TEEs",
+      "url": "https://trynito.ai/blog/encrypted-inference-tees",
+      "source": "trynito.ai",
       "source_type": "news",
-      "published_at": "2026-11-28T02:30:00Z",
+      "published_at": "2026-11-28T19:45:00Z",
       "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-57ac2bf88ef1",
-      "title": "Edge AI Daily 早报 （ 11月28日 ）- 钛媒体官方网站",
-      "url": "https://www.tmtpost.com/8220996.html",
-      "source": "tmtpost.com",
-      "source_type": "news",
-      "published_at": "2026-11-28T02:30:00Z",
-      "categories": [
-        "geopolitics"
+        "semis"
       ],
       "importance": 3,
       "facts": null,
