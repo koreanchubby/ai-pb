@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T11:45:29Z",
+  "generated_at": "2026-12-01T02:23:38Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 15
+      "count": 30
     },
     {
       "source": "한국은행 ECOS",
@@ -82,12 +82,12 @@
       "change_condition": null
     },
     {
-      "id": "market-a0dd3db1e461",
-      "title": "원/달러 환율(매매기준율) 1341.1원 (직전 대비 -1.6원)",
+      "id": "market-744bc3085856",
+      "title": "원/달러 환율(매매기준율) 1333.7원 (직전 대비 -7.4원)",
       "url": "https://ecos.bok.or.kr/#731Y001",
       "source": "한국은행 ECOS",
       "source_type": "market",
-      "published_at": "2026-11-29T15:00:00Z",
+      "published_at": "2026-11-30T15:00:00Z",
       "categories": [
         "fx"
       ],
@@ -98,11 +98,11 @@
       "counter_evidence": null,
       "change_condition": null,
       "value": {
-        "latest": 1341.1,
-        "previous": 1342.7,
-        "change": -1.6,
+        "latest": 1333.7,
+        "previous": 1341.1,
+        "change": -7.4,
         "unit": "원",
-        "date": "20261130",
+        "date": "20261201",
         "alert_threshold": 15.0
       }
     },
@@ -182,6 +182,24 @@
         "alert_threshold": 3.0,
         "indicator": "wti"
       }
+    },
+    {
+      "id": "news-54e05a2179ac",
+      "title": "How Nvidia became a trillion - dollar AI giant",
+      "url": "http://www.bgnes.com/economy/how-nvidia-became-a-trillion-dollar-ai-giant",
+      "source": "bgnes.com",
+      "source_type": "news",
+      "published_at": "2026-12-01T01:30:00Z",
+      "categories": [
+        "fx",
+        "semis"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
     },
     {
       "id": "news-758926359617",
@@ -292,17 +310,407 @@
       "change_condition": null
     },
     {
-      "id": "news-70b2b7ab8118",
-      "title": "K - 반도체 편식  내년 더 심해진다 … 산업계  쏠림 충격  경고",
-      "url": "https://biz.heraldcorp.com/article/10951805",
-      "source": "biz.heraldcorp.com",
+      "id": "news-455cdb38633a",
+      "title": "Focus on inflation , or the AI boom ? Fed  good family fight  could turn ugly",
+      "url": "https://www.smh.com.au/business/markets/focus-on-inflation-or-the-ai-boom-fed-s-good-family-fight-could-turn-ugly-20261201-p61in3.html",
+      "source": "smh.com.au",
       "source_type": "news",
-      "published_at": "2026-11-28T00:15:00Z",
+      "published_at": "2026-12-01T01:30:00Z",
       "categories": [
-        "rates",
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-bb9f12b3a758",
+      "title": "금리 올려 금리 낮춘다 ?… 연준이 꺼낸 위험한 승부수",
+      "url": "https://www.fnnews.com/news/202612010015590104",
+      "source": "fnnews.com",
+      "source_type": "news",
+      "published_at": "2026-12-01T01:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-9616191271bf",
+      "title": "블룸버그  한은 , AI 거품에도 물가 우선  대담한 베팅",
+      "url": "https://www.fnnews.com/news/202612010938075304",
+      "source": "fnnews.com",
+      "source_type": "news",
+      "published_at": "2026-12-01T01:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-8ee36afc4c2a",
+      "title": "Nvidia introduces new compliance measures ahead of Congress interview",
+      "url": "https://www.bostonglobe.com/2026/11/30/business/nvidia-compliance-congress-jensen-huang/",
+      "source": "bostonglobe.com",
+      "source_type": "news",
+      "published_at": "2026-12-01T01:30:00Z",
+      "categories": [
         "semis"
       ],
-      "importance": 4,
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-c8790ef4507a",
+      "title": "피크아웃 우려 지나치다 … 메모리 비관론에 반론 잇따르는 까닭은 ?",
+      "url": "https://www.fnnews.com/news/202612010501175023",
+      "source": "fnnews.com",
+      "source_type": "news",
+      "published_at": "2026-12-01T01:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-99fbb3a47506",
+      "title": "급락한 AI 관련주 , 엇갈린 평가 … 저가 매수 기회  VS  착시",
+      "url": "https://www.fnnews.com/news/202612010323592127",
+      "source": "fnnews.com",
+      "source_type": "news",
+      "published_at": "2026-12-01T01:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1f77f52797d4",
+      "title": "수십억 매출 올리던 사장님도 야간 알바 … 또 멈춰 선 홈플러스 [ 중기+ ]",
+      "url": "https://biz.heraldcorp.com/article/10954691",
+      "source": "biz.heraldcorp.com",
+      "source_type": "news",
+      "published_at": "2026-12-01T00:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-adada7d94e16",
+      "title": "韩国出口破万亿 ， 却高兴不起来",
+      "url": "https://baijiahao.baidu.com/s?id=1883330224183496777",
+      "source": "baijiahao.baidu.com",
+      "source_type": "news",
+      "published_at": "2026-12-01T00:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-3256f1c167bc",
+      "title": "증권사 , 내년 코스피 상단 8000~9000 … 상고하저  와  상저하고  갈렸다 [ 2027 증시 대전망 ]",
+      "url": "https://www.etoday.co.kr/news/view/2654740",
+      "source": "etoday.co.kr",
+      "source_type": "news",
+      "published_at": "2026-12-01T00:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-3528c41ea18a",
+      "title": "Wall Street climbs in positive start to week , Nasdaq 350 gains",
+      "url": "http://www.argentinastar.com/news/279475542/wall-street-climbs-in-positive-start-to-week-nasdaq-350-gains",
+      "source": "argentinastar.com",
+      "source_type": "news",
+      "published_at": "2026-12-01T00:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-94b6a73bd3fe",
+      "title": "개발 늦춘다더니 AI가 양자암호도 해독했다고 [ 트럼프 스톡커 ]",
+      "url": "https://www.koreatimes.com/article/11633402",
+      "source": "koreatimes.com",
+      "source_type": "news",
+      "published_at": "2026-12-01T00:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-67b81a1764f2",
+      "title": "증안펀드 확대 기대감에 증권업종 투심 개선 … NH · 삼성 주목",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01810566645674256&mediaCodeNo=257",
+      "source": "edaily.co.kr",
+      "source_type": "news",
+      "published_at": "2026-12-01T00:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1916faee5054",
+      "title": "انهيار الذهب يكشف فخ المضاربات .. مدخرات المصريين في مواجهة كمين الشراء عند القمة",
+      "url": "https://www.fj-p.com/438608/%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D9%83%D8%B4%D9%81-%D9%81%D8%AE-%D8%A7%D9%84%D9%85%D8%B6%D8%A7%D8%B1%D8%A8%D8%A7%D8%AA-%D9%85%D8%AF%D8%AE%D8%B1%D8%A7%D8%AA/",
+      "source": "fj-p.com",
+      "source_type": "news",
+      "published_at": "2026-11-30T22:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7e1e93a78fbe",
+      "title": "Dólar e Ibovespa : o que esperar do mercado em dezembro de 2026",
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/dolar-e-ibovespa-tem-novembro-turbulento-e-esperam-sinais-positivos-da-fazenda-em-dezembro/",
+      "source": "estadao.com.br",
+      "source_type": "news",
+      "published_at": "2026-11-30T22:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-8ada4ff03eae",
+      "title": "Wall Street ends up , led by rebounding Alphabet , other AI stocks",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/wall-street-ends-led-rebounding-alphabet-other-ai-stocks",
+      "source": "businesstimes.com.sg",
+      "source_type": "news",
+      "published_at": "2026-11-30T22:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-e95b402da3f0",
+      "title": "AI주 반등에 나스닥 1 . 5 % ↑ … 그래도  최악의 11월 [ 월스트리트in ]",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01617046645674256&mediaCodeNo=257",
+      "source": "edaily.co.kr",
+      "source_type": "news",
+      "published_at": "2026-11-30T22:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-36d76fc9a542",
+      "title": "货币政策收紧改写AI融资前景",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkaqmat3007133.shtml",
+      "source": "finance.sina.com.cn",
+      "source_type": "news",
+      "published_at": "2026-11-30T22:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1fb8e41ab6a8",
+      "title": "[ 속보 ] 美증시 , AI주 반등 이어가며 상승 마감 … 나스닥 1 . 5 % ↑",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01407126645674256&mediaCodeNo=257",
+      "source": "edaily.co.kr",
+      "source_type": "news",
+      "published_at": "2026-11-30T22:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-8079a7cc24f2",
+      "title": "White House issues new warning to US companies doing business in China",
+      "url": "https://www.thenewsherald.com/2026/11/30/white-house-new-warning-business-china-risks/",
+      "source": "thenewsherald.com",
+      "source_type": "news",
+      "published_at": "2026-11-30T22:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f42c55f0d250",
+      "title": "산타랠리  의 배신⋯최근 15년간 연말 코스피 상승은 7번뿐 [ 2027 증시 회복의 길 ]",
+      "url": "https://www.etoday.co.kr/news/view/2654845",
+      "source": "etoday.co.kr",
+      "source_type": "news",
+      "published_at": "2026-11-30T22:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-fda8b84ef68d",
+      "title": "Banks Helping Businesses Insulate Against Market Volatility",
+      "url": "https://sdbj.com/finance/banks/banks-helping-businesses-insulate-against-market-volatility/",
+      "source": "sdbj.com",
+      "source_type": "news",
+      "published_at": "2026-11-30T21:45:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-27245b6c8c22",
+      "title": "Solutions To The Absurd Level Of Personal Credit Defaults Created By The State - OpEd",
+      "url": "https://www.eurasiareview.com/30112026-solutions-to-the-absurd-level-of-personal-credit-defaults-created-by-the-state-oped/",
+      "source": "eurasiareview.com",
+      "source_type": "news",
+      "published_at": "2026-11-30T21:45:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-035e8d8de94f",
+      "title": "Stock market outlook : The correction is over , and the  next leg of the bull market is beginning",
+      "url": "https://fortune.com/2026/11/30/stock-market-outlook-correction-bottom-next-phase-bull-market-fed-rate-hikes-ai-shares/",
+      "source": "fortune.com",
+      "source_type": "news",
+      "published_at": "2026-11-30T21:45:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-017c8c839279",
+      "title": "Cum a construit Coreea de Nord una dintre cele mai puternice armate de hackeri din lume",
+      "url": "https://ziare.com/coreea-de-nord/furturi-criptomonede-hackeri-coreea-de-nord-2050715",
+      "source": "ziare.com",
+      "source_type": "news",
+      "published_at": "2026-11-30T21:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -352,414 +760,6 @@
       "published_at": "2026-11-30T06:45:00Z",
       "categories": [
         "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a1eee78493ec",
-      "title": "Trump helped bring Nvidia CEO back . But Washington is making its business more complicated",
-      "url": "https://investinglive.com/news/trump-helped-bring-nvidia-s-ceo-back-but-washington-is-making-its-business-more-complicated/",
-      "source": "investinglive.com",
-      "source_type": "news",
-      "published_at": "2026-11-30T06:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d407b2fd0fa7",
-      "title": "Morning Bid : Mr Huang goes to Washington",
-      "url": "https://www.aol.com/articles/morning-bid-mr-huang-goes-053106000.html",
-      "source": "aol.com",
-      "source_type": "news",
-      "published_at": "2026-11-30T06:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-694180032852",
-      "title": "Anthropic Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang . Is That Reason Alone to Buy the Stock ?",
-      "url": "https://www.aol.com/articles/anthropic-unique-corporate-governance-structure-052002000.html",
-      "source": "aol.com",
-      "source_type": "news",
-      "published_at": "2026-11-30T06:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-cc6a5ea8a0ea",
-      "title": "Follow the Smart Money : This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta",
-      "url": "https://www.aol.com/articles/smart-money-top-tech-billionaire-055002000.html",
-      "source": "aol.com",
-      "source_type": "news",
-      "published_at": "2026-11-30T06:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f0efdb33c28b",
-      "title": "Galaxy S26 Ultra vs Motorola Signature : qual é o melhor topo de linha ?",
-      "url": "https://www.techtudo.com.br/comparativo/2026/11/galaxy-s26-ultra-vs-motorola-signature-qual-e-o-melhor-topo-de-linha-edmobile.ghtml",
-      "source": "techtudo.com.br",
-      "source_type": "news",
-      "published_at": "2026-11-30T06:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-5062d5e3f4fc",
-      "title": "宇树科技 ， 直线拉升 ！ 股价创本轮反弹新高 _ 东方财富网",
-      "url": "https://finance.eastmoney.com/a/202611303942718793.html",
-      "source": "finance.eastmoney.com",
-      "source_type": "news",
-      "published_at": "2026-11-30T05:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-032e72981020",
-      "title": "韓 반도체 호황에도 中 추격 등 대비 골든타임 1~3년 불과",
-      "url": "https://www.dongascience.com:443/ko/news/81137",
-      "source": "dongascience.com",
-      "source_type": "news",
-      "published_at": "2026-11-30T05:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1e6c18fe4669",
-      "title": "Trump Says Nvidia Upcoming Chip Would Surpass Blackwell Ahead of Hearings",
-      "url": "https://econotimes.com/Trump-Says-Nvidia-s-Upcoming-Chip-Would-Surpass-Blackwell-Ahead-of-Hearings-1781589",
-      "source": "econotimes.com",
-      "source_type": "news",
-      "published_at": "2026-11-30T05:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d9fbba7da4a4",
-      "title": "삼전닉스 · 메모리 반도체에 쏠린  집중형 호황 …  온기늦게 퍼지고 충격에 취약",
-      "url": "https://biz.chosun.com/policy/policy_sub/2026/11/30/FGU7HXOWMRETJIZCPPXSBWBJXM/",
-      "source": "biz.chosun.com",
-      "source_type": "news",
-      "published_at": "2026-11-30T05:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-5dad6c1ec672",
-      "title": "코스피 , 5 % 안팎 상승세 …  매수 사이드카  발동",
-      "url": "https://biz.chosun.com/stock/stock_general/2026/11/30/CH2LOIA76VAVXNUJ3ISOC4GJV4/",
-      "source": "biz.chosun.com",
-      "source_type": "news",
-      "published_at": "2026-11-30T05:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-bf87f2dc746d",
-      "title": "中 반도체 수출 놓고 트럼프 · 공화당 강경파 충돌 조짐",
-      "url": "https://biz.chosun.com/international/international_general/2026/11/30/HB3YEP3GLFBOHJBF7ZRQGA7YPY/",
-      "source": "biz.chosun.com",
-      "source_type": "news",
-      "published_at": "2026-11-30T05:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-6939b65dbd60",
-      "title": "엔비디아 PER 25배→9 . 8배에도 … 월가 회의론자들  AI주 저평가는 신기루",
-      "url": "https://biz.heraldcorp.com/article/10954060",
-      "source": "biz.heraldcorp.com",
-      "source_type": "news",
-      "published_at": "2026-11-30T05:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-fdb0e2727d38",
-      "title": "银价回撤近七成 ， 幅度近黄金两倍 ， 为何超跌 ？ _ 东方财富网",
-      "url": "https://finance.eastmoney.com/a/202611293942544812.html",
-      "source": "finance.eastmoney.com",
-      "source_type": "news",
-      "published_at": "2026-11-29T18:45:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-ee1b31634641",
-      "title": "中信建投 ： 国常会  托市 ， 意味着什么 ？ _ 东方财富网",
-      "url": "https://finance.eastmoney.com/a/202611293942539686.html",
-      "source": "finance.eastmoney.com",
-      "source_type": "news",
-      "published_at": "2026-11-29T18:45:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d25f0b27979b",
-      "title": "Trump tariffs threaten India again : The tough choice between trade and politics",
-      "url": "https://economictimes.indiatimes.com/opinion/et-commentary/trump-tariffs-threaten-india-again-the-tough-choice-between-trade-and-politics/articleshow/136272950.cms",
-      "source": "economictimes.indiatimes.com",
-      "source_type": "news",
-      "published_at": "2026-11-29T18:45:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-7637ff19b64e",
-      "title": "川普的  仇友亲敌  是国际政治博弈的大棋 - 云易发表于 时事述评 - 论坛",
-      "url": "https://bbs.wenxuecity.com/currentevent/4112557.html",
-      "source": "bbs.wenxuecity.com",
-      "source_type": "news",
-      "published_at": "2026-11-29T18:45:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f03a213a6c3b",
-      "title": "[ 사설 ] 與野 허구한 날 계파충돌 … 국민 안중에 있긴 한가",
-      "url": "https://www.segye.com:443/newsView/20261129508990",
-      "source": "segye.com",
-      "source_type": "news",
-      "published_at": "2026-11-29T18:45:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c4dc016c6e81",
-      "title": "Il y a 100 000 euros à injecter dans cette auto  : à Bordeaux , Clément Brouzes fait le pari de restaurer un coupé Motobloc sorti de la grange",
-      "url": "https://www.sudouest.fr/economie/auto-moto/il-y-a-100-000-euros-a-injecter-dans-cette-auto-a-bordeaux-clement-brouzes-fait-le-pari-de-restaurer-un-coupe-motobloc-sorti-de-la-grange-31657386.php",
-      "source": "sudouest.fr",
-      "source_type": "news",
-      "published_at": "2026-11-29T18:45:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-89305ec4a678",
-      "title": "Uber drivers are flocking to EVs amid high gas prices - Governor Wind Energy Coalition",
-      "url": "https://governorswindenergycoalition.org/uber-drivers-are-flocking-to-evs-amid-high-gas-prices/",
-      "source": "governorswindenergycoalition.org",
-      "source_type": "news",
-      "published_at": "2026-11-29T18:45:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-9c923c5c601a",
-      "title": "زنان مهاجر و پناه‌جو ؛ گریخته از جنگ و خشونت ، اما هنوز محروم از امنیت",
-      "url": "https://kar-online.com/122032/",
-      "source": "kar-online.com",
-      "source_type": "news",
-      "published_at": "2026-11-29T18:45:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f6f8305030d5",
-      "title": "Jutarnji list - Najveći naftni kartel puca po šavovima",
-      "url": "https://www.jutarnji.hr/vijesti/svijet/najveci-naftni-kartel-puca-po-savovima-15770036",
-      "source": "jutarnji.hr",
-      "source_type": "news",
-      "published_at": "2026-11-29T18:45:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-2e3918453a3f",
-      "title": "La OPEP+ mantendrá la oferta de petróleo en el arranque de 2027 por la elevada incertidumbre",
-      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/opep-mantendra-oferta-petroleo-arranque-2027-por-elevada-incertidumbre_7067264_0.html",
-      "source": "20minutos.es",
-      "source_type": "news",
-      "published_at": "2026-11-29T18:45:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-81819b040715",
-      "title": "What the Blue Wave Could Mean for California Economy",
-      "url": "https://sonomasun.com/2026/11/29/what-the-blue-wave-could-mean-for-californias-economy/",
-      "source": "sonomasun.com",
-      "source_type": "news",
-      "published_at": "2026-11-29T18:45:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-46224ce33c45",
-      "title": "Market Sell - Off : 3 Bargain Stocks Id Buy Before 2027",
-      "url": "https://www.aol.com/articles/market-sell-off-3-bargain-174702000.html",
-      "source": "aol.com",
-      "source_type": "news",
-      "published_at": "2026-11-29T18:45:00Z",
-      "categories": [
-        "geopolitics"
       ],
       "importance": 3,
       "facts": null,
