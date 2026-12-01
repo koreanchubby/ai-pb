@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T02:23:38Z",
+  "generated_at": "2026-12-01T21:20:53Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 30
+      "count": 7
     },
     {
       "source": "한국은행 ECOS",
@@ -107,12 +107,12 @@
       }
     },
     {
-      "id": "market-95af253bf5e9",
+      "id": "market-98d36ba019e8",
       "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
       "url": "https://ecos.bok.or.kr/#722Y001",
       "source": "한국은행 ECOS",
       "source_type": "market",
-      "published_at": "2026-11-27T15:00:00Z",
+      "published_at": "2026-11-28T15:00:00Z",
       "categories": [
         "rates"
       ],
@@ -127,7 +127,7 @@
         "previous": 3.25,
         "change": 0.0,
         "unit": "%",
-        "date": "20261128",
+        "date": "20261129",
         "alert_threshold": 0.25
       }
     },
@@ -184,12 +184,84 @@
       }
     },
     {
+      "id": "news-68f48341c4e1",
+      "title": "KOSPI extends 4 - day winning streak as strong chip exports lift investor sentiment",
+      "url": "https://www.koreatimes.co.kr/economy/20261201/kospi-extends-4-day-winning-streak-as-strong-chip-exports-lift-investor-sentiment",
+      "source": "koreatimes.co.kr",
+      "source_type": "news",
+      "published_at": "2026-12-01T11:30:00Z",
+      "categories": [
+        "fx",
+        "semis"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-bb9f12b3a758",
+      "title": "금리 올려 금리 낮춘다 ?… 연준이 꺼낸 위험한 승부수",
+      "url": "https://www.fnnews.com/news/202612010015590104",
+      "source": "fnnews.com",
+      "source_type": "news",
+      "published_at": "2026-12-01T01:30:00Z",
+      "categories": [
+        "fx",
+        "rates"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
       "id": "news-54e05a2179ac",
       "title": "How Nvidia became a trillion - dollar AI giant",
       "url": "http://www.bgnes.com/economy/how-nvidia-became-a-trillion-dollar-ai-giant",
       "source": "bgnes.com",
       "source_type": "news",
       "published_at": "2026-12-01T01:30:00Z",
+      "categories": [
+        "fx",
+        "semis"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-b5fa1fa2f342",
+      "title": "기업 10곳 중 8곳  내년 수출 증가 … 조선 · 반도체 쌍끌이",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01321846645674256&mediaCodeNo=257",
+      "source": "edaily.co.kr",
+      "source_type": "news",
+      "published_at": "2026-11-30T22:30:00Z",
+      "categories": [
+        "fx",
+        "semis"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7737af49a441",
+      "title": "반도체 · 조선 , 내년에도 수출 이끈다 … 기업 82 %  수출 증가 전망",
+      "url": "https://biz.heraldcorp.com/article/10954534",
+      "source": "biz.heraldcorp.com",
+      "source_type": "news",
+      "published_at": "2026-11-30T22:30:00Z",
       "categories": [
         "fx",
         "semis"
@@ -292,17 +364,33 @@
       "change_condition": null
     },
     {
-      "id": "news-461a9691ffcb",
-      "title": "Iran War Day 274 : U . S ., Iran Trade Tanker Strikes",
-      "url": "https://www.theamericanconservative.com/iran-war-day-274-u-s-iran-trade-tanker-strikes/",
-      "source": "theamericanconservative.com",
+      "id": "news-ffd858a65da4",
+      "title": "Window Dressing Berpeluang Dorong IHSG ke Level 5 . 500",
+      "url": "https://www.beritasatu.com/ekonomi/3045101/window-dressing-berpeluang-dorong-ihsg-ke-level-5500",
+      "source": "beritasatu.com",
       "source_type": "news",
-      "published_at": "2026-11-28T20:30:00Z",
+      "published_at": "2026-12-01T04:30:00Z",
       "categories": [
-        "oil",
-        "geopolitics"
+        "fx"
       ],
-      "importance": 4,
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-d31e9625bd6e",
+      "title": "북한 물가 63 %· 환율 120 % 급등 … 한은  경제관리체계 개편 영향",
+      "url": "https://www.newspim.com/news/view/20261201000580",
+      "source": "newspim.com",
+      "source_type": "news",
+      "published_at": "2026-12-01T03:30:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -314,23 +402,6 @@
       "title": "Focus on inflation , or the AI boom ? Fed  good family fight  could turn ugly",
       "url": "https://www.smh.com.au/business/markets/focus-on-inflation-or-the-ai-boom-fed-s-good-family-fight-could-turn-ugly-20261201-p61in3.html",
       "source": "smh.com.au",
-      "source_type": "news",
-      "published_at": "2026-12-01T01:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-bb9f12b3a758",
-      "title": "금리 올려 금리 낮춘다 ?… 연준이 꺼낸 위험한 승부수",
-      "url": "https://www.fnnews.com/news/202612010015590104",
-      "source": "fnnews.com",
       "source_type": "news",
       "published_at": "2026-12-01T01:30:00Z",
       "categories": [
@@ -514,6 +585,23 @@
       "change_condition": null
     },
     {
+      "id": "news-d0fcd3e9a6b9",
+      "title": "뉴욕증시 , AI주 강세에 상승⋯나스닥 1 . 45 % ↑ [ 종합 ]",
+      "url": "https://www.etoday.co.kr/news/view/2654960",
+      "source": "etoday.co.kr",
+      "source_type": "news",
+      "published_at": "2026-11-30T22:30:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
       "id": "news-1916faee5054",
       "title": "انهيار الذهب يكشف فخ المضاربات .. مدخرات المصريين في مواجهة كمين الشراء عند القمة",
       "url": "https://www.fj-p.com/438608/%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D9%83%D8%B4%D9%81-%D9%81%D8%AE-%D8%A7%D9%84%D9%85%D8%B6%D8%A7%D8%B1%D8%A8%D8%A7%D8%AA-%D9%85%D8%AF%D8%AE%D8%B1%D8%A7%D8%AA/",
@@ -675,91 +763,6 @@
       "published_at": "2026-11-30T21:45:00Z",
       "categories": [
         "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-035e8d8de94f",
-      "title": "Stock market outlook : The correction is over , and the  next leg of the bull market is beginning",
-      "url": "https://fortune.com/2026/11/30/stock-market-outlook-correction-bottom-next-phase-bull-market-fed-rate-hikes-ai-shares/",
-      "source": "fortune.com",
-      "source_type": "news",
-      "published_at": "2026-11-30T21:45:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-017c8c839279",
-      "title": "Cum a construit Coreea de Nord una dintre cele mai puternice armate de hackeri din lume",
-      "url": "https://ziare.com/coreea-de-nord/furturi-criptomonede-hackeri-coreea-de-nord-2050715",
-      "source": "ziare.com",
-      "source_type": "news",
-      "published_at": "2026-11-30T21:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-e3c092df0cea",
-      "title": "Without Jensen , it wouldnt be the same : Trump praises Nvidia CEO , teases 2 new chips",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/without-jensen-it-wouldnt-be-the-same-trump-praises-nvidia-ceo-teases-2-new-chips/articleshow/136283185.cms",
-      "source": "timesofindia.indiatimes.com",
-      "source_type": "news",
-      "published_at": "2026-11-30T06:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-6212b4dfb566",
-      "title": "NiobiumX Prepares To Fly an Airborne Survey at Shipshaw After Closing $3 . 25 Million in Flow - Through Financing , Amid Growing Research Interest in Superconducting Niobium for AI Chips",
-      "url": "http://www.theusnews.com/news/279474138/niobiumx-prepares-to-fly-an-airborne-survey-at-shipshaw-after-closing-325-million-in-flow-through-financing-amid-growing-research-interest-in-superconducting-niobium-for-ai-chips",
-      "source": "theusnews.com",
-      "source_type": "news",
-      "published_at": "2026-11-30T06:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1f019cbf1f03",
-      "title": "متجاوزة 175 مليار يوان .. قيمة الصفقات المستهدفة في معرض الصين للتكنولوجيا الفائقة",
-      "url": "http://arabic.peopledaily.com.cn/n3/2026/1130/c31664-20524261.html",
-      "source": "arabic.peopledaily.com.cn",
-      "source_type": "news",
-      "published_at": "2026-11-30T06:45:00Z",
-      "categories": [
-        "semis"
       ],
       "importance": 3,
       "facts": null,
