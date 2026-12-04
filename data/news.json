@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T10:17:18Z",
+  "generated_at": "2026-12-04T19:44:39Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 36
+      "count": 30
     },
     {
       "source": "한국은행 ECOS",
@@ -141,6 +141,24 @@
       }
     },
     {
+      "id": "news-076259fe253a",
+      "title": "비트코인 , 5만달러 선까지 위협",
+      "url": "https://www.koreatimes.com/article/11633941",
+      "source": "koreatimes.com",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "geopolitics",
+        "fx"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
       "id": "news-06ecc3b48ab7",
       "title": "RBI MPC : Central bank lifts FY27 inflation forecast to 5 . 3 %, delivers second straight rate hike",
       "url": "https://www.businesstoday.in/india/story/rbi-mpc-central-bank-lifts-fy27-inflation-forecast-to-5-3-sees-cpi-near-6-for-three-quarters-571190-2026-12-04",
@@ -177,17 +195,390 @@
       "change_condition": null
     },
     {
-      "id": "news-68f48341c4e1",
-      "title": "KOSPI extends 4 - day winning streak as strong chip exports lift investor sentiment",
-      "url": "https://www.koreatimes.co.kr/economy/20261201/kospi-extends-4-day-winning-streak-as-strong-chip-exports-lift-investor-sentiment",
-      "source": "koreatimes.co.kr",
+      "id": "news-d9969a5c9052",
+      "title": "President Trump Investment Team Buys 2 Ultra - Popular Artificial Intelligence ( AI ) Stocks",
+      "url": "https://www.aol.com/articles/president-trumps-investment-team-buys-101701000.html",
+      "source": "aol.com",
       "source_type": "news",
-      "published_at": "2026-12-01T11:30:00Z",
+      "published_at": "2026-12-04T11:00:00Z",
       "categories": [
-        "fx",
         "semis"
       ],
-      "importance": 4,
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f1853cba1ca6",
+      "title": "Crypto Selloff Deepens as AI Profitability Concerns Rattle Investors",
+      "url": "https://www.arabtimesonline.com/news/crypto-selloff-deepens-as-ai-profitability-concerns-rattle-investors/",
+      "source": "arabtimesonline.com",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-422bc56d015b",
+      "title": "Warren presses Huang on chips to China in first public hearing",
+      "url": "http://www.chinanationalnews.com/news/279482053/warren-presses-huang-on-chips-to-china-in-first-public-hearing",
+      "source": "chinanationalnews.com",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-adb183437197",
+      "title": "Nvidia - Affäre : US - Senatoren zweifeln an Huangs Glaubwürdigkeit",
+      "url": "http://www.kreisbote.de/politik/nvidia-affaere-us-senatoren-zweifeln-an-huangs-glaubwuerdigkeit-zr-94622487.html",
+      "source": "kreisbote.de",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-0af0d967a865",
+      "title": "Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race",
+      "url": "https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503",
+      "source": "ianslive.in",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-93dc08933334",
+      "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+      "url": "https://www.aol.com/articles/us-chip-curbs-prompt-tighter-083301000.html",
+      "source": "aol.com",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-630271e2d328",
+      "title": "Alibaba Stock Is Still Near a 52 - Week Low . Here Why Id Buy Before the End of This Year .",
+      "url": "https://www.fool.com/investing/2026/12/04/alibaba-stock-is-still-near-a-52-week-low-here-s-why-i-d-buy-before-the-end-of-this-year/",
+      "source": "fool.com",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-461d50830014",
+      "title": "AI Budgets Shift Beyond IT : Insights from Lenovo Srinivas Rao , ETTelecom",
+      "url": "https://telecom.economictimes.indiatimes.com/news/enterprise-services/ai-budgets-drifting-beyond-legacy-it-spends-lenovos-srinivas-rao/136443423",
+      "source": "telecom.economictimes.indiatimes.com",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-26533d4cec64",
+      "title": "연말 맞아 안전 · 절도 각별 조심",
+      "url": "https://www.koreatimes.com/article/11633934",
+      "source": "koreatimes.com",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-2125220ea922",
+      "title": "AP News Summary at 2 : 06 a . m . EST",
+      "url": "https://www.ktvo.com/news/nation-world/ap-news-summary-at-2-06-a-m-est/article_bbf52f7e-e2a0-5d21-9e4d-cef457c77942.html",
+      "source": "ktvo.com",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-fb944776ac4e",
+      "title": "Αμερικανοί στρατιώτες « καίνε » το Πεντάγωνο – Ανοχύρωτοι απέναντι στα ιρανικά drones , χάος στη διάσωση των τραυματιών",
+      "url": "https://www.bankingnews.gr/diethni/articles/914928/amerikanoi-stratiotes-kaine-to-pentagono-anoxyrotoi-apenanti-sta-iranika-drones-xaos-sti-diasosi-ton-travmation%20title=",
+      "source": "bankingnews.gr",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-ce30cf305c52",
+      "title": "Франция и Британия собирают союзников в Париже для давления на « теневой флот » РФ",
+      "url": "https://pressorg24.com/news?id=854107",
+      "source": "pressorg24.com",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-11d8a2bbe308",
+      "title": "WSJ : Рубио усомнился в готовности России к переговорам по Украине",
+      "url": "https://news.mail.ru/politics/73350097/",
+      "source": "news.mail.ru",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-8527e92aebcb",
+      "title": "ΟΟΣΑ : Ανάπτυξη 2 % και υποχώρηση του πληθωρισμού στο 2 , 9 % στην Ελλάδα το 2027",
+      "url": "https://www.typosthes.gr/oikonomia/450792_oosa-anaptyxi-2-kai-ypohorisi-toy-plithorismoy-sto-29-stin-ellada-2027",
+      "source": "typosthes.gr",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-5329daf392c6",
+      "title": "Julefilmer , Netflix | De 50 beste julefilmene i 2026 : Her kan du strømme dem",
+      "url": "https://www.oa.no/julefilmer/netflix/viaplay/de-50-beste-julefilmene-i-2026-her-kan-du-stromme-dem/s/80-95-302315",
+      "source": "oa.no",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-98df5432369d",
+      "title": "Il est temps de balayer devant notre porte ! ( Dixit Vox Europæa Populorum )",
+      "url": "https://www.agoravox.fr/tribune-libre/article/il-est-temps-de-balayer-devant-274216",
+      "source": "agoravox.fr",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-e5708eb1e041",
+      "title": "트로트 여왕  장윤정 남가주 온다",
+      "url": "https://www.koreatimes.com/article/11633965",
+      "source": "koreatimes.com",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-b2234e33b3ef",
+      "title": "《 发展权的中国实践与全球愿景 》 智库报告",
+      "url": "http://news.cyol.com/gb/news/articles/2026-12/04/content_YOdwvxCm9V.html",
+      "source": "news.cyol.com",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-8b3ab962cf63",
+      "title": "« Trump , παραδέξου την ήττα σου » - Σοκ IRGC στο Hormuz , κόλαση με 150 τάνκερ – Στα τρία οι ΗΠΑ για Ιράν και η « βόμβα » των 100 δολ",
+      "url": "https://www.bankingnews.gr/diethni/articles/914926/trump-paradeksou-tin-itta-sou-sok-irgc-sto-hormuz-kolasi-gia-150-tanker-sta-tria-oi-ipa-gia-to-iran-kai-i-vomva-ton-100-dol",
+      "source": "bankingnews.gr",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-9bf21e341811",
+      "title": "Ford in Köln : Diese ikonischen Modelle wurden in Niehl gebaut",
+      "url": "https://www.rundschau-online.de:443/koeln/nippes/niehl/ford-in-koeln-diese-ikonischen-modelle-wurden-in-niehl-gebaut-1431411",
+      "source": "rundschau-online.de",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-895e4648a70e",
+      "title": "OECD lifts global growth forecasts as economy weathers energy shock",
+      "url": "https://www.aol.com/articles/oecd-lifts-global-growth-forecasts-100521000.html",
+      "source": "aol.com",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1990fde793b9",
+      "title": "가든그로브 상공회의소 연말 네트워킹 행사",
+      "url": "https://www.koreatimes.com/article/11633929",
+      "source": "koreatimes.com",
+      "source_type": "news",
+      "published_at": "2026-12-04T11:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-357b6de5aa4a",
+      "title": "Nvidia faces challenges despite Huang return , from congressional scrutiny to lack of successor",
+      "url": "https://www.clickondetroit.com/news/politics/2026/12/04/nvidia-faces-challenges-despite-huangs-return-from-congressional-scrutiny-to-lack-of-successor/",
+      "source": "clickondetroit.com",
+      "source_type": "news",
+      "published_at": "2026-12-04T06:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -356,380 +747,6 @@
       "published_at": "2026-12-04T06:30:00Z",
       "categories": [
         "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-df664071e8fa",
-      "title": "尼日尔制裁中石油 ， 50亿回款难汇回 ？ 背后算盘揭秘 _ 新闻频道 _ 中华网",
-      "url": "https://news.china.com/socialgd/10000169/20261204/50003417.html",
-      "source": "news.china.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-eb7aa61e64fb",
-      "title": "Oil extends decline as rising US supply offsets Middle East disruptions",
-      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-extends-decline-rising-us-supply-offsets-middle-east-disruptions",
-      "source": "businesstimes.com.sg",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-3133d7195424",
-      "title": "ASX Runners of the Week : Green & Gold , Evion , Boresight & Maronan",
-      "url": "https://www.smh.com.au/business/companies/asx-runners-of-the-week-green-and-gold-evion-boresight-and-maronan-20261204-p61jyn.html",
-      "source": "smh.com.au",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-0ec06607d3c0",
-      "title": "India records $7 . 8 billion net FPI inflows so far this fiscal , RBI expects BoP surplus",
-      "url": "https://www.orissapost.com/india-records-7-8-billion-net-fpi-inflows-so-far-this-fiscal-rbi-expects-bop-surplus/",
-      "source": "orissapost.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c33cd349df02",
-      "title": "India - EU FTA a",
-      "url": "http://www.greekherald.com/news/279482901/india-eu-fta-a-game-changer-integrates-markets-of-two-billion-people-italian-envoy-to-india-antonio-bartoli",
-      "source": "greekherald.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-66d18519bb7a",
-      "title": "What on this weekend : Christmas markets , festive music and family fun across South Warwickshire",
-      "url": "https://www.stratford-herald.com/news/what-s-on-this-weekend-christmas-markets-festive-music-and-9494173/",
-      "source": "stratford-herald.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-0e65b8a422cb",
-      "title": "Sikap Trump Berubah , AS Tak Lagi Mengejar Kesepakatan untuk Akhiri Perang Iran ?",
-      "url": "https://siap.viva.co.id/news/29466-sikap-trump-berubah-as-tak-lagi-mengejar-kesepakatan-untuk-akhiri-perang-iran",
-      "source": "siap.viva.co.id",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-ef847444886c",
-      "title": "Bessent Says Manufacturers Can Absorb a Substantial Share of Tariffs Through Lower Margins",
-      "url": "https://econotimes.com/Bessent-Says-Manufacturers-Can-Absorb-a-Substantial-Share-of-Tariffs-Through-Lower-Margins-1783201",
-      "source": "econotimes.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f8cc37c7ee1c",
-      "title": "« Найважча зима з часів Другої світової ». Мер Словʼянська – про реалії міста , до якого підходить армія РФ",
-      "url": "https://www.radiosvoboda.org/a/slovyansk-vadym-lyakh-zhyttya-v-misti-evakuatsiya/33912766.html",
-      "source": "radiosvoboda.org",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-8398e34ef815",
-      "title": "행정수도 세종 , 고속철도 시대 성큼 ... 5차 국가철도망 계획안 반영",
-      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291415&PAGE_CD=N0002&BLCK_NO=&CMPT_CD=M0147",
-      "source": "ohmynews.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d27031ab95e1",
-      "title": "记者观察 ： 中期选举后 美国两党重新布局",
-      "url": "http://www.banyuetan.org/gj/detail/20261204/1000200033136201796348848042777860_1.html",
-      "source": "banyuetan.org",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-066723f011aa",
-      "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
-      "url": "http://www.sitkasentinel.com/stories/iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions,190751",
-      "source": "sitkasentinel.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a2e4eb0f2078",
-      "title": "特朗普关税生效在即 ， 全球最大最大生产商拆台 ： 绕不开中国 - CFi . CN 中财网",
-      "url": "http://www.cfi.net.cn/p20261204000410.html",
-      "source": "cfi.net.cn",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-fbd9f6f79fa2",
-      "title": "Ukraine - Krieg : Westen will stärker gegen Russlands Schattenflotte vorgehen",
-      "url": "https://www.rhein-zeitung.de/deutschland-welt/politik/westen-will-staerker-gegen-russlands-schattenflotte-vorgehen_arid-4175165.html",
-      "source": "rhein-zeitung.de",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-0ee56f3b9d23",
-      "title": "BK - 16 - Xuồng cao tốc đa năng đã qua thực chiến của Nga",
-      "url": "https://www.qdnd.vn/quan-su-the-gioi/vu-khi-trang-bi/bk-16-xuong-cao-toc-da-nang-da-qua-thuc-chien-cua-nga-1067320",
-      "source": "qdnd.vn",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-bac21eb1ac6a",
-      "title": "Drahá sázka Volkswagenu na návrat v Číně . Zatímco Němci pálí miliardy , Toyota či Renault volí pragmatičtější cestu",
-      "url": "https://www.e15.cz/byznys/reality-a-stavebnictvi/draha-sazka-volkswagenu-na-navrat-v-cine-zatimco-nemci-pali-miliardy-toyota-ci-renault-voli-pragmatictejsi-cestu-1437804",
-      "source": "e15.cz",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a02dabc83c3f",
-      "title": "Yey kala yihiin labada gabdhood ee ugu cadcad inay qabtaan xilka xoghayaha guud ee QM",
-      "url": "https://www.bbc.com/somali/articles/cm1dvkrp59pno",
-      "source": "bbc.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-61036f1f0359",
-      "title": "Korean won advances to 2 - year high , defying dollar strength",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/korean-won-advances-to-2-year-high-defying-dollar-strength",
-      "source": "freemalaysiatoday.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:15:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d5ba3a180cc8",
-      "title": "韩元兑美元创两年新高 芯片巨头年底换汇成推手",
-      "url": "https://original.ifeng.com/c/8ya2JSGV98P",
-      "source": "original.ifeng.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:15:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c3b5fe8ae419",
-      "title": "오픈AI  매출 부진 소식에 … 잘 나가던 코스피 , 하락 전환",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=02863446645675240&mediaCodeNo=257",
-      "source": "edaily.co.kr",
-      "source_type": "news",
-      "published_at": "2026-12-04T05:30:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c0bb623c82a0",
-      "title": "[ 글로벌 마켓 리포트 12월 4일 ]",
-      "url": "https://www.newspim.com/news/view/20261204000132",
-      "source": "newspim.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T01:30:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-8330ffdd2458",
-      "title": "牛皮股變飆股 ！ 專家點名5檔 「 抗震台股 」 | ETtoday財經雲",
-      "url": "https://finance.ettoday.net/news/3283203",
-      "source": "finance.ettoday.net",
-      "source_type": "news",
-      "published_at": "2026-12-04T01:30:00Z",
-      "categories": [
-        "fx"
       ],
       "importance": 3,
       "facts": null,
