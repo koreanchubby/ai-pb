@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T20:36:58Z",
+  "generated_at": "2026-12-06T02:23:01Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": false,
-      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
+      "ok": true,
+      "count": 15
     },
     {
       "source": "한국은행 ECOS",
@@ -188,6 +188,159 @@
         "rates"
       ],
       "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-314a9b27b688",
+      "title": "Adeleke vows to restore Osun as Nigeria top cocoa producer",
+      "url": "https://punchng.com/adeleke-vows-to-restore-osun-as-nigerias-leading-cocoa-producer/",
+      "source": "punchng.com",
+      "source_type": "news",
+      "published_at": "2026-12-05T21:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-2eeaa8fe3e92",
+      "title": "Iran claims 5 oil tankers have exploded , and other Mideast news",
+      "url": "http://www.goskagit.com/news/nation/iran-claims-5-oil-tankers-have-exploded-and-other-mideast-news/article_474813e0-8aac-5df3-81ae-61ad46bd504c.html",
+      "source": "goskagit.com",
+      "source_type": "news",
+      "published_at": "2026-12-05T21:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f0f54cba4254",
+      "title": "India hikes rates sharply as inflation risks mount",
+      "url": "https://www.thedailystar.net/business/global-economy/news/india-hikes-rates-sharply-inflation-risks-mount-4353621",
+      "source": "thedailystar.net",
+      "source_type": "news",
+      "published_at": "2026-12-05T21:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-8b3c0409539a",
+      "title": "MI6 tracking  potentially catastrophic risk linked to AI – spy chief | Richmond and Twickenham Times",
+      "url": "https://www.richmondandtwickenhamtimes.co.uk/news/national/26792212.mi6-tracking-potentially-catastrophic-risks-linked-ai---spy-chief/",
+      "source": "richmondandtwickenhamtimes.co.uk",
+      "source_type": "news",
+      "published_at": "2026-12-05T21:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1dcb0df3a1d0",
+      "title": "MI6 tracking  potentially catastrophic risk linked to AI – spy chief",
+      "url": "https://www.halsteadgazette.co.uk/news/national/26792212.mi6-tracking-potentially-catastrophic-risks-linked-ai---spy-chief/",
+      "source": "halsteadgazette.co.uk",
+      "source_type": "news",
+      "published_at": "2026-12-05T21:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-46bda804bfb4",
+      "title": "What $5 , 000 Invested in Enterprise Products Partners Pays You in Dividends Every Year",
+      "url": "https://www.aol.com/articles/5-000-invested-enterprise-products-202002000.html",
+      "source": "aol.com",
+      "source_type": "news",
+      "published_at": "2026-12-05T21:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a4c4373c6d84",
+      "title": "MI6 tracking  potentially catastrophic risk linked to AI – spy chief | Darlington and Stockton Times",
+      "url": "https://www.darlingtonandstocktontimes.co.uk/news/national/26792212.mi6-tracking-potentially-catastrophic-risks-linked-ai---spy-chief/",
+      "source": "darlingtonandstocktontimes.co.uk",
+      "source_type": "news",
+      "published_at": "2026-12-05T21:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-64419bd939b2",
+      "title": "Five More Oil Tankers Explode In Eastern Strait Of Hormuz On Saturday : IRGC",
+      "url": "https://www.zerohedge.com/geopolitical/five-more-oil-tankers-explode-eastern-strait-hormuz-saturday-irgc",
+      "source": "zerohedge.com",
+      "source_type": "news",
+      "published_at": "2026-12-05T21:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-11c657503293",
+      "title": "AMBER ALERT : Johnny Depp retakes Hollywood as mud - slinging ex goes MIA",
+      "url": "https://www.theblaze.com/lifestyle/amber-alert-johnny-depp-retakes-hollywood-as-mud-slinging-ex-goes-mia",
+      "source": "theblaze.com",
+      "source_type": "news",
+      "published_at": "2026-12-05T21:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -594,159 +747,6 @@
       "published_at": "2026-12-04T06:30:00Z",
       "categories": [
         "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-b3ab2fab3add",
-      "title": "# 盧比 新聞 | 鉅亨網",
-      "url": "https://news.cnyes.com/tag/%E7%9B%A7%E6%AF%94",
-      "source": "news.cnyes.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a3c076a8c5b6",
-      "title": "RBI MPC : Gov Malhotra announces four measures to make foreign investments easier",
-      "url": "https://www.businesstoday.in/latest/economy/story/rbi-mpc-gov-malhotra-announces-four-measures-to-make-foreign-investments-easier-571218-2026-12-04",
-      "source": "businesstoday.in",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-5656bbf72b57",
-      "title": "Indian markets open marginally higher as investors await RBI policy decision amid inflation concerns",
-      "url": "http://www.hongkongherald.com/news/279482866/indian-markets-open-marginally-higher-as-investors-await-rbi-policy-decision-amid-inflation-concerns",
-      "source": "hongkongherald.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f0cc35f6dfc4",
-      "title": "RBI MPC Meeting 2026 Live Updates : Repo Rate Decision , Inflation Outlook , GDP Forecast And Key Announcements By Governor Sanjay Malhotra",
-      "url": "https://www.jagranjosh.com/general-knowledge/rbi-mpc-meeting-2026-live-updates-repo-rate-decision-inflation-outlook-gdp-forecast-and-key-announcements-by-governor-sanjay-malhotra-1820014439-1",
-      "source": "jagranjosh.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d92dc4bd8e88",
-      "title": "Where the gas money goes",
-      "url": "https://tribune.com.pk/story/2643770/where-the-gas-money-goes",
-      "source": "tribune.com.pk",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-8e5fe6d570cc",
-      "title": "RBI Hikes Repo Rate by 50 Basis Points : Key Highlights , Inflation and Home Loan EMI Impact",
-      "url": "https://www.indiainfoline.com/news/economy/rbi-hikes-repo-rate-by-50-basis-points-key-highlights-inflation-and-home-loan-emi-impact",
-      "source": "indiainfoline.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a5cdc45c0e9b",
-      "title": "RBI MPC MEETING LIVE : ਆਮ ਆਦਮੀ ਦੀ ਜੇਬ ਹੋਵੇਗੀ ਹੋਰ ਢਿੱਲੀ , RBI ਨੇ ਵਧਾਈ ਰੈਪੋ ਦਰ ; ਹੋਮ ਤੇ ਆਟੋ ਲੋਨ ਦੀ ਵਧੇਗੀ EMI - RBI MPC Meeting LIVE : Reserve Bank to Announce Policy Rate at 10 AM Today ! Hike Expected , Your Loan EMIs Could Rise",
-      "url": "https://www.punjabijagran.com/business/general-rbi-mpc-meeting-live-reserve-bank-to-announce-policy-rate-at-10-am-today-hike-expected-your-loan-emis-could-rise-9723469.html",
-      "source": "punjabijagran.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d0a452882194",
-      "title": "Dangote eyes world largest refinery after record Africa IPO",
-      "url": "http://www.mexicostar.com/news/279477915/dangote-eyes-world-s-largest-refinery-after-record-africa-ipo",
-      "source": "mexicostar.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-380e2792b2d5",
-      "title": "Hải quan khu vực X : Tạo thuận lợi cho doanh nghiệp , thu ngân sách vượt chỉ tiêu phấn đấu",
-      "url": "https://thoibaotaichinhvietnam.vn/hai-quan-khu-vuc-x-tao-thuan-loi-cho-doanh-nghiep-thu-ngan-sach-vuot-chi-tieu-phan-dau-207843-207843.html",
-      "source": "thoibaotaichinhvietnam.vn",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "oil"
       ],
       "importance": 3,
       "facts": null,
