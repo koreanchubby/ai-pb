@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T12:04:36Z",
+  "generated_at": "2026-12-06T20:38:19Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 18
+      "count": 20
     },
     {
       "source": "한국은행 ECOS",
@@ -141,6 +141,24 @@
       }
     },
     {
+      "id": "news-7d8af0ca383c",
+      "title": "[ 속보 ]  일본은행 , 기준금리 1 . 5 % 로 인상 방침",
+      "url": "http://inews24.com/view/2034373",
+      "source": "inews24.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "oil",
+        "rates"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
       "id": "news-a4fda9de5f1b",
       "title": "Rate hike respite on the cards as economic risks remain",
       "url": "https://www.hardenexpress.com.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
@@ -206,6 +224,244 @@
         "rates"
       ],
       "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f507c8718b48",
+      "title": "Πέντε πετρελαιοφόρα επλήγησαν στα Στενά του Ορμούζ , σύμφωνα με το Ιράν",
+      "url": "https://www.euro2day.gr/news/world/article/2383467/pente-petrelaiofora-eplhghsan-sta-stena-toy-ormoyz.html",
+      "source": "euro2day.gr",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-aeefad521ec9",
+      "title": "ðŸŽ¥U . S . forces destroy another Iranian sea drone in Straight of Hormuz",
+      "url": "https://hayspost.com/posts/8ccd3727-a6ce-4199-ad37-9f18f7c73fbe",
+      "source": "hayspost.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f566742ebfc1",
+      "title": "AI has upended the security of our online world",
+      "url": "https://www.stcatharinesstandard.ca/opinion/columnists/this-is-what-s-behind-the-sudden-rash-of-cyberattacks-better-prepare-for-some-chaos/article_a0844b32-c26c-5c4c-beda-ec9ea7ef3cfb.html",
+      "source": "stcatharinesstandard.ca",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-06fbe3fd789c",
+      "title": "Bien sërish çmimet e naftës në bursa , në Kosovë lirimi po reflektohet ngadalë",
+      "url": "https://gazeta10.com/bien-serish-cmimet-e-naftes-ne-bursa-ne-kosove-lirimi-po-reflektohet-ngadale/",
+      "source": "gazeta10.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a4f77dbfbf28",
+      "title": "हरियाणा की जनता ने साथ दिया तो बुढ़ापा पेंशन करेंगे 6500 रूपए , दुष्यंत चौटाला ने किया बड़ा ऐलान - old age pension will be rs 6500 dushyant chautala",
+      "url": "https://haryana.punjabkesari.in/haryana/news/old-age-pension-will-be-rs-6500-dushyant-chautala-2406443",
+      "source": "haryana.punjabkesari.in",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-e05ac487d829",
+      "title": "Who are the greatest drummers of all time ? Here are some of our picks . What are yours ?",
+      "url": "https://www.mainlinemedianews.com/2026/12/06/who-are-the-greatest-drummers-of-all-time-here-are-some-of-our-picks-what-are-yours/",
+      "source": "mainlinemedianews.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-e16ab8a15b3b",
+      "title": "下周资本市场大事提醒 ： 中美11月CPI出炉 ； 恒生科技指数成份股扩容至50只 ； 美联储年内最后一次决议来袭",
+      "url": "https://baijiahao.baidu.com/s?id=1883832648960643750",
+      "source": "baijiahao.baidu.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-dd1d404bc19b",
+      "title": "Armenia ties with Iran draw scrutiny on Capitol Hill amid US sanctions push",
+      "url": "http://www.jpost.com/middle-east/iran-news/article-917289",
+      "source": "jpost.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-409b6ad5f5e2",
+      "title": "Giá xăng dầu tối nay 6 / 12 : E10 RON 95 và E5 RON 92 giảm ập sàn ,  bay màu  gần 8 . 500 đồng / lít , giá đầy bình ô tô Mazda",
+      "url": "https://www.techz.vn/192-1226-5-gia-xang-dau-toi-nay-6-12-e10-ron-95-va-e5-ron-92-giam-sap-san-bay-mau-gan-8500-dong-lit-gia-day-binh-o-to-mazda-ylt719846.html",
+      "source": "techz.vn",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-5d590289e58f",
+      "title": "Lloyd List : Στους 10 ισχυρότερους της παγκόσμιας ναυτιλίας ο Βαγγέλης Μαρινάκης και η Μαρία Αγγελικούση - Lloyd List : stous 10 ischyroterous tis pagkosmias naftilias o vangelis marinakis kai i maria angelikousi",
+      "url": "https://www.inewsgr.com/93/Lloyds-List-stous-10-ischyroterous-tis-pagkosmias-naftilias-o-vangelis-marinakis-kai-i-maria-angelikousi.htm",
+      "source": "inewsgr.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-c9cf9dbd004f",
+      "title": "Prediction : 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
+      "url": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now/",
+      "source": "fool.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7206bb450950",
+      "title": "Nvidia Q - 10 Report Is Late . Here What You Need to Know .",
+      "url": "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know/",
+      "source": "fool.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-ef79a395793c",
+      "title": "Ціни на пальне 6 грудня 2026 року : скільки коштують бензин , дизель та газ на АЗС",
+      "url": "https://glavcom.ua/economics/personal-money/tsini-na-palne-6-hrudnja-2026-roku-skilki-koshtujut-benzin-dizel-ta-haz-na-azs-1160300.html",
+      "source": "glavcom.ua",
+      "source_type": "news",
+      "published_at": "2026-12-06T07:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-685090c27d22",
+      "title": "2060年我国能源自给率将提升至95 %",
+      "url": "https://baijiahao.baidu.com/s?id=1883716688571247969",
+      "source": "baijiahao.baidu.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T07:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -349,14 +605,14 @@
       "change_condition": null
     },
     {
-      "id": "news-330141a4f504",
-      "title": "Edge AI Daily 早报 （ 12月6日 ）- 钛媒体官方网站",
-      "url": "https://www.tmtpost.com/8230339.html",
-      "source": "tmtpost.com",
+      "id": "news-06108c5414fa",
+      "title": "Pragmatic policies key to overcoming the formidable challenge of achieving higher growth",
+      "url": "https://www.sundaytimes.lk/261206/columns/pragmatic-policies-key-to-overcoming-the-formidable-challenge-of-achieving-higher-growth-666144.html",
+      "source": "sundaytimes.lk",
       "source_type": "news",
       "published_at": "2026-12-06T04:15:00Z",
       "categories": [
-        "semis"
+        "oil"
       ],
       "importance": 3,
       "facts": null,
@@ -366,14 +622,31 @@
       "change_condition": null
     },
     {
-      "id": "news-06108c5414fa",
-      "title": "Pragmatic policies key to overcoming the formidable challenge of achieving higher growth",
-      "url": "https://www.sundaytimes.lk/261206/columns/pragmatic-policies-key-to-overcoming-the-formidable-challenge-of-achieving-higher-growth-666144.html",
-      "source": "sundaytimes.lk",
+      "id": "news-c09514f9cfd2",
+      "title": "होर्मुज में क्रूड ऑयल ट्रांसफर करने के दौरान पांच तेल टैंकरों में धमाका , ईरान का दावा - गलत रास्ते पर जा रहे थे जहाज - explosions occur on five tankers in the strait of hormuz iran claims the incident happened during the transfer of crude oil",
+      "url": "https://www.jagran.com/world/middle-east-explosions-occur-on-five-tankers-in-the-strait-of-hormuz-iran-claims-the-incident-happened-during-the-transfer-of-crude-oil-40459375.html",
+      "source": "jagran.com",
       "source_type": "news",
       "published_at": "2026-12-06T04:15:00Z",
       "categories": [
-        "geopolitics"
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-330141a4f504",
+      "title": "Edge AI Daily 早报 （ 12月6日 ）- 钛媒体官方网站",
+      "url": "https://www.tmtpost.com/8230339.html",
+      "source": "tmtpost.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T04:15:00Z",
+      "categories": [
+        "semis"
       ],
       "importance": 3,
       "facts": null,
@@ -476,278 +749,6 @@
       "published_at": "2026-12-05T21:30:00Z",
       "categories": [
         "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-2eeaa8fe3e92",
-      "title": "Iran claims 5 oil tankers have exploded , and other Mideast news",
-      "url": "http://www.goskagit.com/news/nation/iran-claims-5-oil-tankers-have-exploded-and-other-mideast-news/article_474813e0-8aac-5df3-81ae-61ad46bd504c.html",
-      "source": "goskagit.com",
-      "source_type": "news",
-      "published_at": "2026-12-05T21:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f0f54cba4254",
-      "title": "India hikes rates sharply as inflation risks mount",
-      "url": "https://www.thedailystar.net/business/global-economy/news/india-hikes-rates-sharply-inflation-risks-mount-4353621",
-      "source": "thedailystar.net",
-      "source_type": "news",
-      "published_at": "2026-12-05T21:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-8b3c0409539a",
-      "title": "MI6 tracking  potentially catastrophic risk linked to AI – spy chief | Richmond and Twickenham Times",
-      "url": "https://www.richmondandtwickenhamtimes.co.uk/news/national/26792212.mi6-tracking-potentially-catastrophic-risks-linked-ai---spy-chief/",
-      "source": "richmondandtwickenhamtimes.co.uk",
-      "source_type": "news",
-      "published_at": "2026-12-05T21:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1dcb0df3a1d0",
-      "title": "MI6 tracking  potentially catastrophic risk linked to AI – spy chief",
-      "url": "https://www.halsteadgazette.co.uk/news/national/26792212.mi6-tracking-potentially-catastrophic-risks-linked-ai---spy-chief/",
-      "source": "halsteadgazette.co.uk",
-      "source_type": "news",
-      "published_at": "2026-12-05T21:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-46bda804bfb4",
-      "title": "What $5 , 000 Invested in Enterprise Products Partners Pays You in Dividends Every Year",
-      "url": "https://www.aol.com/articles/5-000-invested-enterprise-products-202002000.html",
-      "source": "aol.com",
-      "source_type": "news",
-      "published_at": "2026-12-05T21:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a4c4373c6d84",
-      "title": "MI6 tracking  potentially catastrophic risk linked to AI – spy chief | Darlington and Stockton Times",
-      "url": "https://www.darlingtonandstocktontimes.co.uk/news/national/26792212.mi6-tracking-potentially-catastrophic-risks-linked-ai---spy-chief/",
-      "source": "darlingtonandstocktontimes.co.uk",
-      "source_type": "news",
-      "published_at": "2026-12-05T21:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-64419bd939b2",
-      "title": "Five More Oil Tankers Explode In Eastern Strait Of Hormuz On Saturday : IRGC",
-      "url": "https://www.zerohedge.com/geopolitical/five-more-oil-tankers-explode-eastern-strait-hormuz-saturday-irgc",
-      "source": "zerohedge.com",
-      "source_type": "news",
-      "published_at": "2026-12-05T21:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-11c657503293",
-      "title": "AMBER ALERT : Johnny Depp retakes Hollywood as mud - slinging ex goes MIA",
-      "url": "https://www.theblaze.com/lifestyle/amber-alert-johnny-depp-retakes-hollywood-as-mud-slinging-ex-goes-mia",
-      "source": "theblaze.com",
-      "source_type": "news",
-      "published_at": "2026-12-05T21:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d9969a5c9052",
-      "title": "President Trump Investment Team Buys 2 Ultra - Popular Artificial Intelligence ( AI ) Stocks",
-      "url": "https://www.aol.com/articles/president-trumps-investment-team-buys-101701000.html",
-      "source": "aol.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f1853cba1ca6",
-      "title": "Crypto Selloff Deepens as AI Profitability Concerns Rattle Investors",
-      "url": "https://www.arabtimesonline.com/news/crypto-selloff-deepens-as-ai-profitability-concerns-rattle-investors/",
-      "source": "arabtimesonline.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-422bc56d015b",
-      "title": "Warren presses Huang on chips to China in first public hearing",
-      "url": "http://www.chinanationalnews.com/news/279482053/warren-presses-huang-on-chips-to-china-in-first-public-hearing",
-      "source": "chinanationalnews.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-adb183437197",
-      "title": "Nvidia - Affäre : US - Senatoren zweifeln an Huangs Glaubwürdigkeit",
-      "url": "http://www.kreisbote.de/politik/nvidia-affaere-us-senatoren-zweifeln-an-huangs-glaubwuerdigkeit-zr-94622487.html",
-      "source": "kreisbote.de",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-0af0d967a865",
-      "title": "Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race",
-      "url": "https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503",
-      "source": "ianslive.in",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-93dc08933334",
-      "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
-      "url": "https://www.aol.com/articles/us-chip-curbs-prompt-tighter-083301000.html",
-      "source": "aol.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-630271e2d328",
-      "title": "Alibaba Stock Is Still Near a 52 - Week Low . Here Why Id Buy Before the End of This Year .",
-      "url": "https://www.fool.com/investing/2026/12/04/alibaba-stock-is-still-near-a-52-week-low-here-s-why-i-d-buy-before-the-end-of-this-year/",
-      "source": "fool.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-461d50830014",
-      "title": "AI Budgets Shift Beyond IT : Insights from Lenovo Srinivas Rao , ETTelecom",
-      "url": "https://telecom.economictimes.indiatimes.com/news/enterprise-services/ai-budgets-drifting-beyond-legacy-it-spends-lenovos-srinivas-rao/136443423",
-      "source": "telecom.economictimes.indiatimes.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "semis"
       ],
       "importance": 3,
       "facts": null,
