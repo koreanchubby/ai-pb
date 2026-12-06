@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T02:23:01Z",
+  "generated_at": "2026-12-06T12:04:36Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 15
+      "count": 18
     },
     {
       "source": "한국은행 ECOS",
@@ -91,6 +91,31 @@
       "change_condition": null
     },
     {
+      "id": "market-4e3b20efefd0",
+      "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
+      "url": "https://ecos.bok.or.kr/#722Y001",
+      "source": "한국은행 ECOS",
+      "source_type": "market",
+      "published_at": "2026-12-03T15:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 5,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null,
+      "value": {
+        "latest": 3.25,
+        "previous": 3.25,
+        "change": 0.0,
+        "unit": "%",
+        "date": "20261204",
+        "alert_threshold": 0.25
+      }
+    },
+    {
       "id": "market-f8a34f043018",
       "title": "원/달러 환율(매매기준율) 1321원 (직전 대비 -5.1원)",
       "url": "https://ecos.bok.or.kr/#731Y001",
@@ -116,29 +141,22 @@
       }
     },
     {
-      "id": "market-bcd42ba273aa",
-      "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
-      "url": "https://ecos.bok.or.kr/#722Y001",
-      "source": "한국은행 ECOS",
-      "source_type": "market",
-      "published_at": "2026-12-02T15:00:00Z",
+      "id": "news-a4fda9de5f1b",
+      "title": "Rate hike respite on the cards as economic risks remain",
+      "url": "https://www.hardenexpress.com.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
+      "source": "hardenexpress.com.au",
+      "source_type": "news",
+      "published_at": "2026-12-06T04:15:00Z",
       "categories": [
+        "geopolitics",
         "rates"
       ],
-      "importance": 5,
+      "importance": 4,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
       "counter_evidence": null,
-      "change_condition": null,
-      "value": {
-        "latest": 3.25,
-        "previous": 3.25,
-        "change": 0.0,
-        "unit": "%",
-        "date": "20261203",
-        "alert_threshold": 0.25
-      }
+      "change_condition": null
     },
     {
       "id": "news-076259fe253a",
@@ -188,6 +206,261 @@
         "rates"
       ],
       "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7f7f29a878c4",
+      "title": "Переговори України з РФ - Зеленський закликав Трампа змінити тактику щодо Путіна",
+      "url": "https://www.obozrevatel.com/ukr/section-politics-news/news-tse-ne-pratsyuye-zelenskyy-zaklykav-trampa-zminyty-taktyku-shchodo-putina-06-12-2026.html",
+      "source": "obozrevatel.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T07:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7d31ffa04e3a",
+      "title": "Đà Nẵng định vị thành Điện Hải là  không gian di sản sống",
+      "url": "https://vnexpress.net/da-nang-dinh-vi-thanh-dien-hai-la-khong-gian-di-san-song-5152910.html",
+      "source": "vnexpress.net",
+      "source_type": "news",
+      "published_at": "2026-12-06T07:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-161a1a751c1d",
+      "title": "Hàng hóa Bắc Ninh trước cơ hội mở rộng thị trường UAE : Chuyển lợi thế sản xuất thành năng lực cạnh tranh",
+      "url": "https://baophapluat.vn/hang-hoa-bac-ninh-truoc-co-hoi-mo-rong-thi-truong-uae-chuyen-loi-the-san-xuat-thanh-nang-luc-canh-tranh.html",
+      "source": "baophapluat.vn",
+      "source_type": "news",
+      "published_at": "2026-12-06T07:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-b678749e786b",
+      "title": "日退役陸上幕僚長示警2028年台海危機升溫 籲檢討 「 非核三原則 」： 不能讓中國認為有機可乘 | 國際",
+      "url": "https://newtalk.tw/news/view/2026-12-06/1075625",
+      "source": "newtalk.tw",
+      "source_type": "news",
+      "published_at": "2026-12-06T07:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-eb4546c70c15",
+      "title": "Зеленський підказав Трампу , як змусити Путіна до поступок",
+      "url": "https://glavcom.ua/world/world-politics/zelenskij-pidkazav-trampu-jak-zmusiti-putina-do-postupok-1160305.html",
+      "source": "glavcom.ua",
+      "source_type": "news",
+      "published_at": "2026-12-06T07:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-606b822cc793",
+      "title": "내란 특수본 ,  YTN 민영화 부당 개입 의혹  추경호 소환 조사｜동아일보",
+      "url": "https://www.donga.com/news/Politics/article/all/20261206/135150236/1",
+      "source": "donga.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T07:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-aa77a6f17cf7",
+      "title": "اے آئی کا خطرہ ، برطانوی انٹیلی جنس چیف کا شہریوں کو بنیادی اشیا ذخیرہ کرنے کا مشورہ - Technology",
+      "url": "https://www.aaj.tv/news/30528929/the-ai-threat-british-intelligence-chief-advises-citizens-to-stockpile-essential-items",
+      "source": "aaj.tv",
+      "source_type": "news",
+      "published_at": "2026-12-06T07:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-8e4388a45c65",
+      "title": "KBS 뉴스",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731198",
+      "source": "news.kbs.co.kr",
+      "source_type": "news",
+      "published_at": "2026-12-06T07:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-330141a4f504",
+      "title": "Edge AI Daily 早报 （ 12月6日 ）- 钛媒体官方网站",
+      "url": "https://www.tmtpost.com/8230339.html",
+      "source": "tmtpost.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T04:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-06108c5414fa",
+      "title": "Pragmatic policies key to overcoming the formidable challenge of achieving higher growth",
+      "url": "https://www.sundaytimes.lk/261206/columns/pragmatic-policies-key-to-overcoming-the-formidable-challenge-of-achieving-higher-growth-666144.html",
+      "source": "sundaytimes.lk",
+      "source_type": "news",
+      "published_at": "2026-12-06T04:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-c6039655b730",
+      "title": "银河证券钢铁行业2027年度策略 ： 需求有望触底回升 ， 静待业绩改善",
+      "url": "https://finance.jrj.com.cn/2026/12/06094559391994.shtml",
+      "source": "finance.jrj.com.cn",
+      "source_type": "news",
+      "published_at": "2026-12-06T04:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-6257d0e164d1",
+      "title": "Budget relief for truckies but no fuel joy for drivers",
+      "url": "https://www.bunburymail.com.au/story/9403821/budget-relief-for-truckies-but-no-fuel-joy-for-drivers/",
+      "source": "bunburymail.com.au",
+      "source_type": "news",
+      "published_at": "2026-12-06T04:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-68d1805fa57b",
+      "title": "Russia unlikely to end Ukraine war until spring , CIA",
+      "url": "https://www.centralwesterndaily.com.au/story/9403784/russia-unlikely-to-end-ukraine-war-until-spring-cia/",
+      "source": "centralwesterndaily.com.au",
+      "source_type": "news",
+      "published_at": "2026-12-06T04:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1a82c98bc100",
+      "title": "Nvidia Is 42 % Off Its All - Time High . What Would Make This Dip Worth Buying ?",
+      "url": "https://www.aol.com/articles/nvidia-42-off-time-high-201802000.html",
+      "source": "aol.com",
+      "source_type": "news",
+      "published_at": "2026-12-05T21:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-20c07bc73ac7",
+      "title": "( 주간증시전망 ) 코스피 반등 재도전 … 연준에 달린 연말 랠리",
+      "url": "http://www.newstomato.com/ReadNews.aspx?no=1323104",
+      "source": "newstomato.com",
+      "source_type": "news",
+      "published_at": "2026-12-05T21:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -475,278 +748,6 @@
       "published_at": "2026-12-04T11:00:00Z",
       "categories": [
         "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-26533d4cec64",
-      "title": "연말 맞아 안전 · 절도 각별 조심",
-      "url": "https://www.koreatimes.com/article/11633934",
-      "source": "koreatimes.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-2125220ea922",
-      "title": "AP News Summary at 2 : 06 a . m . EST",
-      "url": "https://www.ktvo.com/news/nation-world/ap-news-summary-at-2-06-a-m-est/article_bbf52f7e-e2a0-5d21-9e4d-cef457c77942.html",
-      "source": "ktvo.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-fb944776ac4e",
-      "title": "Αμερικανοί στρατιώτες « καίνε » το Πεντάγωνο – Ανοχύρωτοι απέναντι στα ιρανικά drones , χάος στη διάσωση των τραυματιών",
-      "url": "https://www.bankingnews.gr/diethni/articles/914928/amerikanoi-stratiotes-kaine-to-pentagono-anoxyrotoi-apenanti-sta-iranika-drones-xaos-sti-diasosi-ton-travmation%20title=",
-      "source": "bankingnews.gr",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-ce30cf305c52",
-      "title": "Франция и Британия собирают союзников в Париже для давления на « теневой флот » РФ",
-      "url": "https://pressorg24.com/news?id=854107",
-      "source": "pressorg24.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-11d8a2bbe308",
-      "title": "WSJ : Рубио усомнился в готовности России к переговорам по Украине",
-      "url": "https://news.mail.ru/politics/73350097/",
-      "source": "news.mail.ru",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-8527e92aebcb",
-      "title": "ΟΟΣΑ : Ανάπτυξη 2 % και υποχώρηση του πληθωρισμού στο 2 , 9 % στην Ελλάδα το 2027",
-      "url": "https://www.typosthes.gr/oikonomia/450792_oosa-anaptyxi-2-kai-ypohorisi-toy-plithorismoy-sto-29-stin-ellada-2027",
-      "source": "typosthes.gr",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-5329daf392c6",
-      "title": "Julefilmer , Netflix | De 50 beste julefilmene i 2026 : Her kan du strømme dem",
-      "url": "https://www.oa.no/julefilmer/netflix/viaplay/de-50-beste-julefilmene-i-2026-her-kan-du-stromme-dem/s/80-95-302315",
-      "source": "oa.no",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-98df5432369d",
-      "title": "Il est temps de balayer devant notre porte ! ( Dixit Vox Europæa Populorum )",
-      "url": "https://www.agoravox.fr/tribune-libre/article/il-est-temps-de-balayer-devant-274216",
-      "source": "agoravox.fr",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-e5708eb1e041",
-      "title": "트로트 여왕  장윤정 남가주 온다",
-      "url": "https://www.koreatimes.com/article/11633965",
-      "source": "koreatimes.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-b2234e33b3ef",
-      "title": "《 发展权的中国实践与全球愿景 》 智库报告",
-      "url": "http://news.cyol.com/gb/news/articles/2026-12/04/content_YOdwvxCm9V.html",
-      "source": "news.cyol.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-8b3ab962cf63",
-      "title": "« Trump , παραδέξου την ήττα σου » - Σοκ IRGC στο Hormuz , κόλαση με 150 τάνκερ – Στα τρία οι ΗΠΑ για Ιράν και η « βόμβα » των 100 δολ",
-      "url": "https://www.bankingnews.gr/diethni/articles/914926/trump-paradeksou-tin-itta-sou-sok-irgc-sto-hormuz-kolasi-gia-150-tanker-sta-tria-oi-ipa-gia-to-iran-kai-i-vomva-ton-100-dol",
-      "source": "bankingnews.gr",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-9bf21e341811",
-      "title": "Ford in Köln : Diese ikonischen Modelle wurden in Niehl gebaut",
-      "url": "https://www.rundschau-online.de:443/koeln/nippes/niehl/ford-in-koeln-diese-ikonischen-modelle-wurden-in-niehl-gebaut-1431411",
-      "source": "rundschau-online.de",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-895e4648a70e",
-      "title": "OECD lifts global growth forecasts as economy weathers energy shock",
-      "url": "https://www.aol.com/articles/oecd-lifts-global-growth-forecasts-100521000.html",
-      "source": "aol.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1990fde793b9",
-      "title": "가든그로브 상공회의소 연말 네트워킹 행사",
-      "url": "https://www.koreatimes.com/article/11633929",
-      "source": "koreatimes.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-357b6de5aa4a",
-      "title": "Nvidia faces challenges despite Huang return , from congressional scrutiny to lack of successor",
-      "url": "https://www.clickondetroit.com/news/politics/2026/12/04/nvidia-faces-challenges-despite-huangs-return-from-congressional-scrutiny-to-lack-of-successor/",
-      "source": "clickondetroit.com",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-42f396933c30",
-      "title": "코스피 · 코스닥 동반 매도 사이드카 … 5~6 % 대 급락 중",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=03247206645675240&mediaCodeNo=257",
-      "source": "edaily.co.kr",
-      "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
-      "categories": [
-        "fx"
       ],
       "importance": 3,
       "facts": null,
