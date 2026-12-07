@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T02:36:58Z",
+  "generated_at": "2026-12-07T13:40:55Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 15
+      "count": 13
     },
     {
       "source": "한국은행 ECOS",
@@ -116,12 +116,12 @@
       }
     },
     {
-      "id": "market-4e3b20efefd0",
+      "id": "market-ed4e68d871e1",
       "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
       "url": "https://ecos.bok.or.kr/#722Y001",
       "source": "한국은행 ECOS",
       "source_type": "market",
-      "published_at": "2026-12-03T15:00:00Z",
+      "published_at": "2026-12-04T15:00:00Z",
       "categories": [
         "rates"
       ],
@@ -136,9 +136,45 @@
         "previous": 3.25,
         "change": 0.0,
         "unit": "%",
-        "date": "20261204",
+        "date": "20261205",
         "alert_threshold": 0.25
       }
+    },
+    {
+      "id": "news-ef8afa80b818",
+      "title": "1 Reliable Growth ETF Id Own Even if the Market Crashed Tomorrow",
+      "url": "https://www.aol.com/articles/1-reliable-growth-etf-id-111502000.html",
+      "source": "aol.com",
+      "source_type": "news",
+      "published_at": "2026-12-07T11:45:00Z",
+      "categories": [
+        "semis",
+        "etf"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a357463cea76",
+      "title": "트럼프 300 % 관세압박에 삼성 · SK 고심 … 미국 추가투자 나서나",
+      "url": "https://www.koreatimes.com/article/11634206",
+      "source": "koreatimes.com",
+      "source_type": "news",
+      "published_at": "2026-12-07T11:45:00Z",
+      "categories": [
+        "semis",
+        "geopolitics"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
     },
     {
       "id": "news-7d8af0ca383c",
@@ -177,17 +213,84 @@
       "change_condition": null
     },
     {
-      "id": "news-076259fe253a",
-      "title": "비트코인 , 5만달러 선까지 위협",
-      "url": "https://www.koreatimes.com/article/11633941",
+      "id": "news-7f47c7d30474",
+      "title": "中 메모리 추격 빨라졌다 … CXMT , 예상 깨고 HBM3E 수율 40 %",
+      "url": "https://www.heraldk.com/article/2026120701510346196",
+      "source": "heraldk.com",
+      "source_type": "news",
+      "published_at": "2026-12-07T11:45:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-649392b6600e",
+      "title": "Stocks ease as caution prevails before Nvidia earnings",
+      "url": "https://www.bendigoadvertiser.com.au/story/9404897/stocks-ease-as-caution-prevails-before-nvidia-earnings/",
+      "source": "bendigoadvertiser.com.au",
+      "source_type": "news",
+      "published_at": "2026-12-07T11:45:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-5c98ffbb9334",
+      "title": "Stock Market Investors Get Bad News As President Trump Economy Hits a $2 Trillion Milestone",
+      "url": "https://www.aol.com/articles/stock-market-investors-bad-news-104502000.html",
+      "source": "aol.com",
+      "source_type": "news",
+      "published_at": "2026-12-07T11:45:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-dea18061c2a8",
+      "title": "[ TODAY엔비디아 ] 미 법무부 , 앨리스 황 수사 … 개장전 4 % 하락",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=03995046645676224&mediaCodeNo=257",
+      "source": "edaily.co.kr",
+      "source_type": "news",
+      "published_at": "2026-12-07T11:45:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-697f57516acc",
+      "title": "젠슨 황이 쏘아 올린  대중강경론",
+      "url": "https://www.koreatimes.com/article/11634212",
       "source": "koreatimes.com",
       "source_type": "news",
-      "published_at": "2026-12-04T11:00:00Z",
+      "published_at": "2026-12-07T11:45:00Z",
       "categories": [
-        "geopolitics",
-        "fx"
+        "semis"
       ],
-      "importance": 4,
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -195,17 +298,16 @@
       "change_condition": null
     },
     {
-      "id": "news-06ecc3b48ab7",
-      "title": "RBI MPC : Central bank lifts FY27 inflation forecast to 5 . 3 %, delivers second straight rate hike",
-      "url": "https://www.businesstoday.in/india/story/rbi-mpc-central-bank-lifts-fy27-inflation-forecast-to-5-3-sees-cpi-near-6-for-three-quarters-571190-2026-12-04",
-      "source": "businesstoday.in",
+      "id": "news-f1ed4d551611",
+      "title": "China vows to engage both US parties in Congress as chip curbs loom",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/07/china-vows-to-engage-both-us-parties-in-congress-as-chip-curbs-loom",
+      "source": "thestar.com.my",
       "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
+      "published_at": "2026-12-07T11:45:00Z",
       "categories": [
-        "oil",
-        "rates"
+        "semis"
       ],
-      "importance": 4,
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -213,17 +315,67 @@
       "change_condition": null
     },
     {
-      "id": "news-4e8f53e8598c",
-      "title": "3 reasons why stock market rebounded despite largest RBI rate hike since 2022",
-      "url": "https://www.businesstoday.in/markets/stocks/story/3-reasons-why-stock-market-rebounded-despite-largest-rbi-rate-hike-since-2022-571206-2026-12-04",
-      "source": "businesstoday.in",
+      "id": "news-41a1ff1756ad",
+      "title": "Tech stocks dominate trading as Wall Street 23 - hour day begins",
+      "url": "https://www.moneycontrol.com/news/markets/global-markets/tech-stocks-dominate-trading-as-wall-street-s-23-hour-day-begins-14098005.html",
+      "source": "moneycontrol.com",
       "source_type": "news",
-      "published_at": "2026-12-04T06:30:00Z",
+      "published_at": "2026-12-07T11:45:00Z",
       "categories": [
-        "oil",
-        "rates"
+        "semis"
       ],
-      "importance": 4,
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-c9f08ae100f3",
+      "title": "How Silicon Valley is tethered to China  Robot Valley",
+      "url": "https://www.latimes.com/business/story/2026-12-07/how-silicon-valley-is-tethered-to-chinas-robot-valley",
+      "source": "latimes.com",
+      "source_type": "news",
+      "published_at": "2026-12-07T11:45:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-c9cf9dbd004f",
+      "title": "Prediction : 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
+      "url": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now/",
+      "source": "fool.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7206bb450950",
+      "title": "Nvidia Q - 10 Report Is Late . Here What You Need to Know .",
+      "url": "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know/",
+      "source": "fool.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -596,159 +748,6 @@
       "published_at": "2026-12-06T16:00:00Z",
       "categories": [
         "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-dd1d404bc19b",
-      "title": "Armenia ties with Iran draw scrutiny on Capitol Hill amid US sanctions push",
-      "url": "http://www.jpost.com/middle-east/iran-news/article-917289",
-      "source": "jpost.com",
-      "source_type": "news",
-      "published_at": "2026-12-06T16:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-409b6ad5f5e2",
-      "title": "Giá xăng dầu tối nay 6 / 12 : E10 RON 95 và E5 RON 92 giảm ập sàn ,  bay màu  gần 8 . 500 đồng / lít , giá đầy bình ô tô Mazda",
-      "url": "https://www.techz.vn/192-1226-5-gia-xang-dau-toi-nay-6-12-e10-ron-95-va-e5-ron-92-giam-sap-san-bay-mau-gan-8500-dong-lit-gia-day-binh-o-to-mazda-ylt719846.html",
-      "source": "techz.vn",
-      "source_type": "news",
-      "published_at": "2026-12-06T16:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-5d590289e58f",
-      "title": "Lloyd List : Στους 10 ισχυρότερους της παγκόσμιας ναυτιλίας ο Βαγγέλης Μαρινάκης και η Μαρία Αγγελικούση - Lloyd List : stous 10 ischyroterous tis pagkosmias naftilias o vangelis marinakis kai i maria angelikousi",
-      "url": "https://www.inewsgr.com/93/Lloyds-List-stous-10-ischyroterous-tis-pagkosmias-naftilias-o-vangelis-marinakis-kai-i-maria-angelikousi.htm",
-      "source": "inewsgr.com",
-      "source_type": "news",
-      "published_at": "2026-12-06T16:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c9cf9dbd004f",
-      "title": "Prediction : 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
-      "url": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now/",
-      "source": "fool.com",
-      "source_type": "news",
-      "published_at": "2026-12-06T16:00:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-7206bb450950",
-      "title": "Nvidia Q - 10 Report Is Late . Here What You Need to Know .",
-      "url": "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know/",
-      "source": "fool.com",
-      "source_type": "news",
-      "published_at": "2026-12-06T16:00:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-ef79a395793c",
-      "title": "Ціни на пальне 6 грудня 2026 року : скільки коштують бензин , дизель та газ на АЗС",
-      "url": "https://glavcom.ua/economics/personal-money/tsini-na-palne-6-hrudnja-2026-roku-skilki-koshtujut-benzin-dizel-ta-haz-na-azs-1160300.html",
-      "source": "glavcom.ua",
-      "source_type": "news",
-      "published_at": "2026-12-06T07:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-685090c27d22",
-      "title": "2060年我国能源自给率将提升至95 %",
-      "url": "https://baijiahao.baidu.com/s?id=1883716688571247969",
-      "source": "baijiahao.baidu.com",
-      "source_type": "news",
-      "published_at": "2026-12-06T07:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-7f7f29a878c4",
-      "title": "Переговори України з РФ - Зеленський закликав Трампа змінити тактику щодо Путіна",
-      "url": "https://www.obozrevatel.com/ukr/section-politics-news/news-tse-ne-pratsyuye-zelenskyy-zaklykav-trampa-zminyty-taktyku-shchodo-putina-06-12-2026.html",
-      "source": "obozrevatel.com",
-      "source_type": "news",
-      "published_at": "2026-12-06T07:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-7d31ffa04e3a",
-      "title": "Đà Nẵng định vị thành Điện Hải là  không gian di sản sống",
-      "url": "https://vnexpress.net/da-nang-dinh-vi-thanh-dien-hai-la-khong-gian-di-san-song-5152910.html",
-      "source": "vnexpress.net",
-      "source_type": "news",
-      "published_at": "2026-12-06T07:30:00Z",
-      "categories": [
-        "geopolitics"
       ],
       "importance": 3,
       "facts": null,
