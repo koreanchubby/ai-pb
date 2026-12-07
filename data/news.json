@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T20:38:19Z",
+  "generated_at": "2026-12-07T02:36:58Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 20
+      "count": 15
     },
     {
       "source": "한국은행 ECOS",
@@ -91,6 +91,31 @@
       "change_condition": null
     },
     {
+      "id": "market-10a5efa375ef",
+      "title": "원/달러 환율(매매기준율) 1317.3원 (직전 대비 -3.7원)",
+      "url": "https://ecos.bok.or.kr/#731Y001",
+      "source": "한국은행 ECOS",
+      "source_type": "market",
+      "published_at": "2026-12-06T15:00:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 5,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null,
+      "value": {
+        "latest": 1317.3,
+        "previous": 1321.0,
+        "change": -3.7,
+        "unit": "원",
+        "date": "20261207",
+        "alert_threshold": 15.0
+      }
+    },
+    {
       "id": "market-4e3b20efefd0",
       "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
       "url": "https://ecos.bok.or.kr/#722Y001",
@@ -113,31 +138,6 @@
         "unit": "%",
         "date": "20261204",
         "alert_threshold": 0.25
-      }
-    },
-    {
-      "id": "market-f8a34f043018",
-      "title": "원/달러 환율(매매기준율) 1321원 (직전 대비 -5.1원)",
-      "url": "https://ecos.bok.or.kr/#731Y001",
-      "source": "한국은행 ECOS",
-      "source_type": "market",
-      "published_at": "2026-12-03T15:00:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 5,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null,
-      "value": {
-        "latest": 1321.0,
-        "previous": 1326.1,
-        "change": -5.1,
-        "unit": "원",
-        "date": "20261204",
-        "alert_threshold": 15.0
       }
     },
     {
@@ -224,6 +224,261 @@
         "rates"
       ],
       "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-797ddcca75a5",
+      "title": "Arizona doctor fighting DEA for right to try psychedelic mushroom therapy",
+      "url": "https://reason.com/2026/12/06/do-you-have-a-right-to-try-magic-mushrooms/",
+      "source": "reason.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-6326521469f1",
+      "title": "Uncovered : Florida homeowners expected cheaper insurance . Here why they didnt get it",
+      "url": "https://www.aol.com/articles/uncovered-florida-homeowners-expected-cheaper-150000000.html",
+      "source": "aol.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a1fa452a5742",
+      "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+      "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
+      "source": "theguardian.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-abe38991b06f",
+      "title": "Zelenski : Tko je šef , Putin ili Trump ?",
+      "url": "https://www.index.hr/vijesti/clanak/zelenski-tko-je-sef-putin-ili-trump/2865204.aspx?index_tid=1246684&index_ref=naslovnica_vijesti_ostalo_d_0",
+      "source": "index.hr",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-e33240ef73e7",
+      "title": "Rusko chystá nové útoky , chce úplný black - out na Ukrajině , varoval Zelenskyj",
+      "url": "https://www.ceskenoviny.cz/zpravy/rusko-chysta-nove-utoky-chce-uplny-black-out-na-ukrajine-varoval-zelenskyj/2911598",
+      "source": "ceskenoviny.cz",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-cb29a239ca32",
+      "title": "2027 m . rinkimai : jautrios temos ir politikų manipuliacijos",
+      "url": "https://www.delfi.lt/projektai/pulsas/demokratija/del-valdzios-purvini-zaidimai-esame-politines-kovos-irankiai-120342030",
+      "source": "delfi.lt",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a1d1cdd471ec",
+      "title": "President Donald Trump Pledged Not to Touch Social Security , but Ended Up Delivering a Double Whammy to America Top Retirement Program",
+      "url": "https://www.fool.com/retirement/2026/12/06/donald-trump-pledged-not-touch-social-security-ended-up-delivering-double-whammy-to-top-retirement-program/",
+      "source": "fool.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-621a50bacf1a",
+      "title": "Column : Drama in Chicago Bears stadium saga never really ends",
+      "url": "https://www.chicagotribune.com/2026/12/06/chicago-bears-stadium-saga-mlb-lockout/",
+      "source": "chicagotribune.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-796f12850f35",
+      "title": "Csányi Péter váratlanul őszintén vallott az OTP helyzetéről : egy kérdésben nagyon nem értenek egyet Csányi Sándorral – teljes fordulat látszik Oroszország",
+      "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/csanyi-peter-otp-helyzete-csanyi-sandor-oroszorszag",
+      "source": "vg.hu",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-8b2f525a33d3",
+      "title": "Ni América ni el Caribe : los archivos extremeños muestran que la esclavitud también se compraba y vendía en pueblos pacenses",
+      "url": "https://www.eldiario.es/extremadura/badajoz/america-caribe-archivos-extremenos-muestran-esclavitud-compraba-vendia-pueblos-pacenses_1_13389051.html",
+      "source": "eldiario.es",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-0f79530b7c2b",
+      "title": "Ez gyors volt , Lengyelországban elkezdték visszasírni Orbán Viktort : már látják , mennyivel jobb volt nekik , amikor ő tárgyalt Zelenszkijjel",
+      "url": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/orban-viktor-tavozas-lengyel-magyar-peter-ukrajna",
+      "source": "vg.hu",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-27dff1634978",
+      "title": "Kryptonim KIEROWANIE . Włodawa w gronie pierwszych samorządów Lubelszczyzny przetestowanych przez Akademię Sztuki Wojennej",
+      "url": "https://www.dziennikwschodni.pl:443/artykul/394643,kryptonim-kierowanie-wlodawa-w-gronie-pierwszych-samorzadow-lubelszczyzny-przetestowanych-przez-akademie-sztuki-wojennej",
+      "source": "dziennikwschodni.pl",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-31616eb3104e",
+      "title": "Statistically , President Donald Trump Tariffs Are Failing the U . S . Economy and Stock Market",
+      "url": "https://www.fool.com/investing/2026/12/06/statistically-president-donald-trump-tariffs-are-failing-the-us-economy-and-stock-market/",
+      "source": "fool.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-56f4bb723c12",
+      "title": "Putin szykuje Arktykę na wypadek wojny . Wydał specjalne polecenie",
+      "url": "https://cedarnews.net/polski/1245070/putin-szykuje-arktyke-wypadek-wojny-wydal-specjalne/",
+      "source": "cedarnews.net",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f7992c405cfc",
+      "title": "Cuatro aerolíneas concentran 80 % de los asientos en EE . UU .",
+      "url": "https://eldiariony.com/2026/12/06/cuatro-aerolineas-concentran-80-de-los-asientos-en-ee-uu-y-amenazan-con-encarecer-los-vuelos/",
+      "source": "eldiariony.com",
+      "source_type": "news",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -494,261 +749,6 @@
       "published_at": "2026-12-06T07:30:00Z",
       "categories": [
         "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-161a1a751c1d",
-      "title": "Hàng hóa Bắc Ninh trước cơ hội mở rộng thị trường UAE : Chuyển lợi thế sản xuất thành năng lực cạnh tranh",
-      "url": "https://baophapluat.vn/hang-hoa-bac-ninh-truoc-co-hoi-mo-rong-thi-truong-uae-chuyen-loi-the-san-xuat-thanh-nang-luc-canh-tranh.html",
-      "source": "baophapluat.vn",
-      "source_type": "news",
-      "published_at": "2026-12-06T07:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-b678749e786b",
-      "title": "日退役陸上幕僚長示警2028年台海危機升溫 籲檢討 「 非核三原則 」： 不能讓中國認為有機可乘 | 國際",
-      "url": "https://newtalk.tw/news/view/2026-12-06/1075625",
-      "source": "newtalk.tw",
-      "source_type": "news",
-      "published_at": "2026-12-06T07:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-eb4546c70c15",
-      "title": "Зеленський підказав Трампу , як змусити Путіна до поступок",
-      "url": "https://glavcom.ua/world/world-politics/zelenskij-pidkazav-trampu-jak-zmusiti-putina-do-postupok-1160305.html",
-      "source": "glavcom.ua",
-      "source_type": "news",
-      "published_at": "2026-12-06T07:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-606b822cc793",
-      "title": "내란 특수본 ,  YTN 민영화 부당 개입 의혹  추경호 소환 조사｜동아일보",
-      "url": "https://www.donga.com/news/Politics/article/all/20261206/135150236/1",
-      "source": "donga.com",
-      "source_type": "news",
-      "published_at": "2026-12-06T07:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-aa77a6f17cf7",
-      "title": "اے آئی کا خطرہ ، برطانوی انٹیلی جنس چیف کا شہریوں کو بنیادی اشیا ذخیرہ کرنے کا مشورہ - Technology",
-      "url": "https://www.aaj.tv/news/30528929/the-ai-threat-british-intelligence-chief-advises-citizens-to-stockpile-essential-items",
-      "source": "aaj.tv",
-      "source_type": "news",
-      "published_at": "2026-12-06T07:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-8e4388a45c65",
-      "title": "KBS 뉴스",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731198",
-      "source": "news.kbs.co.kr",
-      "source_type": "news",
-      "published_at": "2026-12-06T07:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-06108c5414fa",
-      "title": "Pragmatic policies key to overcoming the formidable challenge of achieving higher growth",
-      "url": "https://www.sundaytimes.lk/261206/columns/pragmatic-policies-key-to-overcoming-the-formidable-challenge-of-achieving-higher-growth-666144.html",
-      "source": "sundaytimes.lk",
-      "source_type": "news",
-      "published_at": "2026-12-06T04:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c09514f9cfd2",
-      "title": "होर्मुज में क्रूड ऑयल ट्रांसफर करने के दौरान पांच तेल टैंकरों में धमाका , ईरान का दावा - गलत रास्ते पर जा रहे थे जहाज - explosions occur on five tankers in the strait of hormuz iran claims the incident happened during the transfer of crude oil",
-      "url": "https://www.jagran.com/world/middle-east-explosions-occur-on-five-tankers-in-the-strait-of-hormuz-iran-claims-the-incident-happened-during-the-transfer-of-crude-oil-40459375.html",
-      "source": "jagran.com",
-      "source_type": "news",
-      "published_at": "2026-12-06T04:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-330141a4f504",
-      "title": "Edge AI Daily 早报 （ 12月6日 ）- 钛媒体官方网站",
-      "url": "https://www.tmtpost.com/8230339.html",
-      "source": "tmtpost.com",
-      "source_type": "news",
-      "published_at": "2026-12-06T04:15:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c6039655b730",
-      "title": "银河证券钢铁行业2027年度策略 ： 需求有望触底回升 ， 静待业绩改善",
-      "url": "https://finance.jrj.com.cn/2026/12/06094559391994.shtml",
-      "source": "finance.jrj.com.cn",
-      "source_type": "news",
-      "published_at": "2026-12-06T04:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-6257d0e164d1",
-      "title": "Budget relief for truckies but no fuel joy for drivers",
-      "url": "https://www.bunburymail.com.au/story/9403821/budget-relief-for-truckies-but-no-fuel-joy-for-drivers/",
-      "source": "bunburymail.com.au",
-      "source_type": "news",
-      "published_at": "2026-12-06T04:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-68d1805fa57b",
-      "title": "Russia unlikely to end Ukraine war until spring , CIA",
-      "url": "https://www.centralwesterndaily.com.au/story/9403784/russia-unlikely-to-end-ukraine-war-until-spring-cia/",
-      "source": "centralwesterndaily.com.au",
-      "source_type": "news",
-      "published_at": "2026-12-06T04:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1a82c98bc100",
-      "title": "Nvidia Is 42 % Off Its All - Time High . What Would Make This Dip Worth Buying ?",
-      "url": "https://www.aol.com/articles/nvidia-42-off-time-high-201802000.html",
-      "source": "aol.com",
-      "source_type": "news",
-      "published_at": "2026-12-05T21:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-20c07bc73ac7",
-      "title": "( 주간증시전망 ) 코스피 반등 재도전 … 연준에 달린 연말 랠리",
-      "url": "http://www.newstomato.com/ReadNews.aspx?no=1323104",
-      "source": "newstomato.com",
-      "source_type": "news",
-      "published_at": "2026-12-05T21:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-314a9b27b688",
-      "title": "Adeleke vows to restore Osun as Nigeria top cocoa producer",
-      "url": "https://punchng.com/adeleke-vows-to-restore-osun-as-nigerias-leading-cocoa-producer/",
-      "source": "punchng.com",
-      "source_type": "news",
-      "published_at": "2026-12-05T21:30:00Z",
-      "categories": [
-        "oil"
       ],
       "importance": 3,
       "facts": null,
