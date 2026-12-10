@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T14:58:59Z",
+  "generated_at": "2026-12-10T05:44:31Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": false,
-      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
+      "ok": true,
+      "count": 15
     },
     {
       "source": "한국은행 ECOS",
@@ -48,38 +48,12 @@
   ],
   "items": [
     {
-      "id": "market-71cba69d82f2",
-      "title": "WTI 원유 가격 86.72달러 (직전 대비 +3.95달러)",
-      "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-      "source": "FRED",
-      "source_type": "market",
-      "published_at": "2026-12-01T00:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 7,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null,
-      "value": {
-        "latest": 86.72,
-        "previous": 82.77,
-        "change": 3.95,
-        "unit": "달러",
-        "date": "2026-12-01",
-        "alert_threshold": 3.0,
-        "indicator": "wti"
-      }
-    },
-    {
-      "id": "market-4241f0f97877",
-      "title": "원/달러 환율(매매기준율) 1316.8원 (직전 대비 +1.6원)",
+      "id": "market-f071a745add8",
+      "title": "원/달러 환율(매매기준율) 1320원 (직전 대비 +3.2원)",
       "url": "https://ecos.bok.or.kr/#731Y001",
       "source": "한국은행 ECOS",
       "source_type": "market",
-      "published_at": "2026-12-08T15:00:00Z",
+      "published_at": "2026-12-09T15:00:00Z",
       "categories": [
         "fx"
       ],
@@ -90,12 +64,38 @@
       "counter_evidence": null,
       "change_condition": null,
       "value": {
-        "latest": 1316.8,
-        "previous": 1315.2,
-        "change": 1.6,
+        "latest": 1320.0,
+        "previous": 1316.8,
+        "change": 3.2,
         "unit": "원",
-        "date": "20261209",
+        "date": "20261210",
         "alert_threshold": 15.0
+      }
+    },
+    {
+      "id": "market-85f6783f385e",
+      "title": "WTI 원유 가격 84.21달러 (직전 대비 +0.63달러)",
+      "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "source": "FRED",
+      "source_type": "market",
+      "published_at": "2026-12-08T00:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 5,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null,
+      "value": {
+        "latest": 84.21,
+        "previous": 83.58,
+        "change": 0.63,
+        "unit": "달러",
+        "date": "2026-12-08",
+        "alert_threshold": 3.0,
+        "indicator": "wti"
       }
     },
     {
@@ -160,17 +160,254 @@
       "change_condition": null
     },
     {
-      "id": "news-7d8af0ca383c",
-      "title": "[ 속보 ]  일본은행 , 기준금리 1 . 5 % 로 인상 방침",
-      "url": "http://inews24.com/view/2034373",
-      "source": "inews24.com",
+      "id": "news-996cac290d48",
+      "title": "Refilling the Strategic Petroleum Reserves Should Be a Priority",
+      "url": "https://hotair.com/tree-hugging-sister/2026/12/09/refilling-the-strategic-petroleum-reserves-should-be-a-priority-n3821759",
+      "source": "hotair.com",
       "source_type": "news",
-      "published_at": "2026-12-06T16:00:00Z",
+      "published_at": "2026-12-09T23:45:00Z",
       "categories": [
-        "oil",
-        "rates"
+        "oil"
       ],
-      "importance": 4,
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7a57ca90bee3",
+      "title": "Sri Lanka Quiet Drift towards the US and Israel – Sri Lanka Guardian",
+      "url": "https://slguardian.org/sri-lankas-quiet-drift-towards-the-us-and-israel/",
+      "source": "slguardian.org",
+      "source_type": "news",
+      "published_at": "2026-12-09T23:45:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-28588e5f4dbd",
+      "title": "原油 ： 油价持稳 美国库存增加缓解中东供应担忧",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqvet3780286.shtml",
+      "source": "finance.sina.com.cn",
+      "source_type": "news",
+      "published_at": "2026-12-09T23:45:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1b0709c60a06",
+      "title": "CIDAN Market Research for the WE 03 - 12 - 26",
+      "url": "http://www.businessghana.com/site/news/business/361213/CIDAN-Market-Research-for-the-WE-03-12-26",
+      "source": "businessghana.com",
+      "source_type": "news",
+      "published_at": "2026-12-09T23:45:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-3883088fbad2",
+      "title": "Iran IRGC says 2",
+      "url": "http://www.iranherald.com/news/279493557/iran-irgc-says-2-violating-vessels-exploded-in-hormuz-strait",
+      "source": "iranherald.com",
+      "source_type": "news",
+      "published_at": "2026-12-09T23:45:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-de97471c0216",
+      "title": "# 中油 新聞 | 鉅亨網",
+      "url": "https://news.cnyes.com/tag/%E4%B8%AD%E6%B2%B9",
+      "source": "news.cnyes.com",
+      "source_type": "news",
+      "published_at": "2026-12-09T23:45:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f31321969fb1",
+      "title": "Banksy Limitles Offers Just the Kind of Commercial Retrospective Banksy Would Hate",
+      "url": "https://sfist.com/2026/12/09/banksy-limitless-offers-just-the-kind-of-commercial-retrospective-banksy-would-hate/",
+      "source": "sfist.com",
+      "source_type": "news",
+      "published_at": "2026-12-09T23:45:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7ec544cf7992",
+      "title": "Wall Street sluit vlak na verwachte renteverhoging Fed",
+      "url": "https://www.beursduivel.be/Nieuws/888127/Wall-Street-sluit-vlak-na-verwachte-renteverhoging-Fed.aspx",
+      "source": "beursduivel.be",
+      "source_type": "news",
+      "published_at": "2026-12-09T23:45:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1a0a801e515d",
+      "title": "【 新聞第一線 】 內鬼投美 ！ 供出伊朗巨款 白手套竟吞錢 ！ | 川習會 | 製毒原料 | 伊朗局勢",
+      "url": "https://www.ntdtv.com/b5/2026/12/09/a104157586.html",
+      "source": "ntdtv.com",
+      "source_type": "news",
+      "published_at": "2026-12-09T15:15:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-776e07657963",
+      "title": "In Iran la situazione economica peggiora velocemente",
+      "url": "https://www.ilpost.it/2026/10/05/iran-economia-crisi/?homepagePosition=12.1&referrerPost=3752794",
+      "source": "ilpost.it",
+      "source_type": "news",
+      "published_at": "2026-12-09T15:15:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-3e9c47a4bc34",
+      "title": "AJet küresel risklere rağmen büyümesini hız kesmeden sürdürüyor",
+      "url": "https://www.haberler.com/ekonomi/ajet-kuresel-risklere-ragmen-buyumesini-hiz-20506534-haberi/",
+      "source": "haberler.com",
+      "source_type": "news",
+      "published_at": "2026-12-09T06:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a10f31683a28",
+      "title": "Japanese Market Significantly Lower",
+      "url": "https://www.rttnews.com/story.aspx?Id=3721572",
+      "source": "rttnews.com",
+      "source_type": "news",
+      "published_at": "2026-12-09T06:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-121c13bef3c1",
+      "title": "Тіньовий флот знайшов новий заробіток на війні",
+      "url": "https://glavcom.ua/world/world-politics/tinovij-flot-znajshov-novij-zarobitok-na-vijni-1160994.html",
+      "source": "glavcom.ua",
+      "source_type": "news",
+      "published_at": "2026-12-09T06:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-fead27164cb9",
+      "title": "Цена азербайджанской нефти опустилась ниже $101 за баррель",
+      "url": "https://1news.az/news/20261209095014329-TSena-azerbaidzhanskoi-nefti-opustilas-nizhe-101-za-barrel",
+      "source": "1news.az",
+      "source_type": "news",
+      "published_at": "2026-12-09T06:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-4289cb532602",
+      "title": "金银油 ， 集体震荡 ！ 原因找到了 _ 东方财富网",
+      "url": "https://finance.eastmoney.com/a/202612093951047052.html",
+      "source": "finance.eastmoney.com",
+      "source_type": "news",
+      "published_at": "2026-12-09T06:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -509,227 +746,6 @@
       "published_at": "2026-12-07T11:45:00Z",
       "categories": [
         "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-41a1ff1756ad",
-      "title": "Tech stocks dominate trading as Wall Street 23 - hour day begins",
-      "url": "https://www.moneycontrol.com/news/markets/global-markets/tech-stocks-dominate-trading-as-wall-street-s-23-hour-day-begins-14098005.html",
-      "source": "moneycontrol.com",
-      "source_type": "news",
-      "published_at": "2026-12-07T11:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c9f08ae100f3",
-      "title": "How Silicon Valley is tethered to China  Robot Valley",
-      "url": "https://www.latimes.com/business/story/2026-12-07/how-silicon-valley-is-tethered-to-chinas-robot-valley",
-      "source": "latimes.com",
-      "source_type": "news",
-      "published_at": "2026-12-07T11:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c9cf9dbd004f",
-      "title": "Prediction : 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
-      "url": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now/",
-      "source": "fool.com",
-      "source_type": "news",
-      "published_at": "2026-12-06T16:00:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-7206bb450950",
-      "title": "Nvidia Q - 10 Report Is Late . Here What You Need to Know .",
-      "url": "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know/",
-      "source": "fool.com",
-      "source_type": "news",
-      "published_at": "2026-12-06T16:00:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-797ddcca75a5",
-      "title": "Arizona doctor fighting DEA for right to try psychedelic mushroom therapy",
-      "url": "https://reason.com/2026/12/06/do-you-have-a-right-to-try-magic-mushrooms/",
-      "source": "reason.com",
-      "source_type": "news",
-      "published_at": "2026-12-06T16:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-6326521469f1",
-      "title": "Uncovered : Florida homeowners expected cheaper insurance . Here why they didnt get it",
-      "url": "https://www.aol.com/articles/uncovered-florida-homeowners-expected-cheaper-150000000.html",
-      "source": "aol.com",
-      "source_type": "news",
-      "published_at": "2026-12-06T16:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a1fa452a5742",
-      "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
-      "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
-      "source": "theguardian.com",
-      "source_type": "news",
-      "published_at": "2026-12-06T16:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-abe38991b06f",
-      "title": "Zelenski : Tko je šef , Putin ili Trump ?",
-      "url": "https://www.index.hr/vijesti/clanak/zelenski-tko-je-sef-putin-ili-trump/2865204.aspx?index_tid=1246684&index_ref=naslovnica_vijesti_ostalo_d_0",
-      "source": "index.hr",
-      "source_type": "news",
-      "published_at": "2026-12-06T16:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-e33240ef73e7",
-      "title": "Rusko chystá nové útoky , chce úplný black - out na Ukrajině , varoval Zelenskyj",
-      "url": "https://www.ceskenoviny.cz/zpravy/rusko-chysta-nove-utoky-chce-uplny-black-out-na-ukrajine-varoval-zelenskyj/2911598",
-      "source": "ceskenoviny.cz",
-      "source_type": "news",
-      "published_at": "2026-12-06T16:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-cb29a239ca32",
-      "title": "2027 m . rinkimai : jautrios temos ir politikų manipuliacijos",
-      "url": "https://www.delfi.lt/projektai/pulsas/demokratija/del-valdzios-purvini-zaidimai-esame-politines-kovos-irankiai-120342030",
-      "source": "delfi.lt",
-      "source_type": "news",
-      "published_at": "2026-12-06T16:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a1d1cdd471ec",
-      "title": "President Donald Trump Pledged Not to Touch Social Security , but Ended Up Delivering a Double Whammy to America Top Retirement Program",
-      "url": "https://www.fool.com/retirement/2026/12/06/donald-trump-pledged-not-touch-social-security-ended-up-delivering-double-whammy-to-top-retirement-program/",
-      "source": "fool.com",
-      "source_type": "news",
-      "published_at": "2026-12-06T16:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-621a50bacf1a",
-      "title": "Column : Drama in Chicago Bears stadium saga never really ends",
-      "url": "https://www.chicagotribune.com/2026/12/06/chicago-bears-stadium-saga-mlb-lockout/",
-      "source": "chicagotribune.com",
-      "source_type": "news",
-      "published_at": "2026-12-06T16:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-796f12850f35",
-      "title": "Csányi Péter váratlanul őszintén vallott az OTP helyzetéről : egy kérdésben nagyon nem értenek egyet Csányi Sándorral – teljes fordulat látszik Oroszország",
-      "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/csanyi-peter-otp-helyzete-csanyi-sandor-oroszorszag",
-      "source": "vg.hu",
-      "source_type": "news",
-      "published_at": "2026-12-06T16:00:00Z",
-      "categories": [
-        "geopolitics"
       ],
       "importance": 3,
       "facts": null,
