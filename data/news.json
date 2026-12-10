@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T05:44:31Z",
+  "generated_at": "2026-12-10T22:57:09Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -31,14 +31,13 @@
     },
     {
       "source": "한국은행 ECOS",
-      "ok": true,
-      "count": 2
+      "ok": false,
+      "reason": "RuntimeError: ECOS 전체 실패 — 722Y001: URLError: <urlopen error timed out> / 731Y001: URLError: <urlopen error timed out>"
     },
     {
       "source": "한국투자증권",
-      "ok": false,
-      "skipped": true,
-      "reason": "수집 시각 아님(KST 7시·15시만, 이전 값 유지)"
+      "ok": true,
+      "count": 1
     },
     {
       "source": "FRED",
@@ -47,6 +46,32 @@
     }
   ],
   "items": [
+    {
+      "id": "market-8e6daeb31829",
+      "title": "미국 10년물 국채금리 4.93% (직전 대비 +0.01%p)",
+      "url": "https://apiportal.koreainvestment.com/#Y0202",
+      "source": "한국투자증권",
+      "source_type": "market",
+      "published_at": "2026-12-10T00:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 5,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null,
+      "value": {
+        "latest": 4.93,
+        "previous": 4.92,
+        "change": 0.01,
+        "unit": "%",
+        "date": "2026-12-10",
+        "alert_threshold": 0.15,
+        "indicator": "us10y"
+      }
+    },
     {
       "id": "market-f071a745add8",
       "title": "원/달러 환율(매매기준율) 1320원 (직전 대비 +3.2원)",
@@ -124,17 +149,16 @@
       }
     },
     {
-      "id": "news-ef8afa80b818",
-      "title": "1 Reliable Growth ETF Id Own Even if the Market Crashed Tomorrow",
-      "url": "https://www.aol.com/articles/1-reliable-growth-etf-id-111502000.html",
+      "id": "news-8b6f7092b790",
+      "title": "November Inflation Holds at 3 . 7 % as Cheaper Gas Pulls Prices Down",
+      "url": "https://www.aol.com/articles/november-inflation-holds-3-7-135407000.html",
       "source": "aol.com",
       "source_type": "news",
-      "published_at": "2026-12-07T11:45:00Z",
+      "published_at": "2026-12-10T15:00:00Z",
       "categories": [
-        "semis",
-        "etf"
+        "rates"
       ],
-      "importance": 4,
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -142,17 +166,220 @@
       "change_condition": null
     },
     {
-      "id": "news-a357463cea76",
-      "title": "트럼프 300 % 관세압박에 삼성 · SK 고심 … 미국 추가투자 나서나",
-      "url": "https://www.koreatimes.com/article/11634206",
-      "source": "koreatimes.com",
+      "id": "news-f8234c06454b",
+      "title": "Two Bermuda banks raise lending rates after Fed hike",
+      "url": "https://www.royalgazette.com/banking/business/article/20261210/two-island-banks-raise-lending-rates-after-fed-hike/",
+      "source": "royalgazette.com",
       "source_type": "news",
-      "published_at": "2026-12-07T11:45:00Z",
+      "published_at": "2026-12-10T15:00:00Z",
       "categories": [
-        "semis",
-        "geopolitics"
+        "rates"
       ],
-      "importance": 4,
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a794cea22e6a",
+      "title": "Ebury anticipa un dólar más débil en 2027 y sitúa al euro en 1 , 14 dólares",
+      "url": "https://ejecutivos.es/noticias/ebury-anticipa-un-dolar-mas-debil-en-2027-y-situa-al-euro-en-114-dolares/",
+      "source": "ejecutivos.es",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-4e1d913ef59f",
+      "title": "Nifty , Sensex close nearly 1 % down as hawkish US Fed outlook weighs on investor sentiment",
+      "url": "http://www.mainemirror.com/news/279495321/nifty-sensex-close-nearly-1-down-as-hawkish-us-fed-outlook-weighs-on-investor-sentiment",
+      "source": "mainemirror.com",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-80868a607fd7",
+      "title": "Links 12 / 10 / 2026 | naked capitalism",
+      "url": "https://www.nakedcapitalism.com/2026/12/links-12-10-2026.html",
+      "source": "nakedcapitalism.com",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-ee6db592bded",
+      "title": "La Federal Reserve ha alzato di nuovo i tassi dinteresse",
+      "url": "https://www.ilpost.it/2026/12/09/federal-reserve-tassi-dinteresse-inflazione-dicembre-2026/?homepagePosition=11.1&referrerPost=3753617",
+      "source": "ilpost.it",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-b404be93a3e3",
+      "title": "الفا بيتا | وارش وترامب .. اختبار الاستقلال",
+      "url": "https://alphabeta.argaam.com:443/article/detail/112337/%D9%88%D8%A7%D8%B1%D8%B4-%D9%88%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "source": "alphabeta.argaam.com",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-755d7add8674",
+      "title": "6 . Finansın Geleceği Zirvesinde bankacılığın geleceği ele alındı",
+      "url": "https://www.aa.com.tr/tr/ekonomi/6-finansin-gelecegi-zirvesinde-bankaciligin-gelecegi-ele-alindi/4154688",
+      "source": "aa.com.tr",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-bc9d2a1b75a6",
+      "title": "Gold price prediction : Gold price today : Gold rate crashes after US Fed decision , Silver falls too . What to expect for bullion throughout December ?",
+      "url": "https://economictimes.indiatimes.com/world/business/gold-price-today-gold-rate-crashes-after-us-fed-decision-silver-falls-too-what-to-expect-for-bullion-throughout-december/articleshow/136626294.cms",
+      "source": "economictimes.indiatimes.com",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7657784db773",
+      "title": "Alta de juros pelo Fed mostra influência cada vez menor de Trump sobre banco central",
+      "url": "https://www.infomoney.com.br/economia/alta-de-juros-pelo-fed-mostra-influencia-cada-vez-menor-de-trump-sobre-banco-central/",
+      "source": "infomoney.com.br",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-bfbae4efd600",
+      "title": "Major central banks keep hiking rates , but next year could see some cuts",
+      "url": "https://www.aol.com/articles/major-central-banks-keep-hiking-135534000.html",
+      "source": "aol.com",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-8c234fe69b79",
+      "title": "Inflation in den united states verharrt im November bei 3 , 7 %",
+      "url": "https://www.fuw.ch/us-inflation-verharrt-bei-3-7-380714676765",
+      "source": "fuw.ch",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1af92a269186",
+      "title": "Sales of Existing Single - Family Homes & Condos Collapsed , Supply Spikes Phenomenally , Median Price Declines YoY",
+      "url": "https://www.nakedcapitalism.com/2026/12/sales-of-existing-single-family-homes-condos-collapsed-supply-spikes-phenomenally-median-price-declines-yoy.html",
+      "source": "nakedcapitalism.com",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-08386f05e8ea",
+      "title": "CPI inflation report November 2026 :",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "source": "cnbc.com",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -525,227 +752,6 @@
       "published_at": "2026-12-08T17:15:00Z",
       "categories": [
         "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f015658f7c90",
-      "title": "Naftëtarët kundërshtojnë çmimet tavan : Shteti përfitoi 40 milionë euro shtesë nga kriza",
-      "url": "https://telegrafi.com/naftetaret-kundershtojne-cmimet-tavan-shteti-perfitoi-40-milione-euro-shtese-nga-kriza/",
-      "source": "telegrafi.com",
-      "source_type": "news",
-      "published_at": "2026-12-08T17:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-7e3152dded19",
-      "title": "3 Energy Stocks to Buy Before the Year Ends",
-      "url": "https://www.aol.com/articles/3-energy-stocks-buy-ends-162002000.html",
-      "source": "aol.com",
-      "source_type": "news",
-      "published_at": "2026-12-08T17:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f6ed71703121",
-      "title": "Dax lässt nach - Anleger warten auf Fed - Zinsentscheid",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70334936-dax-laesst-nach-anleger-warten-auf-fed-zinsentscheid-003.htm",
-      "source": "finanznachrichten.de",
-      "source_type": "news",
-      "published_at": "2026-12-08T17:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-8068ef370196",
-      "title": "Vì sao sườn heo lại đắt hơn thịt nạc ? Lý do sẽ khiến bạn bất ngờ",
-      "url": "https://kenh14.vn/vi-sao-suon-heo-lai-dat-hon-thit-nac-ly-do-se-khien-ban-bat-ngo-215261208230114918.chn",
-      "source": "kenh14.vn",
-      "source_type": "news",
-      "published_at": "2026-12-08T17:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-7f141a540026",
-      "title": "Turkey - Africa summit delay exposes Ankara diplomatic tightrope in Libya - International report",
-      "url": "https://www.rfi.fr/en/podcasts/international-report/20261208-turkey-africa-summit-delay-exposes-ankara-s-diplomatic-tightrope-in-libya",
-      "source": "rfi.fr",
-      "source_type": "news",
-      "published_at": "2026-12-08T17:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c5f8819fbe20",
-      "title": "Canadian and U . S . stock markets down in late - morning trading",
-      "url": "https://www.niagarafallsreview.ca/business/canadian-and-u-s-stock-markets-down-in-late-morning-trading/article_68d880dd-d7bf-52c1-9286-6b0076f47f92.html",
-      "source": "niagarafallsreview.ca",
-      "source_type": "news",
-      "published_at": "2026-12-08T17:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-0a7b7799475a",
-      "title": "Охрид со молитвена поворка му оддаде почит на патронот на градот , Свети Климент",
-      "url": "https://mkd.mk/makedonija/ohrid-so-molitvena-povorka-mu-oddade-pochit-na-patronot-na-gradot-sveti-kliment/",
-      "source": "mkd.mk",
-      "source_type": "news",
-      "published_at": "2026-12-08T17:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-7f47c7d30474",
-      "title": "中 메모리 추격 빨라졌다 … CXMT , 예상 깨고 HBM3E 수율 40 %",
-      "url": "https://www.heraldk.com/article/2026120701510346196",
-      "source": "heraldk.com",
-      "source_type": "news",
-      "published_at": "2026-12-07T11:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-649392b6600e",
-      "title": "Stocks ease as caution prevails before Nvidia earnings",
-      "url": "https://www.bendigoadvertiser.com.au/story/9404897/stocks-ease-as-caution-prevails-before-nvidia-earnings/",
-      "source": "bendigoadvertiser.com.au",
-      "source_type": "news",
-      "published_at": "2026-12-07T11:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-5c98ffbb9334",
-      "title": "Stock Market Investors Get Bad News As President Trump Economy Hits a $2 Trillion Milestone",
-      "url": "https://www.aol.com/articles/stock-market-investors-bad-news-104502000.html",
-      "source": "aol.com",
-      "source_type": "news",
-      "published_at": "2026-12-07T11:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-dea18061c2a8",
-      "title": "[ TODAY엔비디아 ] 미 법무부 , 앨리스 황 수사 … 개장전 4 % 하락",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=03995046645676224&mediaCodeNo=257",
-      "source": "edaily.co.kr",
-      "source_type": "news",
-      "published_at": "2026-12-07T11:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-697f57516acc",
-      "title": "젠슨 황이 쏘아 올린  대중강경론",
-      "url": "https://www.koreatimes.com/article/11634212",
-      "source": "koreatimes.com",
-      "source_type": "news",
-      "published_at": "2026-12-07T11:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f1ed4d551611",
-      "title": "China vows to engage both US parties in Congress as chip curbs loom",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/07/china-vows-to-engage-both-us-parties-in-congress-as-chip-curbs-loom",
-      "source": "thestar.com.my",
-      "source_type": "news",
-      "published_at": "2026-12-07T11:45:00Z",
-      "categories": [
-        "semis"
       ],
       "importance": 3,
       "facts": null,
