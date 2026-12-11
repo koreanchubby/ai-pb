@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T22:57:09Z",
+  "generated_at": "2026-12-11T12:04:10Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,17 +27,18 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 15
+      "count": 30
     },
     {
       "source": "한국은행 ECOS",
-      "ok": false,
-      "reason": "RuntimeError: ECOS 전체 실패 — 722Y001: URLError: <urlopen error timed out> / 731Y001: URLError: <urlopen error timed out>"
+      "ok": true,
+      "count": 2
     },
     {
       "source": "한국투자증권",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "skipped": true,
+      "reason": "수집 시각 아님(KST 7시·15시만, 이전 값 유지)"
     },
     {
       "source": "FRED",
@@ -46,6 +47,31 @@
     }
   ],
   "items": [
+    {
+      "id": "market-da7ed78aef26",
+      "title": "원/달러 환율(매매기준율) 1319.6원 (직전 대비 -0.4원)",
+      "url": "https://ecos.bok.or.kr/#731Y001",
+      "source": "한국은행 ECOS",
+      "source_type": "market",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 5,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null,
+      "value": {
+        "latest": 1319.6,
+        "previous": 1320.0,
+        "change": -0.4,
+        "unit": "원",
+        "date": "20261211",
+        "alert_threshold": 15.0
+      }
+    },
     {
       "id": "market-8e6daeb31829",
       "title": "미국 10년물 국채금리 4.93% (직전 대비 +0.01%p)",
@@ -73,14 +99,14 @@
       }
     },
     {
-      "id": "market-f071a745add8",
-      "title": "원/달러 환율(매매기준율) 1320원 (직전 대비 +3.2원)",
-      "url": "https://ecos.bok.or.kr/#731Y001",
+      "id": "market-cafb39728787",
+      "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
+      "url": "https://ecos.bok.or.kr/#722Y001",
       "source": "한국은행 ECOS",
       "source_type": "market",
-      "published_at": "2026-12-09T15:00:00Z",
+      "published_at": "2026-12-08T15:00:00Z",
       "categories": [
-        "fx"
+        "rates"
       ],
       "importance": 5,
       "facts": null,
@@ -89,12 +115,12 @@
       "counter_evidence": null,
       "change_condition": null,
       "value": {
-        "latest": 1320.0,
-        "previous": 1316.8,
-        "change": 3.2,
-        "unit": "원",
-        "date": "20261210",
-        "alert_threshold": 15.0
+        "latest": 3.25,
+        "previous": 3.25,
+        "change": 0.0,
+        "unit": "%",
+        "date": "20261209",
+        "alert_threshold": 0.25
       }
     },
     {
@@ -124,29 +150,429 @@
       }
     },
     {
-      "id": "market-a7c883830ce7",
-      "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
-      "url": "https://ecos.bok.or.kr/#722Y001",
-      "source": "한국은행 ECOS",
-      "source_type": "market",
-      "published_at": "2026-12-06T15:00:00Z",
+      "id": "news-6fecb6ebb2cb",
+      "title": "Daily Gold Trading Report - Thursday , December 10 , 2026",
+      "url": "https://www.investorideas.com/news/2026/mining/12101-daily-gold-trading-report-thursday-december-10-2026.asp",
+      "source": "investorideas.com",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
       "categories": [
-        "rates"
+        "oil"
       ],
-      "importance": 5,
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
       "counter_evidence": null,
-      "change_condition": null,
-      "value": {
-        "latest": 3.25,
-        "previous": 3.25,
-        "change": 0.0,
-        "unit": "%",
-        "date": "20261207",
-        "alert_threshold": 0.25
-      }
+      "change_condition": null
+    },
+    {
+      "id": "news-a794cea22e6a",
+      "title": "Ebury anticipa un dólar más débil en 2027 y sitúa al euro en 1 , 14 dólares",
+      "url": "https://ejecutivos.es/noticias/ebury-anticipa-un-dolar-mas-debil-en-2027-y-situa-al-euro-en-114-dolares/",
+      "source": "ejecutivos.es",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-4e1d913ef59f",
+      "title": "Nifty , Sensex close nearly 1 % down as hawkish US Fed outlook weighs on investor sentiment",
+      "url": "http://www.mainemirror.com/news/279495321/nifty-sensex-close-nearly-1-down-as-hawkish-us-fed-outlook-weighs-on-investor-sentiment",
+      "source": "mainemirror.com",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-755d7add8674",
+      "title": "6 . Finansın Geleceği Zirvesinde bankacılığın geleceği ele alındı",
+      "url": "https://www.aa.com.tr/tr/ekonomi/6-finansin-gelecegi-zirvesinde-bankaciligin-gelecegi-ele-alindi/4154688",
+      "source": "aa.com.tr",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-08b20c550b66",
+      "title": "Bill Gates kauft Four - Seasons - Anteil von Prinz Alwaleed",
+      "url": "https://www.come-on.de/wirtschaft/bill-gates-kauft-four-seasons-anteil-von-prinz-alwaleed-zr-94632760.html",
+      "source": "come-on.de",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-ac5d7357a00d",
+      "title": "桶裝沙拉油缺貨漲價 ！ 屏檢突擊3業者稽查 嚴防囤貨哄抬",
+      "url": "https://www.ettoday.net/news/20261210/3286846.htm",
+      "source": "ettoday.net",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-2c4ae689dde1",
+      "title": "Markets Digest The Fed Hawkish Stance",
+      "url": "https://www.rttnews.com/story.aspx?Id=3722160",
+      "source": "rttnews.com",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a3263aed653c",
+      "title": "Υποχωρεί η Wall Street μετά τα στοιχεία για τον πληθωρισμό",
+      "url": "https://www.euro2day.gr/news/world/article-market/2384248/ypohorei-h-wall-street-meta-ta-stoiheia-gia-ton-pl.html",
+      "source": "euro2day.gr",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-746b4e7fc5df",
+      "title": "Putin boasts about Russia position in Ukraine , nuclear arsenal in year - end news conference",
+      "url": "https://radio.wpsu.org/2026-12-10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
+      "source": "radio.wpsu.org",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1d0ef13b9afe",
+      "title": "美国CPI自7月以来首次全面符合预期 ， 但美联储加息路径料难改变",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsifz3680149.shtml",
+      "source": "finance.sina.com.cn",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-283d5d39127a",
+      "title": "成都油价92号汽油今天 （ 成都油价92号汽油今天多少钱 ）",
+      "url": "https://www.mastv.cc/shbk/340.html",
+      "source": "mastv.cc",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-692731ab9457",
+      "title": "Qatar 2027 budget projects QR189bn in revenue , QR19 . 7bn deficit – Doha News",
+      "url": "https://dohanews.co/qatars-2027-budget-projects-qr189bn-in-revenue-qr19-7bn-deficit/",
+      "source": "dohanews.co",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-5f7b1a1831d3",
+      "title": "След Швеция и Норвегия вдигна летвата : Иска от гражданите си да издържат сами цяла седмица при криза",
+      "url": "https://www.actualno.com/europe/sled-shvecija-i-norvegija-vdigna-letvata-iska-ot-grajdanite-si-da-izdyrjat-sami-cjala-sedmica-pri-kriza-news_2672176.html",
+      "source": "actualno.com",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f8e5e4047258",
+      "title": "A novembre negli Stati Uniti linflazione è rimasta alta al 3 , 7 per cento",
+      "url": "https://www.zazoom.it/2026-12-10/a-novembre-negli-stati-uniti-linflazione-e-rimasta-alta-al-37-per-cento/20039173/",
+      "source": "zazoom.it",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-e91381f235ec",
+      "title": "US inflation remains stubbornly high as consumer prices rise",
+      "url": "https://www.aol.com/articles/us-inflation-remains-stubbornly-high-134709000.html",
+      "source": "aol.com",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-b437a6ada14b",
+      "title": "特稿｜从中国入世25年看全球经贸的  中国动能",
+      "url": "https://baijiahao.baidu.com/s?id=1884182292328390127",
+      "source": "baijiahao.baidu.com",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-43eccd28f559",
+      "title": "Ούτε Λέμπερ : « Η ζωή μου είναι σαν ένα δίχτυ φτιαγμένο με κόκκινο νήμα που ενώνει τα πάντα »",
+      "url": "https://www.tovima.gr/print/vimagazino/oute-lemper-cri-zoi-mou-einai-san-ena-dixty-ftiagmeno-me-kokkino-nima-pou-enonei-ta-panta/",
+      "source": "tovima.gr",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-c13365332712",
+      "title": "Internetzugang in Iran : Wie Revolutionsgarden und Sanktionen Irans Internet zusetzen",
+      "url": "https://taz.de/Internetzugang-in-Iran/!6237582/",
+      "source": "taz.de",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a127afcec6ab",
+      "title": "CNA alerta para dificuldades e projeta crescimento de aproximadamente 2 % do PIB do agronegócio em 2027 - Conexão Tocantins",
+      "url": "https://conexaoto.com.br/2026/12/10/cna-alerta-para-dificuldades-e-projeta-crescimento-de-aproximadamente-2-do-pib-do-agronegocio-em-2027",
+      "source": "conexaoto.com.br",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-c3a9cbf9fb5f",
+      "title": "Ευρώπη : Το τέλος της ψευδαίσθησης της αμερικανικής προστασίας ;",
+      "url": "https://www.philenews.com/apopsis/paremvaseis-ston-f/article/1807076/i-stratigiki-afipnisi-tis-evropis-to-telos-tis-psevdesthisis-tis-amerikanikis-prostasias/",
+      "source": "philenews.com",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-b46dffbde989",
+      "title": "La « inflación silenciosa » erosiona el poder adquisitivo de los hogares pese a la moderación del IPC",
+      "url": "https://ejecutivos.es/noticias/la-inflacion-silenciosa-erosiona-el-poder-adquisitivo-de-los-hogares-pese-a-la-moderacion-del-ipc/",
+      "source": "ejecutivos.es",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-5f548e110ccf",
+      "title": "2 Brilliant Stocks to Buy Now and Hold Forever",
+      "url": "https://www.fool.com/investing/2026/12/10/2-brilliant-stocks-to-buy-now-and-hold-forever/",
+      "source": "fool.com",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7bab7488c5b5",
+      "title": "Suba de tasas de la Fed : cómo impacta en tarjetas de crédito , hipotecas , ahorros e inversiones",
+      "url": "https://www.elobservador.com.uy/estados-unidos/economia/suba-tasas-la-fed-como-impacta-tarjetas-credito-hipotecas-ahorros-e-inversiones-n6066753",
+      "source": "elobservador.com.uy",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-53408b5022a8",
+      "title": "Rússia está pronta para assinar garantias de segurança , diz Putin",
+      "url": "https://operamundi.uol.com.br/guerra-na-ucrania/putin-diz-que-russia-esta-pronta-para-assinar-garantias-de-seguranca-em-acordo-sobre-ucrania/",
+      "source": "operamundi.uol.com.br",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-2bc1f7beb28f",
+      "title": "Γερμανία : Αναζητώντας νέα « τείχη προστασίας »",
+      "url": "https://www.kathimerini.gr/world/564644107/germania-anazitontas-nea-teichi-prostasias/",
+      "source": "kathimerini.gr",
+      "source_type": "news",
+      "published_at": "2026-12-10T15:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
     },
     {
       "id": "news-8b6f7092b790",
@@ -170,40 +596,6 @@
       "title": "Two Bermuda banks raise lending rates after Fed hike",
       "url": "https://www.royalgazette.com/banking/business/article/20261210/two-island-banks-raise-lending-rates-after-fed-hike/",
       "source": "royalgazette.com",
-      "source_type": "news",
-      "published_at": "2026-12-10T15:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a794cea22e6a",
-      "title": "Ebury anticipa un dólar más débil en 2027 y sitúa al euro en 1 , 14 dólares",
-      "url": "https://ejecutivos.es/noticias/ebury-anticipa-un-dolar-mas-debil-en-2027-y-situa-al-euro-en-114-dolares/",
-      "source": "ejecutivos.es",
-      "source_type": "news",
-      "published_at": "2026-12-10T15:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-4e1d913ef59f",
-      "title": "Nifty , Sensex close nearly 1 % down as hawkish US Fed outlook weighs on investor sentiment",
-      "url": "http://www.mainemirror.com/news/279495321/nifty-sensex-close-nearly-1-down-as-hawkish-us-fed-outlook-weighs-on-investor-sentiment",
-      "source": "mainemirror.com",
       "source_type": "news",
       "published_at": "2026-12-10T15:00:00Z",
       "categories": [
@@ -255,23 +647,6 @@
       "title": "الفا بيتا | وارش وترامب .. اختبار الاستقلال",
       "url": "https://alphabeta.argaam.com:443/article/detail/112337/%D9%88%D8%A7%D8%B1%D8%B4-%D9%88%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
       "source": "alphabeta.argaam.com",
-      "source_type": "news",
-      "published_at": "2026-12-10T15:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-755d7add8674",
-      "title": "6 . Finansın Geleceği Zirvesinde bankacılığın geleceği ele alındı",
-      "url": "https://www.aa.com.tr/tr/ekonomi/6-finansin-gelecegi-zirvesinde-bankaciligin-gelecegi-ele-alindi/4154688",
-      "source": "aa.com.tr",
       "source_type": "news",
       "published_at": "2026-12-10T15:00:00Z",
       "categories": [
@@ -378,380 +753,6 @@
       "published_at": "2026-12-10T15:00:00Z",
       "categories": [
         "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-996cac290d48",
-      "title": "Refilling the Strategic Petroleum Reserves Should Be a Priority",
-      "url": "https://hotair.com/tree-hugging-sister/2026/12/09/refilling-the-strategic-petroleum-reserves-should-be-a-priority-n3821759",
-      "source": "hotair.com",
-      "source_type": "news",
-      "published_at": "2026-12-09T23:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-7a57ca90bee3",
-      "title": "Sri Lanka Quiet Drift towards the US and Israel – Sri Lanka Guardian",
-      "url": "https://slguardian.org/sri-lankas-quiet-drift-towards-the-us-and-israel/",
-      "source": "slguardian.org",
-      "source_type": "news",
-      "published_at": "2026-12-09T23:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-28588e5f4dbd",
-      "title": "原油 ： 油价持稳 美国库存增加缓解中东供应担忧",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqvet3780286.shtml",
-      "source": "finance.sina.com.cn",
-      "source_type": "news",
-      "published_at": "2026-12-09T23:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1b0709c60a06",
-      "title": "CIDAN Market Research for the WE 03 - 12 - 26",
-      "url": "http://www.businessghana.com/site/news/business/361213/CIDAN-Market-Research-for-the-WE-03-12-26",
-      "source": "businessghana.com",
-      "source_type": "news",
-      "published_at": "2026-12-09T23:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-3883088fbad2",
-      "title": "Iran IRGC says 2",
-      "url": "http://www.iranherald.com/news/279493557/iran-irgc-says-2-violating-vessels-exploded-in-hormuz-strait",
-      "source": "iranherald.com",
-      "source_type": "news",
-      "published_at": "2026-12-09T23:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-de97471c0216",
-      "title": "# 中油 新聞 | 鉅亨網",
-      "url": "https://news.cnyes.com/tag/%E4%B8%AD%E6%B2%B9",
-      "source": "news.cnyes.com",
-      "source_type": "news",
-      "published_at": "2026-12-09T23:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f31321969fb1",
-      "title": "Banksy Limitles Offers Just the Kind of Commercial Retrospective Banksy Would Hate",
-      "url": "https://sfist.com/2026/12/09/banksy-limitless-offers-just-the-kind-of-commercial-retrospective-banksy-would-hate/",
-      "source": "sfist.com",
-      "source_type": "news",
-      "published_at": "2026-12-09T23:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-7ec544cf7992",
-      "title": "Wall Street sluit vlak na verwachte renteverhoging Fed",
-      "url": "https://www.beursduivel.be/Nieuws/888127/Wall-Street-sluit-vlak-na-verwachte-renteverhoging-Fed.aspx",
-      "source": "beursduivel.be",
-      "source_type": "news",
-      "published_at": "2026-12-09T23:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1a0a801e515d",
-      "title": "【 新聞第一線 】 內鬼投美 ！ 供出伊朗巨款 白手套竟吞錢 ！ | 川習會 | 製毒原料 | 伊朗局勢",
-      "url": "https://www.ntdtv.com/b5/2026/12/09/a104157586.html",
-      "source": "ntdtv.com",
-      "source_type": "news",
-      "published_at": "2026-12-09T15:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-776e07657963",
-      "title": "In Iran la situazione economica peggiora velocemente",
-      "url": "https://www.ilpost.it/2026/10/05/iran-economia-crisi/?homepagePosition=12.1&referrerPost=3752794",
-      "source": "ilpost.it",
-      "source_type": "news",
-      "published_at": "2026-12-09T15:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-3e9c47a4bc34",
-      "title": "AJet küresel risklere rağmen büyümesini hız kesmeden sürdürüyor",
-      "url": "https://www.haberler.com/ekonomi/ajet-kuresel-risklere-ragmen-buyumesini-hiz-20506534-haberi/",
-      "source": "haberler.com",
-      "source_type": "news",
-      "published_at": "2026-12-09T06:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a10f31683a28",
-      "title": "Japanese Market Significantly Lower",
-      "url": "https://www.rttnews.com/story.aspx?Id=3721572",
-      "source": "rttnews.com",
-      "source_type": "news",
-      "published_at": "2026-12-09T06:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-121c13bef3c1",
-      "title": "Тіньовий флот знайшов новий заробіток на війні",
-      "url": "https://glavcom.ua/world/world-politics/tinovij-flot-znajshov-novij-zarobitok-na-vijni-1160994.html",
-      "source": "glavcom.ua",
-      "source_type": "news",
-      "published_at": "2026-12-09T06:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-fead27164cb9",
-      "title": "Цена азербайджанской нефти опустилась ниже $101 за баррель",
-      "url": "https://1news.az/news/20261209095014329-TSena-azerbaidzhanskoi-nefti-opustilas-nizhe-101-za-barrel",
-      "source": "1news.az",
-      "source_type": "news",
-      "published_at": "2026-12-09T06:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-4289cb532602",
-      "title": "金银油 ， 集体震荡 ！ 原因找到了 _ 东方财富网",
-      "url": "https://finance.eastmoney.com/a/202612093951047052.html",
-      "source": "finance.eastmoney.com",
-      "source_type": "news",
-      "published_at": "2026-12-09T06:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d0999aff9700",
-      "title": "India allows refiners to use China , Hong Kong vessels to import oil , gas",
-      "url": "https://www.thehindubusinessline.com/economy/india-allows-refiners-to-use-china-hong-kong-vessels-to-import-oil-gas/article71792075.ece",
-      "source": "thehindubusinessline.com",
-      "source_type": "news",
-      "published_at": "2026-12-08T17:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-5f22fb106966",
-      "title": "US Goods and Services trade deficit rises by 15 % MoM to USD 120 . 3 billion in October 2026",
-      "url": "http://www.kenyastar.com/news/279490974/us-goods-and-services-trade-deficit-rises-by-15-mom-to-usd-1203-billion-in-october-2026",
-      "source": "kenyastar.com",
-      "source_type": "news",
-      "published_at": "2026-12-08T17:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-548129d2e791",
-      "title": "Wall Street opens higher , ending two - day sell - off",
-      "url": "https://www.sentinelandenterprise.com/2026/12/08/wall-street-ai-stocks/",
-      "source": "sentinelandenterprise.com",
-      "source_type": "news",
-      "published_at": "2026-12-08T17:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-33c5168f772e",
-      "title": "النفط يرتد فوق 90 دولارًا",
-      "url": "https://www.alwatan.com.sa/article/1190765",
-      "source": "alwatan.com.sa",
-      "source_type": "news",
-      "published_at": "2026-12-08T17:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1e8a1ba55d57",
-      "title": "Quảng Ninh thông qua 31 nghị quyết , đầu tư hơn 10 . 000 tỷ đồng nâng cấp hạ tầng",
-      "url": "https://baoxaydung.vn/quang-ninh-thong-qua-31-nghi-quyet-dau-tu-hon-10000-ty-dong-nang-cap-ha-tang-192261208204723311.htm",
-      "source": "baoxaydung.vn",
-      "source_type": "news",
-      "published_at": "2026-12-08T17:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c3dc3d59412c",
-      "title": "Wall Street wobbles under the weight of big technology companies following a two - day sell - off",
-      "url": "https://www.nvdaily.com/associated_press_national/wall-street-wobbles-under-the-weight-of-big-technology-companies-following-a-two-day-sell/article_53e6a3a3-7e26-5a1e-bf79-ba9b33c6d254.html",
-      "source": "nvdaily.com",
-      "source_type": "news",
-      "published_at": "2026-12-08T17:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-bbcbf0d47ac3",
-      "title": "Centre Exempts State - Run OMCs From China Curbs to Charter Vessels for Gulf Oil , Gas",
-      "url": "https://www.asianage.com/nation/centre-exempts-state-run-omcs-from-china-curbs-to-charter-vessels-for-gulf-oil-gas-2012029",
-      "source": "asianage.com",
-      "source_type": "news",
-      "published_at": "2026-12-08T17:15:00Z",
-      "categories": [
-        "oil"
       ],
       "importance": 3,
       "facts": null,
