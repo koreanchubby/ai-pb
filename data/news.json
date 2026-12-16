@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T14:01:57Z",
+  "generated_at": "2026-12-16T06:59:25Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": false,
-      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
+      "ok": true,
+      "count": 25
     },
     {
       "source": "한국은행 ECOS",
@@ -48,12 +48,12 @@
   ],
   "items": [
     {
-      "id": "market-fd24ad4938a0",
-      "title": "원/달러 환율(매매기준율) 1321.5원 (직전 대비 -10원)",
+      "id": "market-bb8a0c11237f",
+      "title": "원/달러 환율(매매기준율) 1335.7원 (직전 대비 +14.2원)",
       "url": "https://ecos.bok.or.kr/#731Y001",
       "source": "한국은행 ECOS",
       "source_type": "market",
-      "published_at": "2026-12-14T15:00:00Z",
+      "published_at": "2026-12-15T15:00:00Z",
       "categories": [
         "fx"
       ],
@@ -64,21 +64,21 @@
       "counter_evidence": null,
       "change_condition": null,
       "value": {
-        "latest": 1321.5,
-        "previous": 1331.5,
-        "change": -10.0,
+        "latest": 1335.7,
+        "previous": 1321.5,
+        "change": 14.2,
         "unit": "원",
-        "date": "20261215",
+        "date": "20261216",
         "alert_threshold": 15.0
       }
     },
     {
-      "id": "market-425ca043b60f",
+      "id": "market-b7ec3bd74665",
       "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
       "url": "https://ecos.bok.or.kr/#722Y001",
       "source": "한국은행 ECOS",
       "source_type": "market",
-      "published_at": "2026-12-12T15:00:00Z",
+      "published_at": "2026-12-13T15:00:00Z",
       "categories": [
         "rates"
       ],
@@ -93,7 +93,7 @@
         "previous": 3.25,
         "change": 0.0,
         "unit": "%",
-        "date": "20261213",
+        "date": "20261214",
         "alert_threshold": 0.25
       }
     },
@@ -148,6 +148,397 @@
         "alert_threshold": 3.0,
         "indicator": "wti"
       }
+    },
+    {
+      "id": "news-06352215d94e",
+      "title": "18 . 1万亿美元灰飞烟灭 ！ 高盛盘点年末全球资产大溃败 _ 基金动态 _ 基金 _ 中金在线",
+      "url": "http://fund.cnfol.com/jijindongtai/20261216/32447851.shtml",
+      "source": "fund.cnfol.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1732370b15bd",
+      "title": "జనవరిలోనే ఫెడ్ చివరి వడ్డీ రేటు పెంపు గోల్డ్‌మన్ శాక్స్ అంచనా మార్పు",
+      "url": "https://www.suryaa.com/telugu-news/business/janavarilone-phed-chivari-vaddee-retu-pempu-goldman-shaaks-amchanaa-maarpu",
+      "source": "suryaa.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-fef444faeb3b",
+      "title": "每日金融數據 （ 2026年12月16日 ）",
+      "url": "https://www.hkcna.hk/hk/content/s6b21f1b8e4b0a7a0379f63ae.html",
+      "source": "hkcna.hk",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-e44c808fea52",
+      "title": "美뉴욕 연은 총재  AI發 물가 압박 지속 … 내년 추가 긴축 지지",
+      "url": "https://www.fnnews.com/news/202612161108365109",
+      "source": "fnnews.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a865f0227990",
+      "title": "기름값 내려도 못 쉬는 美연준 … AI가 근원 생산자물가 밀어올렸다",
+      "url": "https://www.fnnews.com/news/202612161014273632",
+      "source": "fnnews.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-71a0dd3f4a35",
+      "title": "ఏఐ పెట్టుబడుల ఆందోళనలు అమెరికా వడ్డీ రేట్ల భయంతో ఆసియా స్టాక్ మార్కెట్లు కుదేలు",
+      "url": "https://www.suryaa.com/telugu-news/business/eai-pettubadula-amdolanalu-amerikaa-vaddee-retla-bhaymto-aasiyaa-staak-maarketlu-kudelu",
+      "source": "suryaa.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-0d65295aabce",
+      "title": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St",
+      "url": "https://www.2news.com/news/national/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/article_f9f856ff-5c06-5353-a145-0f9e85cbc802.html",
+      "source": "2news.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-72f53dd5485d",
+      "title": "港金所擬設500噸黃金倉庫 倡北都建黃金產業園",
+      "url": "https://www.hkcna.hk/hk/content/s6b21f417e4b0a7a0379f63b1.html",
+      "source": "hkcna.hk",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-be14770affa0",
+      "title": "# 託管 新聞 | 鉅亨網",
+      "url": "https://news.cnyes.com/tag/%E8%A8%97%E7%AE%A1",
+      "source": "news.cnyes.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-e41d6f92c520",
+      "title": "Gold , silver slide as Fed rate hike bets hit bullion ; 82 % odds of January hike",
+      "url": "https://www.businesstoday.in/markets/stocks/story/gold-silver-slide-as-fed-rate-hike-bets-hit-bullion-82-odds-of-january-hike-573602-2026-12-16",
+      "source": "businesstoday.in",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-b3414e15ea75",
+      "title": "Underlying U . S . producer prices rise as energy shock lingers",
+      "url": "https://www.spokesman.com/stories/2026/dec/15/underlying-us-producer-prices-rise-as-energy-shock/",
+      "source": "spokesman.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-990292579f09",
+      "title": "黄金时间 · 每日论金 ： 金价逆势反弹 中期承压格局仍未扭转 _ 东方财富网",
+      "url": "https://finance.eastmoney.com/a/202612163956707086.html",
+      "source": "finance.eastmoney.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-36fe31bf34c9",
+      "title": "近30年來首次 ！ 澳大利亞央行拋售黃金",
+      "url": "https://www.hkcna.hk/hk/content/s6b21ddb7e4b0a7a0379f6238.html",
+      "source": "hkcna.hk",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-757ae36d394f",
+      "title": "多拉尔宣言 （ 摘译 ）",
+      "url": "https://baijiahao.baidu.com/s?id=1884705733310148758",
+      "source": "baijiahao.baidu.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7b92d954caa6",
+      "title": "多拉尔宣言 （ 摘译 ）-- 时政 -- 人民网",
+      "url": "http://politics.people.com.cn/n1/2026/1216/c461001-40852557.html",
+      "source": "politics.people.com.cn",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-e66561886dbe",
+      "title": "Trump says Jensen Huang controversy hurt US economy , discussed issue with China Xi",
+      "url": "http://www.floridastatesman.com/news/279506571/trump-says-jensen-huang-controversy-hurt-us-economy-discussed-issue-with-china-xi",
+      "source": "floridastatesman.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-9eddf20f3bd7",
+      "title": "临近午盘 ， 突然拉升 ！ A股 、 美股 、 韩股 、 日股 ， 集体异动 ！",
+      "url": "https://www.stcn.com/article/detail/4383236.html",
+      "source": "stcn.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-20d681ccf107",
+      "title": "科技快訊 （ 2026年12月16日 ）",
+      "url": "https://www.hkcna.hk/hk/content/s6b2200c8e4b0a7a0379f63f7.html",
+      "source": "hkcna.hk",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-d3f600876632",
+      "title": "500대 기업 법인세 71조 … 삼성 · SK하이닉스가 58 % 부담",
+      "url": "http://www.newstomato.com/ReadNews.aspx?no=1324359",
+      "source": "newstomato.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-5859de0c724d",
+      "title": "Your Next Smartphone Might Actually Have Refurbished Parts",
+      "url": "https://www.bgr.com/2347167/smartphone-refurbished-ram-storage-shortage/",
+      "source": "bgr.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-2954f49aa530",
+      "title": "트럼프  中 , 젠슨 황 두뇌 원해 … 부당하게 대하면 中에 갈 수도",
+      "url": "https://www.fnnews.com/news/202612161140130768",
+      "source": "fnnews.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-15e491f128d6",
+      "title": "삼성전자 DX부문 , 임원 전원 연봉 동결 … 책임경영 나선다",
+      "url": "http://www.newstomato.com/ReadNews.aspx?no=1324386",
+      "source": "newstomato.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T05:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-772bcf19da31",
+      "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+      "url": "https://www.wypr.org/2026-12-15/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+      "source": "wypr.org",
+      "source_type": "news",
+      "published_at": "2026-12-15T15:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
     },
     {
       "id": "news-f5ed5b30375f",
@@ -362,295 +753,6 @@
       "published_at": "2026-12-13T16:45:00Z",
       "categories": [
         "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-693f690217cc",
-      "title": "La campagna con i droni esplosivi contro le gang di Haiti",
-      "url": "https://www.ilpost.it/2026/12/02/droni-haiti/?homepagePosition=11.1&referrerPost=3753709",
-      "source": "ilpost.it",
-      "source_type": "news",
-      "published_at": "2026-12-13T16:45:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-3768191733cf",
-      "title": "نشعل البلاستيك لنبقى أحياء .. مخيمات دارفور وشرق تشاد بين البرد والاختناق",
-      "url": "https://www.aljazeera.net/politics/2026/12/13/%D9%86%D8%B4%D8%B9%D9%84-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83-%D9%84%D9%86%D8%A8%D9%82%D9%89-%D8%A3%D8%AD%D9%8A%D8%A7%D8%A1-%D9%85%D8%AE%D9%8A%D9%85%D8%A7%D8%AA",
-      "source": "aljazeera.net",
-      "source_type": "news",
-      "published_at": "2026-12-13T16:45:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-20ddce540d93",
-      "title": "Explosion in Sprengstofffabrik in Serbien : Unfall oder Sabotage ?",
-      "url": "https://www.merkur.de/politik/serbien-die-explosion-in-der-bombenfabrik-unfall-oder-sabotage-russlands-hilfsangebot-waffen-fuer-kiew-und-die-dementis-der-belgrader-geheimdienste-zr-94636694.html",
-      "source": "merkur.de",
-      "source_type": "news",
-      "published_at": "2026-12-13T16:45:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-40cf0e28b6ef",
-      "title": "Lo storico gianni oliva sulla sparata del ministro degli esteri :  il partito nazionalsocialista ...",
-      "url": "https://www.dagospia.com/politica/storico-gianni-oliva-sparata-ministro-degli-esteri-il-partito-497131",
-      "source": "dagospia.com",
-      "source_type": "news",
-      "published_at": "2026-12-13T16:45:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-80ad4018e067",
-      "title": "Rusia está preparada para repeler un posible ataque europeo  | Noticias La Tribuna de Albacete",
-      "url": "https://www.latribunadealbacete.es/noticia/zbab878cd-01cf-4415-a1ddc5cf48524108/202612/rusia-esta-preparada-para-repeler-un-posible-ataque-europeo",
-      "source": "latribunadealbacete.es",
-      "source_type": "news",
-      "published_at": "2026-12-13T16:45:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-8ffa88d61d5c",
-      "title": "省级并购基金密集落地 ： 谁来买 ， 买什么 ？",
-      "url": "https://baijiahao.baidu.com/s?id=1884428094199368022",
-      "source": "baijiahao.baidu.com",
-      "source_type": "news",
-      "published_at": "2026-12-13T16:45:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1a38c6af6492",
-      "title": "薛鹤翔 ： 稳总量 扩内需",
-      "url": "https://www.163.com/dy/article/LE158IDP0519IGF7.html",
-      "source": "163.com",
-      "source_type": "news",
-      "published_at": "2026-12-13T03:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-bfd2651e9dd3",
-      "title": "Malawi Says No To Hidden Costs In Zimbabwe Fuel Agreement | PlaneteAfrique",
-      "url": "https://planeteafrique.com/Actualites/index.asp?affiche=News_Display.asp&ID=19117",
-      "source": "planeteafrique.com",
-      "source_type": "news",
-      "published_at": "2026-12-13T03:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-5a9835b70187",
-      "title": "India , Canada conclude trade deal talks , Ottawa to cut tariffs on 98 % lines",
-      "url": "https://www.business-standard.com/economy/news/india-canada-conclude-cepa-trade-deal-negotiations-tariffs-investment-126121300097_1.html",
-      "source": "business-standard.com",
-      "source_type": "news",
-      "published_at": "2026-12-13T03:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-3a223d258935",
-      "title": "Bảng giá xăng dầu 13 / 12 : Xăng tăng nhưng vẫn có giá rẻ , diesel hạ sâu , dự báo sắp tới tăng hay giảm ?",
-      "url": "https://www.techz.vn/187-1226-5-bang-gia-xang-dau-13-12-xang-tang-nhung-van-co-gia-re-diesel-ha-sau-du-bao-sap-toi-tang-hay-giam-ylt720639.html",
-      "source": "techz.vn",
-      "source_type": "news",
-      "published_at": "2026-12-13T03:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c8123dc4f272",
-      "title": "India Canada Trade Deal : ఏ వస్తువుల ధరలు తగ్గుతాయి ..? ఏ రంగాలకు ఎక్కువ ప్రయోజనం ..? - Andhra Prabha | Telugu News Daily , Latest Telugu News , Latest తెలుగు వార్తలు and LIVE Updates | Breaking News in AP and Telangana",
-      "url": "https://prabhanews.com/india-canada-trade-deal-cheaper-products-beneficiary-sectors/",
-      "source": "prabhanews.com",
-      "source_type": "news",
-      "published_at": "2026-12-13T03:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f6d18b9d9a62",
-      "title": "Giá xăng dầu hôm nay 13 / 12 : E10 , E5 , diesel về vùng giá rẻ , dự báo người tiêu dùng sắp đón tin vui",
-      "url": "https://www.techz.vn/187-1226-5-gia-xang-dau-hom-nay-13-12-e10-e5-diesel-ve-vung-gia-re-du-bao-nguoi-tieu-dung-sap-don-tin-vui-ylt720660.html",
-      "source": "techz.vn",
-      "source_type": "news",
-      "published_at": "2026-12-13T03:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-2f433bf433b2",
-      "title": "Bảng giá xăng dầu Pretrolimex hôm nay 13 / 12 : Xăng E5 , E10 vẫn rẻ , dầu diesel hạ sâu , Galaxy S23 rẻ",
-      "url": "https://www.techz.vn/189-1226-1-bang-gia-xang-dau-pretrolimex-hom-nay-13-12-xang-e5-e10-van-re-dau-diesel-ha-sau-galaxy-s23-sieu-re-ylt720667.html",
-      "source": "techz.vn",
-      "source_type": "news",
-      "published_at": "2026-12-13T03:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1356a68ca6a6",
-      "title": "Iran Orders Another Nationwide Shutdown to Deal with Power Shortages",
-      "url": "https://www.breitbart.com/national-security/2026/12/11/iran-orders-another-nationwide-shutdown-to-deal-with-power-shortages/",
-      "source": "breitbart.com",
-      "source_type": "news",
-      "published_at": "2026-12-13T03:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-30e3785b18ae",
-      "title": "Giá xăng dầu hôm nay 13 / 12 / 2026 : Dầu thế giới giảm , trong nước chờ kỳ tới ?",
-      "url": "https://baovanhoa.vn/gia-xang-dau-hom-nay-13-12-2026-dau-the-gioi-giam-trong-nuoc-cho-ky-toi.html",
-      "source": "baovanhoa.vn",
-      "source_type": "news",
-      "published_at": "2026-12-13T03:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a8394b4b5526",
-      "title": "Giá xăng dầu hôm nay 13 / 12 : Xăng E10 RON 95  bốc hơi  hơn 12 . 000 đồng , E5 RON 92  rẻ như rau , giá đầy bình xe ga 125cc",
-      "url": "https://www.techz.vn/192-1226-5-gia-xang-dau-hom-nay-13-12-xang-e10-ron-95-boc-hoi-hon-12000-dong-e5-ron-92-re-nhu-rau-gia-day-binh-xe-ga-125cc-ylt720668.html",
-      "source": "techz.vn",
-      "source_type": "news",
-      "published_at": "2026-12-13T03:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-e3932b8dfa39",
-      "title": "Every Oil Shock Like This One Ended With Demand Breaking - And The Fed Just Hiked Into Another",
-      "url": "https://www.zerohedge.com/markets/every-oil-shock-one-ended-demand-breaking-and-fed-just-hiked-another",
-      "source": "zerohedge.com",
-      "source_type": "news",
-      "published_at": "2026-12-13T03:00:00Z",
-      "categories": [
-        "oil"
       ],
       "importance": 3,
       "facts": null,
