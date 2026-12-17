@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T18:02:11Z",
+  "generated_at": "2026-12-17T00:14:38Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
     },
     {
       "source": "한국은행 ECOS",
@@ -70,6 +70,32 @@
         "unit": "원",
         "date": "20261216",
         "alert_threshold": 15.0
+      }
+    },
+    {
+      "id": "market-e0df7befe924",
+      "title": "WTI 원유 가격 77.73달러 (직전 대비 -1.46달러)",
+      "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "source": "FRED",
+      "source_type": "market",
+      "published_at": "2026-12-15T00:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 5,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null,
+      "value": {
+        "latest": 77.73,
+        "previous": 79.19,
+        "change": -1.46,
+        "unit": "달러",
+        "date": "2026-12-15",
+        "alert_threshold": 3.0,
+        "indicator": "wti"
       }
     },
     {
@@ -121,32 +147,6 @@
         "date": "2026-12-11",
         "alert_threshold": 0.15,
         "indicator": "us10y"
-      }
-    },
-    {
-      "id": "market-85f6783f385e",
-      "title": "WTI 원유 가격 84.21달러 (직전 대비 +0.63달러)",
-      "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-      "source": "FRED",
-      "source_type": "market",
-      "published_at": "2026-12-08T00:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 5,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null,
-      "value": {
-        "latest": 84.21,
-        "previous": 83.58,
-        "change": 0.63,
-        "unit": "달러",
-        "date": "2026-12-08",
-        "alert_threshold": 3.0,
-        "indicator": "wti"
       }
     },
     {
