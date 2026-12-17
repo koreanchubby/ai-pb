@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T06:07:13Z",
+  "generated_at": "2026-12-17T13:19:12Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 15
+      "count": 0
     },
     {
       "source": "한국은행 ECOS",
@@ -36,8 +36,9 @@
     },
     {
       "source": "한국투자증권",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "skipped": true,
+      "reason": "수집 시각 아님(KST 7시·15시만, 이전 값 유지)"
     },
     {
       "source": "FRED",
@@ -124,12 +125,12 @@
       }
     },
     {
-      "id": "market-b7ec3bd74665",
+      "id": "market-edaf04745241",
       "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
       "url": "https://ecos.bok.or.kr/#722Y001",
       "source": "한국은행 ECOS",
       "source_type": "market",
-      "published_at": "2026-12-13T15:00:00Z",
+      "published_at": "2026-12-14T15:00:00Z",
       "categories": [
         "rates"
       ],
@@ -144,7 +145,7 @@
         "previous": 3.25,
         "change": 0.0,
         "unit": "%",
-        "date": "20261214",
+        "date": "20261215",
         "alert_threshold": 0.25
       }
     },
