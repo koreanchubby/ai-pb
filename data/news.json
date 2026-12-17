@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T13:19:12Z",
+  "generated_at": "2026-12-17T19:04:17Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 0
+      "count": 15
     },
     {
       "source": "한국은행 ECOS",
@@ -168,12 +168,12 @@
       "change_condition": null
     },
     {
-      "id": "news-9f773b356009",
-      "title": "US Congressional Dems Already Disappointing on Multiple Fronts",
-      "url": "https://www.nakedcapitalism.com/2026/12/us-congressional-dems-already-disappointing-on-multiple-fronts-jeffries-schatz-war.html",
-      "source": "nakedcapitalism.com",
+      "id": "news-af8c3c44c0c0",
+      "title": "Dell Is Down 49 %. Is It a Buy for 2027 ?",
+      "url": "https://www.fool.com/investing/2026/12/17/dell-is-down-49-is-it-a-buy-for-2027/",
+      "source": "fool.com",
       "source_type": "news",
-      "published_at": "2026-12-16T21:15:00Z",
+      "published_at": "2026-12-17T10:00:00Z",
       "categories": [
         "semis"
       ],
@@ -185,12 +185,63 @@
       "change_condition": null
     },
     {
-      "id": "news-daa01c5a9825",
-      "title": "Lock In Committed Supply of a Critical Component , Says Dan Ives . Micron Just Jumped 8 % on an $8 . 5 Billion Memory Deal With Apple",
-      "url": "https://www.aol.com/articles/lock-committed-supply-critical-component-203326000.html",
+      "id": "news-93f07194e163",
+      "title": "결국 믿을 건 미장 ? 유명한 글로벌 IB들 , 코스피 내년 전망 보수적 [ 투자360 ]",
+      "url": "https://biz.heraldcorp.com/article/10972862",
+      "source": "biz.heraldcorp.com",
+      "source_type": "news",
+      "published_at": "2026-12-17T10:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-6278faba8c80",
+      "title": "California police recover $200 million worth of stolen Nvidia chips after highway chase",
+      "url": "https://kenya-today.com/report-california-police-recover-200-million-worth-of-stolen-nvidia-chips-after-highway-chase-44300/",
+      "source": "kenya-today.com",
+      "source_type": "news",
+      "published_at": "2026-12-17T10:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-5c7c034ed9ce",
+      "title": "利好突袭 ， 全线大涨 _ 东方财富网",
+      "url": "https://finance.eastmoney.com/a/202612173957993845.html",
+      "source": "finance.eastmoney.com",
+      "source_type": "news",
+      "published_at": "2026-12-17T10:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-e6cf04b2249d",
+      "title": "Here What I Think of Apple Stock for 2027",
+      "url": "https://www.aol.com/articles/heres-think-apple-stock-2027-090102000.html",
       "source": "aol.com",
       "source_type": "news",
-      "published_at": "2026-12-16T21:15:00Z",
+      "published_at": "2026-12-17T10:00:00Z",
       "categories": [
         "semis"
       ],
@@ -202,12 +253,12 @@
       "change_condition": null
     },
     {
-      "id": "news-f8d3f1d15900",
-      "title": "Sandisk Surges 12 % Alongside Micron Rally on an $8 . 5 Billion Apple Memory Deal , Even as the Stock Sits 17 % Below Where It Was a Month Ago",
-      "url": "https://247wallst.com/investing/2026/12/16/sandisk-surges-12-alongside-microns-rally-on-an-8-5-billion-apple-memory-deal-even-as-the-stock-sits-17-below-where-it-was-a-month-ago/",
-      "source": "247wallst.com",
+      "id": "news-7c1c7ef086db",
+      "title": "Nvidia Trades for Less Than 8 Times Forward Earnings While Growing Revenue 103 %. Is It the Bargain of the Decade ?",
+      "url": "https://www.fool.com/investing/2026/12/17/nvidia-trades-for-less-than-10-times-forward-earnings-while-growing-revenue-103-is-it-the-bargain-of-the-decade/",
+      "source": "fool.com",
       "source_type": "news",
-      "published_at": "2026-12-16T21:15:00Z",
+      "published_at": "2026-12-17T10:00:00Z",
       "categories": [
         "semis"
       ],
@@ -219,12 +270,46 @@
       "change_condition": null
     },
     {
-      "id": "news-56bb1ae37620",
-      "title": "$200 Million In Stolen Nvidia Chips Recovered In California",
-      "url": "https://kste.iheart.com/content/2026-12-16-200-million-in-stolen-nvidia-chips-recovered-in-california/",
-      "source": "kste.iheart.com",
+      "id": "news-756d47cfd9b4",
+      "title": "Die 5 besten Gaming - Geräte",
+      "url": "https://www.pctipp.ch/themen/praxis/die-5-besten-gaming-geraete",
+      "source": "pctipp.ch",
       "source_type": "news",
-      "published_at": "2026-12-16T21:15:00Z",
+      "published_at": "2026-12-17T10:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-e04a2a72c08b",
+      "title": "Beyaz Saray , Tayvan ve çip ihracatında mevcut politikanın sürdüğünü duyurdu",
+      "url": "https://www.haberler.com/guncel/beyaz-saray-tayvan-ve-cip-ihracatinda-mevcut-20534555-haberi/",
+      "source": "haberler.com",
+      "source_type": "news",
+      "published_at": "2026-12-17T10:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-3081f213e6dd",
+      "title": "رقائق صغيرة تصنع ثروة تريليونية",
+      "url": "https://rtarabic.com/business/1864771-%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA-%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%AA%D8%B3%D8%AC%D9%84-%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D9%82%D9%8A%D8%A7%D8%B3%D9%8A%D8%A7/",
+      "source": "rtarabic.com",
+      "source_type": "news",
+      "published_at": "2026-12-17T10:00:00Z",
       "categories": [
         "semis"
       ],
@@ -325,6 +410,74 @@
       "title": "The White House is tracking how AI is changing US jobs",
       "url": "https://www.marinij.com/2026/12/16/trump-ai-jobs-si-workforce-hub/",
       "source": "marinij.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T21:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-9f773b356009",
+      "title": "US Congressional Dems Already Disappointing on Multiple Fronts",
+      "url": "https://www.nakedcapitalism.com/2026/12/us-congressional-dems-already-disappointing-on-multiple-fronts-jeffries-schatz-war.html",
+      "source": "nakedcapitalism.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T21:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-daa01c5a9825",
+      "title": "Lock In Committed Supply of a Critical Component , Says Dan Ives . Micron Just Jumped 8 % on an $8 . 5 Billion Memory Deal With Apple",
+      "url": "https://www.aol.com/articles/lock-committed-supply-critical-component-203326000.html",
+      "source": "aol.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T21:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f8d3f1d15900",
+      "title": "Sandisk Surges 12 % Alongside Micron Rally on an $8 . 5 Billion Apple Memory Deal , Even as the Stock Sits 17 % Below Where It Was a Month Ago",
+      "url": "https://247wallst.com/investing/2026/12/16/sandisk-surges-12-alongside-microns-rally-on-an-8-5-billion-apple-memory-deal-even-as-the-stock-sits-17-below-where-it-was-a-month-ago/",
+      "source": "247wallst.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T21:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-56bb1ae37620",
+      "title": "$200 Million In Stolen Nvidia Chips Recovered In California",
+      "url": "https://kste.iheart.com/content/2026-12-16-200-million-in-stolen-nvidia-chips-recovered-in-california/",
+      "source": "kste.iheart.com",
       "source_type": "news",
       "published_at": "2026-12-16T21:15:00Z",
       "categories": [
@@ -597,159 +750,6 @@
       "title": "జనవరిలోనే ఫెడ్ చివరి వడ్డీ రేటు పెంపు గోల్డ్‌మన్ శాక్స్ అంచనా మార్పు",
       "url": "https://www.suryaa.com/telugu-news/business/janavarilone-phed-chivari-vaddee-retu-pempu-goldman-shaaks-amchanaa-maarpu",
       "source": "suryaa.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-fef444faeb3b",
-      "title": "每日金融數據 （ 2026年12月16日 ）",
-      "url": "https://www.hkcna.hk/hk/content/s6b21f1b8e4b0a7a0379f63ae.html",
-      "source": "hkcna.hk",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-e44c808fea52",
-      "title": "美뉴욕 연은 총재  AI發 물가 압박 지속 … 내년 추가 긴축 지지",
-      "url": "https://www.fnnews.com/news/202612161108365109",
-      "source": "fnnews.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a865f0227990",
-      "title": "기름값 내려도 못 쉬는 美연준 … AI가 근원 생산자물가 밀어올렸다",
-      "url": "https://www.fnnews.com/news/202612161014273632",
-      "source": "fnnews.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-71a0dd3f4a35",
-      "title": "ఏఐ పెట్టుబడుల ఆందోళనలు అమెరికా వడ్డీ రేట్ల భయంతో ఆసియా స్టాక్ మార్కెట్లు కుదేలు",
-      "url": "https://www.suryaa.com/telugu-news/business/eai-pettubadula-amdolanalu-amerikaa-vaddee-retla-bhaymto-aasiyaa-staak-maarketlu-kudelu",
-      "source": "suryaa.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-72f53dd5485d",
-      "title": "港金所擬設500噸黃金倉庫 倡北都建黃金產業園",
-      "url": "https://www.hkcna.hk/hk/content/s6b21f417e4b0a7a0379f63b1.html",
-      "source": "hkcna.hk",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-be14770affa0",
-      "title": "# 託管 新聞 | 鉅亨網",
-      "url": "https://news.cnyes.com/tag/%E8%A8%97%E7%AE%A1",
-      "source": "news.cnyes.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-e41d6f92c520",
-      "title": "Gold , silver slide as Fed rate hike bets hit bullion ; 82 % odds of January hike",
-      "url": "https://www.businesstoday.in/markets/stocks/story/gold-silver-slide-as-fed-rate-hike-bets-hit-bullion-82-odds-of-january-hike-573602-2026-12-16",
-      "source": "businesstoday.in",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-b3414e15ea75",
-      "title": "Underlying U . S . producer prices rise as energy shock lingers",
-      "url": "https://www.spokesman.com/stories/2026/dec/15/underlying-us-producer-prices-rise-as-energy-shock/",
-      "source": "spokesman.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-990292579f09",
-      "title": "黄金时间 · 每日论金 ： 金价逆势反弹 中期承压格局仍未扭转 _ 东方财富网",
-      "url": "https://finance.eastmoney.com/a/202612163956707086.html",
-      "source": "finance.eastmoney.com",
       "source_type": "news",
       "published_at": "2026-12-16T05:30:00Z",
       "categories": [
