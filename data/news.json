@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T19:04:17Z",
+  "generated_at": "2026-12-17T22:51:09Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
     },
     {
       "source": "한국은행 ECOS",
@@ -36,9 +36,8 @@
     },
     {
       "source": "한국투자증권",
-      "ok": false,
-      "skipped": true,
-      "reason": "수집 시각 아님(KST 7시·15시만, 이전 값 유지)"
+      "ok": true,
+      "count": 1
     },
     {
       "source": "FRED",
@@ -73,12 +72,12 @@
       }
     },
     {
-      "id": "market-da18f2ac5bd6",
-      "title": "미국 10년물 국채금리 4.9% (직전 대비 +0.06%p)",
+      "id": "market-9993e5ee30ea",
+      "title": "미국 10년물 국채금리 4.99% (직전 대비 +0.09%p)",
       "url": "https://apiportal.koreainvestment.com/#Y0202",
       "source": "한국투자증권",
       "source_type": "market",
-      "published_at": "2026-12-16T00:00:00Z",
+      "published_at": "2026-12-17T00:00:00Z",
       "categories": [
         "rates"
       ],
@@ -89,11 +88,11 @@
       "counter_evidence": null,
       "change_condition": null,
       "value": {
-        "latest": 4.9,
-        "previous": 4.84,
-        "change": 0.06,
+        "latest": 4.99,
+        "previous": 4.9,
+        "change": 0.09,
         "unit": "%",
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "alert_threshold": 0.15,
         "indicator": "us10y"
       }
