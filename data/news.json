@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T00:14:38Z",
+  "generated_at": "2026-12-17T06:07:13Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": false,
-      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
+      "ok": true,
+      "count": 15
     },
     {
       "source": "한국은행 ECOS",
@@ -36,9 +36,8 @@
     },
     {
       "source": "한국투자증권",
-      "ok": false,
-      "skipped": true,
-      "reason": "수집 시각 아님(KST 7시·15시만, 이전 값 유지)"
+      "ok": true,
+      "count": 1
     },
     {
       "source": "FRED",
@@ -48,14 +47,39 @@
   ],
   "items": [
     {
-      "id": "market-bb8a0c11237f",
-      "title": "원/달러 환율(매매기준율) 1335.7원 (직전 대비 +14.2원)",
+      "id": "market-accb844d7373",
+      "title": "원/달러 환율(매매기준율) 1350.8원 (직전 대비 +15.1원)",
       "url": "https://ecos.bok.or.kr/#731Y001",
       "source": "한국은행 ECOS",
       "source_type": "market",
-      "published_at": "2026-12-15T15:00:00Z",
+      "published_at": "2026-12-16T15:00:00Z",
       "categories": [
         "fx"
+      ],
+      "importance": 7,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null,
+      "value": {
+        "latest": 1350.8,
+        "previous": 1335.7,
+        "change": 15.1,
+        "unit": "원",
+        "date": "20261217",
+        "alert_threshold": 15.0
+      }
+    },
+    {
+      "id": "market-da18f2ac5bd6",
+      "title": "미국 10년물 국채금리 4.9% (직전 대비 +0.06%p)",
+      "url": "https://apiportal.koreainvestment.com/#Y0202",
+      "source": "한국투자증권",
+      "source_type": "market",
+      "published_at": "2026-12-16T00:00:00Z",
+      "categories": [
+        "rates"
       ],
       "importance": 5,
       "facts": null,
@@ -64,12 +88,13 @@
       "counter_evidence": null,
       "change_condition": null,
       "value": {
-        "latest": 1335.7,
-        "previous": 1321.5,
-        "change": 14.2,
-        "unit": "원",
-        "date": "20261216",
-        "alert_threshold": 15.0
+        "latest": 4.9,
+        "previous": 4.84,
+        "change": 0.06,
+        "unit": "%",
+        "date": "2026-12-16",
+        "alert_threshold": 0.15,
+        "indicator": "us10y"
       }
     },
     {
@@ -124,32 +149,6 @@
       }
     },
     {
-      "id": "market-8c478bfd748c",
-      "title": "미국 10년물 국채금리 4.88% (직전 대비 -0.05%p)",
-      "url": "https://apiportal.koreainvestment.com/#Y0202",
-      "source": "한국투자증권",
-      "source_type": "market",
-      "published_at": "2026-12-11T00:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 5,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null,
-      "value": {
-        "latest": 4.88,
-        "previous": 4.93,
-        "change": -0.05,
-        "unit": "%",
-        "date": "2026-12-11",
-        "alert_threshold": 0.15,
-        "indicator": "us10y"
-      }
-    },
-    {
       "id": "news-434c62352cf0",
       "title": "Trump hits out at Zelensky as Ukraine war divides G20 leaders",
       "url": "https://www.jacarandafm.com/news/news/trump-hits-out-at-zelensky-as-ukraine-war-divides-g20/",
@@ -161,6 +160,176 @@
         "geopolitics"
       ],
       "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-9f773b356009",
+      "title": "US Congressional Dems Already Disappointing on Multiple Fronts",
+      "url": "https://www.nakedcapitalism.com/2026/12/us-congressional-dems-already-disappointing-on-multiple-fronts-jeffries-schatz-war.html",
+      "source": "nakedcapitalism.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T21:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-daa01c5a9825",
+      "title": "Lock In Committed Supply of a Critical Component , Says Dan Ives . Micron Just Jumped 8 % on an $8 . 5 Billion Memory Deal With Apple",
+      "url": "https://www.aol.com/articles/lock-committed-supply-critical-component-203326000.html",
+      "source": "aol.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T21:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f8d3f1d15900",
+      "title": "Sandisk Surges 12 % Alongside Micron Rally on an $8 . 5 Billion Apple Memory Deal , Even as the Stock Sits 17 % Below Where It Was a Month Ago",
+      "url": "https://247wallst.com/investing/2026/12/16/sandisk-surges-12-alongside-microns-rally-on-an-8-5-billion-apple-memory-deal-even-as-the-stock-sits-17-below-where-it-was-a-month-ago/",
+      "source": "247wallst.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T21:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-56bb1ae37620",
+      "title": "$200 Million In Stolen Nvidia Chips Recovered In California",
+      "url": "https://kste.iheart.com/content/2026-12-16-200-million-in-stolen-nvidia-chips-recovered-in-california/",
+      "source": "kste.iheart.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T21:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-db2cbe265480",
+      "title": "Guest editorial : Nvidia board must stiffen spine and ignore Trump then dump Huang – Marin Independent Journal",
+      "url": "https://www.marinij.com/2026/12/16/editorial-nvidia-must-fire-ceo-jensen-huang/",
+      "source": "marinij.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T21:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-07291828f820",
+      "title": "Michael Burry Swapped His Last NVIDIA Puts for Long - Dated Calls . Today NVDA Stock Is Up 4 %, Even as Burry Warns of an  Extended Bear Market",
+      "url": "https://www.aol.com/articles/michael-burry-swapped-last-nvidia-204052000.html",
+      "source": "aol.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T21:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7296c99bef75",
+      "title": "OpenAI latest round remains unfilled as investors see Anthropic as a safer bet",
+      "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/",
+      "source": "fortune.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T21:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-c2678a91deff",
+      "title": "Lutnick faces Senate over Nvidia scandal with few friends and no plans to apologize",
+      "url": "https://www.kten.com/news/politics/lutnick-faces-senate-over-nvidia-scandal-with-few-friends-and-no-plans-to-apologize/article_3cd0a448-a3a3-5581-a634-2135f1ac410b.html",
+      "source": "kten.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T21:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-ca5da99c37f2",
+      "title": "The Robust Growth Continues in Q1 2027 , Says Broadcom CEO Hock Tan . The Stock Just Rose 4 %, Extending a 17 % One - Week Rally",
+      "url": "https://247wallst.com/investing/2026/12/16/the-robust-growth-continues-in-q1-2027-says-broadcom-ceo-hock-tan-the-stock-just-rose-4-extending-a-17-one-week-rally/",
+      "source": "247wallst.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T21:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-43db65ff0d1e",
+      "title": "The White House is tracking how AI is changing US jobs",
+      "url": "https://www.marinij.com/2026/12/16/trump-ai-jobs-si-workforce-hub/",
+      "source": "marinij.com",
+      "source_type": "news",
+      "published_at": "2026-12-16T21:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -584,176 +753,6 @@
       "published_at": "2026-12-16T05:30:00Z",
       "categories": [
         "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-36fe31bf34c9",
-      "title": "近30年來首次 ！ 澳大利亞央行拋售黃金",
-      "url": "https://www.hkcna.hk/hk/content/s6b21ddb7e4b0a7a0379f6238.html",
-      "source": "hkcna.hk",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-757ae36d394f",
-      "title": "多拉尔宣言 （ 摘译 ）",
-      "url": "https://baijiahao.baidu.com/s?id=1884705733310148758",
-      "source": "baijiahao.baidu.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-7b92d954caa6",
-      "title": "多拉尔宣言 （ 摘译 ）-- 时政 -- 人民网",
-      "url": "http://politics.people.com.cn/n1/2026/1216/c461001-40852557.html",
-      "source": "politics.people.com.cn",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-e66561886dbe",
-      "title": "Trump says Jensen Huang controversy hurt US economy , discussed issue with China Xi",
-      "url": "http://www.floridastatesman.com/news/279506571/trump-says-jensen-huang-controversy-hurt-us-economy-discussed-issue-with-china-xi",
-      "source": "floridastatesman.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-9eddf20f3bd7",
-      "title": "临近午盘 ， 突然拉升 ！ A股 、 美股 、 韩股 、 日股 ， 集体异动 ！",
-      "url": "https://www.stcn.com/article/detail/4383236.html",
-      "source": "stcn.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-20d681ccf107",
-      "title": "科技快訊 （ 2026年12月16日 ）",
-      "url": "https://www.hkcna.hk/hk/content/s6b2200c8e4b0a7a0379f63f7.html",
-      "source": "hkcna.hk",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d3f600876632",
-      "title": "500대 기업 법인세 71조 … 삼성 · SK하이닉스가 58 % 부담",
-      "url": "http://www.newstomato.com/ReadNews.aspx?no=1324359",
-      "source": "newstomato.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-5859de0c724d",
-      "title": "Your Next Smartphone Might Actually Have Refurbished Parts",
-      "url": "https://www.bgr.com/2347167/smartphone-refurbished-ram-storage-shortage/",
-      "source": "bgr.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-2954f49aa530",
-      "title": "트럼프  中 , 젠슨 황 두뇌 원해 … 부당하게 대하면 中에 갈 수도",
-      "url": "https://www.fnnews.com/news/202612161140130768",
-      "source": "fnnews.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-15e491f128d6",
-      "title": "삼성전자 DX부문 , 임원 전원 연봉 동결 … 책임경영 나선다",
-      "url": "http://www.newstomato.com/ReadNews.aspx?no=1324386",
-      "source": "newstomato.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "semis"
       ],
       "importance": 3,
       "facts": null,
