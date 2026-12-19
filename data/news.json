@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T00:36:52Z",
+  "generated_at": "2026-12-19T06:22:29Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 0
+      "count": 15
     },
     {
       "source": "한국은행 ECOS",
@@ -36,9 +36,8 @@
     },
     {
       "source": "한국투자증권",
-      "ok": false,
-      "skipped": true,
-      "reason": "수집 시각 아님(KST 7시·15시만, 이전 값 유지)"
+      "ok": true,
+      "count": 1
     },
     {
       "source": "FRED",
@@ -47,6 +46,32 @@
     }
   ],
   "items": [
+    {
+      "id": "market-8d78ca02c550",
+      "title": "미국 10년물 국채금리 4.98% (직전 대비 -0.01%p)",
+      "url": "https://apiportal.koreainvestment.com/#Y0202",
+      "source": "한국투자증권",
+      "source_type": "market",
+      "published_at": "2026-12-18T00:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 5,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null,
+      "value": {
+        "latest": 4.98,
+        "previous": 4.99,
+        "change": -0.01,
+        "unit": "%",
+        "date": "2026-12-18",
+        "alert_threshold": 0.15,
+        "indicator": "us10y"
+      }
+    },
     {
       "id": "market-a1548d032288",
       "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
@@ -98,32 +123,6 @@
       }
     },
     {
-      "id": "market-9993e5ee30ea",
-      "title": "미국 10년물 국채금리 4.99% (직전 대비 +0.09%p)",
-      "url": "https://apiportal.koreainvestment.com/#Y0202",
-      "source": "한국투자증권",
-      "source_type": "market",
-      "published_at": "2026-12-17T00:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 5,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null,
-      "value": {
-        "latest": 4.99,
-        "previous": 4.9,
-        "change": 0.09,
-        "unit": "%",
-        "date": "2026-12-17",
-        "alert_threshold": 0.15,
-        "indicator": "us10y"
-      }
-    },
-    {
       "id": "market-e0df7befe924",
       "title": "WTI 원유 가격 77.73달러 (직전 대비 -1.46달러)",
       "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
@@ -150,6 +149,43 @@
       }
     },
     {
+      "id": "news-a7801e0bffae",
+      "title": "Gold Carried Ghana Through the Oil Shock . The Harder Test Starts Now – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/19/gold-carried-ghana-through-the-oil-shock-the-harder-test-starts-now-2/",
+      "source": "ghanamma.com",
+      "source_type": "news",
+      "published_at": "2026-12-19T01:00:00Z",
+      "categories": [
+        "geopolitics",
+        "oil"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a9505839931d",
+      "title": "Rare 1891 $50 Treasury Note headlines Heritage FUN US currency auction",
+      "url": "https://artdaily.com/news/204237/Rare-1891--50-Treasury-Note-headlines-Heritage-s-FUN-US-currency-auction",
+      "source": "artdaily.com",
+      "source_type": "news",
+      "published_at": "2026-12-19T01:00:00Z",
+      "categories": [
+        "geopolitics",
+        "rates",
+        "fx"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
       "id": "news-434c62352cf0",
       "title": "Trump hits out at Zelensky as Ukraine war divides G20 leaders",
       "url": "https://www.jacarandafm.com/news/news/trump-hits-out-at-zelensky-as-ukraine-war-divides-g20/",
@@ -161,6 +197,227 @@
         "geopolitics"
       ],
       "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-b89464a26296",
+      "title": "¿ Guerra con Rusia ?, por Manuel Castells",
+      "url": "https://www.lavanguardia.com/opinion/20261219/11711822/guerra-rusia.html",
+      "source": "lavanguardia.com",
+      "source_type": "news",
+      "published_at": "2026-12-19T01:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-5326e28f7641",
+      "title": "Những nụ cười tại Miami : Nhưng thỏa thuận thuế quan của Việt Nam đâu rồi ?",
+      "url": "https://viettan.org/nhung-nu-cuoi-tai-miami-nhung-thoa-thuan-thue-quan-cua-viet-nam-dau-roi/",
+      "source": "viettan.org",
+      "source_type": "news",
+      "published_at": "2026-12-19T01:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-886431de183a",
+      "title": "Espetáculo  CASA D  ÁGUA  retrata enchente de 1953 em apresentao gratuita no Teatro Amazonas",
+      "url": "https://www.acritica.com/entretenimento/espetaculo-casa-dagua-retrata-enchente-de-1953-em-apresentacao-gratuita-no-teatro-amazonas/",
+      "source": "acritica.com",
+      "source_type": "news",
+      "published_at": "2026-12-19T01:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-36744401786c",
+      "title": "徐若熙一軍生存戰升溫 ！ 軟銀挖來巨人201公分強投 日媒曝殘酷 「 4搶3 」 | ETtoday運動雲",
+      "url": "https://sports.ettoday.net/news/3291393",
+      "source": "sports.ettoday.net",
+      "source_type": "news",
+      "published_at": "2026-12-19T01:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-6731070538da",
+      "title": "Evening Shade Resistance Rising Friday , December 18 , 2026",
+      "url": "https://www.dailykos.com/stories/2026/12/18/800141757/community/evening-shade-resistance-rising-friday-december-18-2026/",
+      "source": "dailykos.com",
+      "source_type": "news",
+      "published_at": "2026-12-19T01:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-9592442006df",
+      "title": "El descontrol final del gasto del Gobierno de Sánchez aboca a España a un expediente de Bruselas en 2027",
+      "url": "https://www.elmundo.es/economia/2026/12/18/6b256544e85ece44748b4592.html",
+      "source": "elmundo.es",
+      "source_type": "news",
+      "published_at": "2026-12-19T01:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7875d0acafac",
+      "title": "川普預告 ： 古巴將發生 「 戲劇性發展 」",
+      "url": "https://www.ettoday.net/news/20261219/3291371.htm",
+      "source": "ettoday.net",
+      "source_type": "news",
+      "published_at": "2026-12-19T01:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-5ac17f91f417",
+      "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+      "url": "https://www.ksat.com/news/politics/2026/12/18/democratic-leader-jeffries-unveils-agenda-for-the-first-100-hours-of-the-new-congress/",
+      "source": "ksat.com",
+      "source_type": "news",
+      "published_at": "2026-12-19T01:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-c041c54dd796",
+      "title": "Trump says hell meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+      "url": "https://www.ksat.com/news/politics/2026/12/18/trump-says-a-meeting-will-be-scheduled-sometime-next-year-with-north-koreas-kim-jong-un/",
+      "source": "ksat.com",
+      "source_type": "news",
+      "published_at": "2026-12-19T01:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a3a1ffe81dd5",
+      "title": "鄭凱中開戰 ！ 嗆孫德榮 「 有本事就用實力說話 」 大爆搶工作黑料",
+      "url": "https://news.tvbs.com.tw/entertainment/variety/4067451",
+      "source": "news.tvbs.com.tw",
+      "source_type": "news",
+      "published_at": "2026-12-19T01:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-3bc4454b786b",
+      "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro ouster in Venezuela | National",
+      "url": "https://www.erienewsnow.com/news/national/us-soldier-convicted-of-wire-fraud-in-case-involving-polymarket-bets-on-maduro-s-ouster/article_e7130f40-92c0-5f66-9050-6b1a20719a25.html",
+      "source": "erienewsnow.com",
+      "source_type": "news",
+      "published_at": "2026-12-19T01:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-eba4d576ba68",
+      "title": "突发 ， 法航一波音777客机紧急备降冰岛 ！ 以总理 ： 限哈马斯四个月解除武装 ； 美股存储股跳水 ， 美光科技跌超6 %； Anthropic涨超12 % ｜每经早参 _ 东方财富网",
+      "url": "https://finance.eastmoney.com/a/202612193959689824.html",
+      "source": "finance.eastmoney.com",
+      "source_type": "news",
+      "published_at": "2026-12-19T01:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1eac67e60417",
+      "title": "笑不活了  复联5  评分持平牛来 退票超百万人 ! 胡锡进 : 拍的啥玩意",
+      "url": "https://www.vava8.com/index.php?app=index&act=view&id=209918",
+      "source": "vava8.com",
+      "source_type": "news",
+      "published_at": "2026-12-19T01:00:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -499,261 +756,6 @@
       "published_at": "2026-12-16T07:30:00Z",
       "categories": [
         "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-b0c4184c8ce0",
-      "title": "美國 「 政 、 經 」 備忘錄 – 開欄文 - 時事論壇",
-      "url": "https://city.udn.com/2976/7295372?raid=7301531",
-      "source": "city.udn.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T07:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-b3ad645fe977",
-      "title": "Küresel piyasalar PMI verilerine odaklandı",
-      "url": "https://www.bursadabugun.com/haber/kuresel-piyasalar-pmi-verilerine-odaklandi-1971675.html",
-      "source": "bursadabugun.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T07:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-3ab22bf07801",
-      "title": "코스피 , 장 초반 4900선 붕괴 딛고 5030선 마감 … 삼전 · 하이닉스 반등 [ 투자360 ]",
-      "url": "https://biz.heraldcorp.com/article/10971588",
-      "source": "biz.heraldcorp.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T07:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-38d927ffe4c0",
-      "title": "Trump tells Xi U . S . is willing to export more chips to China : Xinhua",
-      "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-      "source": "cnbc.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T07:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-05ca4fe12942",
-      "title": "[ 마감시황 ] 삼전닉스 상승에 코스피 0 . 59↑ … 반등에도 589종목 하락",
-      "url": "https://www.newspim.com/news/view/20261216000983",
-      "source": "newspim.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T07:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1802865b3b17",
-      "title": "首爾大學攜手三星攻次世代記憶體 兩項研究獲半導體頂會 IEDM 發表",
-      "url": "https://n.yam.com/Article/20261216660076",
-      "source": "n.yam.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T07:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-98ed85b35e90",
-      "title": "Piyasalar PMI verilerine odaklandı",
-      "url": "https://finans.sabah.com.tr/ekonomi/piyasalar-pmi-verilerine-odaklandi-7723074",
-      "source": "finans.sabah.com.tr",
-      "source_type": "news",
-      "published_at": "2026-12-16T07:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c186ded6d9ef",
-      "title": "马斯克把三星墙脚挖塌了 - 钛媒体官方网站",
-      "url": "https://www.tmtpost.com/8242788.html",
-      "source": "tmtpost.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T07:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-94292471026e",
-      "title": "전남광주시 ,  반도체 클러스터  지정 절차 돌입 … 팹 4기 투자 현실화",
-      "url": "https://www.newspim.com/news/view/20261216000981",
-      "source": "newspim.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T07:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-2c6c648ae488",
-      "title": "Küresel piyasalar dünya genelinde açıklanacak PMI verilerine odaklandı",
-      "url": "https://www.sozcu.com.tr/kuresel-piyasalar-dunya-genelinde-aciklanacak-pmi-verilerine-odaklandi-p390036",
-      "source": "sozcu.com.tr",
-      "source_type": "news",
-      "published_at": "2026-12-16T07:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-aa25cb1f3d19",
-      "title": "Congress to Question Nvidia CEO Jensen Huang : What to Know",
-      "url": "https://seriouslypolitics.com/congress-to-question-nvidia-ceo-jensen-huang-what-to-know/",
-      "source": "seriouslypolitics.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T07:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-56317aad434a",
-      "title": "টেক্সাসে ২২০০ কোটি ডলারে চিপ কারখানা নির্মাণ করবে টিএসএমসি : Daily Naya Diganta ( দৈনিক নয়া দিগন্ত )",
-      "url": "https://www.dailynayadiganta.com/post/america/1079027",
-      "source": "dailynayadiganta.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T07:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-0d65295aabce",
-      "title": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St",
-      "url": "https://www.2news.com/news/national/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/article_f9f856ff-5c06-5353-a145-0f9e85cbc802.html",
-      "source": "2news.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-06352215d94e",
-      "title": "18 . 1万亿美元灰飞烟灭 ！ 高盛盘点年末全球资产大溃败 _ 基金动态 _ 基金 _ 中金在线",
-      "url": "http://fund.cnfol.com/jijindongtai/20261216/32447851.shtml",
-      "source": "fund.cnfol.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1732370b15bd",
-      "title": "జనవరిలోనే ఫెడ్ చివరి వడ్డీ రేటు పెంపు గోల్డ్‌మన్ శాక్స్ అంచనా మార్పు",
-      "url": "https://www.suryaa.com/telugu-news/business/janavarilone-phed-chivari-vaddee-retu-pempu-goldman-shaaks-amchanaa-maarpu",
-      "source": "suryaa.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T05:30:00Z",
-      "categories": [
-        "rates"
       ],
       "importance": 3,
       "facts": null,
