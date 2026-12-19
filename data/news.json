@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T13:19:23Z",
+  "generated_at": "2026-12-19T22:14:33Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -36,9 +36,8 @@
     },
     {
       "source": "한국투자증권",
-      "ok": false,
-      "skipped": true,
-      "reason": "수집 시각 아님(KST 7시·15시만, 이전 값 유지)"
+      "ok": true,
+      "count": 1
     },
     {
       "source": "FRED",
@@ -550,176 +549,6 @@
       "source": "rtarabic.com",
       "source_type": "news",
       "published_at": "2026-12-17T10:00:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-db2cbe265480",
-      "title": "Guest editorial : Nvidia board must stiffen spine and ignore Trump then dump Huang – Marin Independent Journal",
-      "url": "https://www.marinij.com/2026/12/16/editorial-nvidia-must-fire-ceo-jensen-huang/",
-      "source": "marinij.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T21:15:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-07291828f820",
-      "title": "Michael Burry Swapped His Last NVIDIA Puts for Long - Dated Calls . Today NVDA Stock Is Up 4 %, Even as Burry Warns of an  Extended Bear Market",
-      "url": "https://www.aol.com/articles/michael-burry-swapped-last-nvidia-204052000.html",
-      "source": "aol.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T21:15:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-7296c99bef75",
-      "title": "OpenAI latest round remains unfilled as investors see Anthropic as a safer bet",
-      "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/",
-      "source": "fortune.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T21:15:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c2678a91deff",
-      "title": "Lutnick faces Senate over Nvidia scandal with few friends and no plans to apologize",
-      "url": "https://www.kten.com/news/politics/lutnick-faces-senate-over-nvidia-scandal-with-few-friends-and-no-plans-to-apologize/article_3cd0a448-a3a3-5581-a634-2135f1ac410b.html",
-      "source": "kten.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T21:15:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-ca5da99c37f2",
-      "title": "The Robust Growth Continues in Q1 2027 , Says Broadcom CEO Hock Tan . The Stock Just Rose 4 %, Extending a 17 % One - Week Rally",
-      "url": "https://247wallst.com/investing/2026/12/16/the-robust-growth-continues-in-q1-2027-says-broadcom-ceo-hock-tan-the-stock-just-rose-4-extending-a-17-one-week-rally/",
-      "source": "247wallst.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T21:15:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-43db65ff0d1e",
-      "title": "The White House is tracking how AI is changing US jobs",
-      "url": "https://www.marinij.com/2026/12/16/trump-ai-jobs-si-workforce-hub/",
-      "source": "marinij.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T21:15:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-9f773b356009",
-      "title": "US Congressional Dems Already Disappointing on Multiple Fronts",
-      "url": "https://www.nakedcapitalism.com/2026/12/us-congressional-dems-already-disappointing-on-multiple-fronts-jeffries-schatz-war.html",
-      "source": "nakedcapitalism.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T21:15:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-daa01c5a9825",
-      "title": "Lock In Committed Supply of a Critical Component , Says Dan Ives . Micron Just Jumped 8 % on an $8 . 5 Billion Memory Deal With Apple",
-      "url": "https://www.aol.com/articles/lock-committed-supply-critical-component-203326000.html",
-      "source": "aol.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T21:15:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f8d3f1d15900",
-      "title": "Sandisk Surges 12 % Alongside Micron Rally on an $8 . 5 Billion Apple Memory Deal , Even as the Stock Sits 17 % Below Where It Was a Month Ago",
-      "url": "https://247wallst.com/investing/2026/12/16/sandisk-surges-12-alongside-microns-rally-on-an-8-5-billion-apple-memory-deal-even-as-the-stock-sits-17-below-where-it-was-a-month-ago/",
-      "source": "247wallst.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T21:15:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-56bb1ae37620",
-      "title": "$200 Million In Stolen Nvidia Chips Recovered In California",
-      "url": "https://kste.iheart.com/content/2026-12-16-200-million-in-stolen-nvidia-chips-recovered-in-california/",
-      "source": "kste.iheart.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T21:15:00Z",
       "categories": [
         "semis"
       ],
