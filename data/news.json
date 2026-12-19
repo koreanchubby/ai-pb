@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T06:22:29Z",
+  "generated_at": "2026-12-19T13:19:23Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
     },
     {
       "source": "한국은행 ECOS",
@@ -36,8 +36,9 @@
     },
     {
       "source": "한국투자증권",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "skipped": true,
+      "reason": "수집 시각 아님(KST 7시·15시만, 이전 값 유지)"
     },
     {
       "source": "FRED",
@@ -177,24 +178,6 @@
         "geopolitics",
         "rates",
         "fx"
-      ],
-      "importance": 4,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-434c62352cf0",
-      "title": "Trump hits out at Zelensky as Ukraine war divides G20 leaders",
-      "url": "https://www.jacarandafm.com/news/news/trump-hits-out-at-zelensky-as-ukraine-war-divides-g20/",
-      "source": "jacarandafm.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T07:30:00Z",
-      "categories": [
-        "semis",
-        "geopolitics"
       ],
       "importance": 4,
       "facts": null,
@@ -737,23 +720,6 @@
       "source": "kste.iheart.com",
       "source_type": "news",
       "published_at": "2026-12-16T21:15:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-ead06da1bbd9",
-      "title": "Jensen Huang admitted to more affairs with foreign women says NYT report even as Trump warns of  not treating him well",
-      "url": "http://www.shanghaisun.com/news/279506336/jensen-huang-admitted-to-more-affairs-with-foreign-women-says-nyt-report-even-as-trump-warns-of-not-treating-him-well",
-      "source": "shanghaisun.com",
-      "source_type": "news",
-      "published_at": "2026-12-16T07:30:00Z",
       "categories": [
         "semis"
       ],
