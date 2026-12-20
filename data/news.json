@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T01:07:08Z",
+  "generated_at": "2026-12-20T06:29:38Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 16
+      "count": 8
     },
     {
       "source": "한국은행 ECOS",
@@ -36,9 +36,8 @@
     },
     {
       "source": "한국투자증권",
-      "ok": false,
-      "skipped": true,
-      "reason": "수집 시각 아님(KST 7시·15시만, 이전 값 유지)"
+      "ok": true,
+      "count": 1
     },
     {
       "source": "FRED",
@@ -150,6 +149,42 @@
       }
     },
     {
+      "id": "news-4ee37483f8ca",
+      "title": "Russian state - backed blockbuster glorifies tsar praised by Putin for war of conquest",
+      "url": "https://wsau.com/2026/12/19/russian-state-backed-blockbuster-glorifies-tsar-praised-by-putin-for-war-of-conquest/",
+      "source": "wsau.com",
+      "source_type": "news",
+      "published_at": "2026-12-19T08:30:00Z",
+      "categories": [
+        "oil",
+        "geopolitics"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-fbbe2439694a",
+      "title": "No rate hike likely till Union Budget , FY27 GDP growth may hit 7 . 7 pc : SBI",
+      "url": "https://www.prokerala.com/news/articles/a1850940.html",
+      "source": "prokerala.com",
+      "source_type": "news",
+      "published_at": "2026-12-19T08:30:00Z",
+      "categories": [
+        "oil",
+        "rates"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
       "id": "news-a7801e0bffae",
       "title": "Gold Carried Ghana Through the Oil Shock . The Harder Test Starts Now – Ghanamma . com",
       "url": "https://www.ghanamma.com/2026/12/19/gold-carried-ghana-through-the-oil-shock-the-harder-test-starts-now-2/",
@@ -180,6 +215,91 @@
         "fx"
       ],
       "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-8769b1b01de4",
+      "title": "Shqipëria nuk përballon dot konkurrencën me Spanjën , prodhimi i vajit të ullirit kushton dyfish",
+      "url": "https://zoom.al/shqiperia-nuk-perballon-dot-konkurrencen-me-spanjen-prodhimi-i-vajit-te-ullirit-kushton-dyfish/",
+      "source": "zoom.al",
+      "source_type": "news",
+      "published_at": "2026-12-19T08:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-2fe0152211c3",
+      "title": "Родители в ссоре : кто имеет право на общение с ребенком после развода",
+      "url": "https://vsluh.ru/novosti/obshchestvo/roditeli-v-ssore-kto-imeet-pravo-na-obshchenie-s-rebenkom-posle-razvoda_432751/",
+      "source": "vsluh.ru",
+      "source_type": "news",
+      "published_at": "2026-12-19T08:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-c0aef45595d2",
+      "title": "মানিকগঞ্জে বাসে অগ্নিসংযোগ , রাতে একের পর এক ককটেল বিস্ফোরণ - মশাল মিছিল",
+      "url": "https://www.mzamin.com/article/71662",
+      "source": "mzamin.com",
+      "source_type": "news",
+      "published_at": "2026-12-19T08:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-b5a784b2a767",
+      "title": "El Banco de España mejora su previsión de inflación , pero empeora la de déficit , deuda pública y paro",
+      "url": "https://www.diariovasco.com/economia/banco-espana-mejora-prevision-inflacion-empeora-deficit-20261218120108-ntrc.html",
+      "source": "diariovasco.com",
+      "source_type": "news",
+      "published_at": "2026-12-19T08:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-b711ce63b46b",
+      "title": "Oil prices rise in global markets",
+      "url": "https://en.apa.az/bourse/oil-prices-rise-in-global-markets-543179",
+      "source": "en.apa.az",
+      "source_type": "news",
+      "published_at": "2026-12-19T08:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -425,23 +545,6 @@
       "change_condition": null
     },
     {
-      "id": "news-b5a784b2a767",
-      "title": "El Banco de España mejora su previsión de inflación , pero empeora la de déficit , deuda pública y paro",
-      "url": "https://www.diariovasco.com/economia/banco-espana-mejora-prevision-inflacion-empeora-deficit-20261218120108-ntrc.html",
-      "source": "diariovasco.com",
-      "source_type": "news",
-      "published_at": "2026-12-19T08:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
       "id": "news-10bad7a8ca73",
       "title": "Gaza : le gaz de cuisson reste hors de portée",
       "url": "https://libnanews.com/gaza-le-gaz-de-cuisson-reste-hors-de-portee/",
@@ -654,108 +757,6 @@
       "published_at": "2026-12-19T01:00:00Z",
       "categories": [
         "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1eac67e60417",
-      "title": "笑不活了  复联5  评分持平牛来 退票超百万人 ! 胡锡进 : 拍的啥玩意",
-      "url": "https://www.vava8.com/index.php?app=index&act=view&id=209918",
-      "source": "vava8.com",
-      "source_type": "news",
-      "published_at": "2026-12-19T01:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-af8c3c44c0c0",
-      "title": "Dell Is Down 49 %. Is It a Buy for 2027 ?",
-      "url": "https://www.fool.com/investing/2026/12/17/dell-is-down-49-is-it-a-buy-for-2027/",
-      "source": "fool.com",
-      "source_type": "news",
-      "published_at": "2026-12-17T10:00:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-93f07194e163",
-      "title": "결국 믿을 건 미장 ? 유명한 글로벌 IB들 , 코스피 내년 전망 보수적 [ 투자360 ]",
-      "url": "https://biz.heraldcorp.com/article/10972862",
-      "source": "biz.heraldcorp.com",
-      "source_type": "news",
-      "published_at": "2026-12-17T10:00:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-6278faba8c80",
-      "title": "California police recover $200 million worth of stolen Nvidia chips after highway chase",
-      "url": "https://kenya-today.com/report-california-police-recover-200-million-worth-of-stolen-nvidia-chips-after-highway-chase-44300/",
-      "source": "kenya-today.com",
-      "source_type": "news",
-      "published_at": "2026-12-17T10:00:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-5c7c034ed9ce",
-      "title": "利好突袭 ， 全线大涨 _ 东方财富网",
-      "url": "https://finance.eastmoney.com/a/202612173957993845.html",
-      "source": "finance.eastmoney.com",
-      "source_type": "news",
-      "published_at": "2026-12-17T10:00:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-e6cf04b2249d",
-      "title": "Here What I Think of Apple Stock for 2027",
-      "url": "https://www.aol.com/articles/heres-think-apple-stock-2027-090102000.html",
-      "source": "aol.com",
-      "source_type": "news",
-      "published_at": "2026-12-17T10:00:00Z",
-      "categories": [
-        "semis"
       ],
       "importance": 3,
       "facts": null,
