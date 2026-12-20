@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T06:29:38Z",
+  "generated_at": "2026-12-20T13:27:57Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 8
+      "count": 1
     },
     {
       "source": "한국은행 ECOS",
@@ -36,8 +36,9 @@
     },
     {
       "source": "한국투자증권",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "skipped": true,
+      "reason": "수집 시각 아님(KST 7시·15시만, 이전 값 유지)"
     },
     {
       "source": "FRED",
@@ -215,6 +216,23 @@
         "fx"
       ],
       "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-ca5944cd689b",
+      "title": "Invest in these cyber - security firms and you would have doubled your money : Now financial legend ANNE ASHWORTH reveals which shed pick now ...",
+      "url": "https://www.dailymail.com/money/comment/article-16380501/AI-hacks-invest-cyber-security-firms.html",
+      "source": "dailymail.com",
+      "source_type": "news",
+      "published_at": "2026-12-20T12:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -736,23 +754,6 @@
       "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro ouster in Venezuela | National",
       "url": "https://www.erienewsnow.com/news/national/us-soldier-convicted-of-wire-fraud-in-case-involving-polymarket-bets-on-maduro-s-ouster/article_e7130f40-92c0-5f66-9050-6b1a20719a25.html",
       "source": "erienewsnow.com",
-      "source_type": "news",
-      "published_at": "2026-12-19T01:00:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-eba4d576ba68",
-      "title": "突发 ， 法航一波音777客机紧急备降冰岛 ！ 以总理 ： 限哈马斯四个月解除武装 ； 美股存储股跳水 ， 美光科技跌超6 %； Anthropic涨超12 % ｜每经早参 _ 东方财富网",
-      "url": "https://finance.eastmoney.com/a/202612193959689824.html",
-      "source": "finance.eastmoney.com",
       "source_type": "news",
       "published_at": "2026-12-19T01:00:00Z",
       "categories": [
