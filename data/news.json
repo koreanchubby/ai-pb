@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T01:31:44Z",
+  "generated_at": "2026-12-22T09:02:47Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 15
+      "count": 7
     },
     {
       "source": "한국은행 ECOS",
@@ -73,12 +73,12 @@
       }
     },
     {
-      "id": "market-2a9efb45cbb2",
+      "id": "market-c48dd29dbb23",
       "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
       "url": "https://ecos.bok.or.kr/#722Y001",
       "source": "한국은행 ECOS",
       "source_type": "market",
-      "published_at": "2026-12-18T15:00:00Z",
+      "published_at": "2026-12-19T15:00:00Z",
       "categories": [
         "rates"
       ],
@@ -93,7 +93,7 @@
         "previous": 3.25,
         "change": 0.0,
         "unit": "%",
-        "date": "20261219",
+        "date": "20261220",
         "alert_threshold": 0.25
       }
     },
@@ -150,6 +150,43 @@
       }
     },
     {
+      "id": "news-ad117483ee7a",
+      "title": "Lascesa della Corea : dallonda K - pop al dominio nei chip · Quotidiano Nazionale",
+      "url": "https://www.quotidiano.net/esteri/lascesa-della-corea-dallonda-k-pop-al-dominio-nei-chip-ptmw7ejh",
+      "source": "quotidiano.net",
+      "source_type": "news",
+      "published_at": "2026-12-22T06:30:00Z",
+      "categories": [
+        "fx",
+        "semis"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-4ca99a062d93",
+      "title": "[ 개장시황 ] 코스피 , 반도체 수출 규제 강화 · 美 국채금리 상승 부담에 약세 출발",
+      "url": "https://www.newspim.com/news/view/20261222000295",
+      "source": "newspim.com",
+      "source_type": "news",
+      "published_at": "2026-12-22T01:15:00Z",
+      "categories": [
+        "fx",
+        "rates",
+        "semis"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
       "id": "news-9e86d311f2bb",
       "title": "Gold vs . the Dollar : The Tug - of - War of the Century",
       "url": "https://www.wealthdaily.com/gold-vs-the-dollar-the-tug-of-war-of-the-century/",
@@ -186,15 +223,15 @@
       "change_condition": null
     },
     {
-      "id": "news-4ee37483f8ca",
-      "title": "Russian state - backed blockbuster glorifies tsar praised by Putin for war of conquest",
-      "url": "https://wsau.com/2026/12/19/russian-state-backed-blockbuster-glorifies-tsar-praised-by-putin-for-war-of-conquest/",
-      "source": "wsau.com",
+      "id": "news-c8581b778509",
+      "title": "[ 채권 / 외환 ] 뉴욕 증시 반등에 10년물 금리 5 % 돌파 … 달러는 약세",
+      "url": "https://www.newspim.com/news/view/20261222000057",
+      "source": "newspim.com",
       "source_type": "news",
-      "published_at": "2026-12-19T08:30:00Z",
+      "published_at": "2026-12-21T23:15:00Z",
       "categories": [
-        "oil",
-        "geopolitics"
+        "rates",
+        "fx"
       ],
       "importance": 4,
       "facts": null,
@@ -204,17 +241,67 @@
       "change_condition": null
     },
     {
-      "id": "news-fbbe2439694a",
-      "title": "No rate hike likely till Union Budget , FY27 GDP growth may hit 7 . 7 pc : SBI",
-      "url": "https://www.prokerala.com/news/articles/a1850940.html",
-      "source": "prokerala.com",
+      "id": "news-6cb2aa6f830d",
+      "title": "2027年美元展望 ： 加息结束未必是美元拐点",
+      "url": "https://stock.jrj.com.cn/2026/12/22104559598847.shtml",
+      "source": "stock.jrj.com.cn",
       "source_type": "news",
-      "published_at": "2026-12-19T08:30:00Z",
+      "published_at": "2026-12-22T04:00:00Z",
       "categories": [
-        "oil",
-        "rates"
+        "fx"
       ],
-      "importance": 4,
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-d64771377928",
+      "title": "Nordkoreas leder vil styrke landets arsenal af atomvåben",
+      "url": "https://www.kristeligt-dagblad.dk/udland/nordkoreas-leder-vil-styrke-landets-arsenal-af-atomvaaben",
+      "source": "kristeligt-dagblad.dk",
+      "source_type": "news",
+      "published_at": "2026-12-22T04:00:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-985d61570743",
+      "title": "Angka Makro Bertepuk Tangan di Atas Meja yang Makin Sempit",
+      "url": "https://beritajatim.com/angka-makro-bertepuk-tangan-di-atas-meja-yang-makin-sempit",
+      "source": "beritajatim.com",
+      "source_type": "news",
+      "published_at": "2026-12-22T01:15:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-65e40c5cdc75",
+      "title": "AI取代打工人 ， 英国研究对人工智能征税",
+      "url": "https://www.163.com/dy/article/LEO81BEV0511B8LM.html",
+      "source": "163.com",
+      "source_type": "news",
+      "published_at": "2026-12-22T01:15:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -668,91 +755,6 @@
       "title": "Енергийна криза : Иран затваря учреждения и училища в цялата страна",
       "url": "https://www.actualno.com/asia/energijna-kriza-iran-zatvarja-uchrejdenija-i-uchilishta-v-cjalata-strana-news_2678414.html",
       "source": "actualno.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-0f3dfe5db0f9",
-      "title": "El logro de propósitos 2026",
-      "url": "https://hoy.com.do/opinion/logro-propositos-2026_1112430.html",
-      "source": "hoy.com.do",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d943144adf59",
-      "title": "Jaipur centuries - old jewellery legacy shines globally as hopes of US tariff relief lift India gemstone export sector",
-      "url": "https://www.livemint.com/industry/manufacturing/jaipurs-centuries-old-jewellery-legacy-shines-globally-as-hopes-of-us-tariff-relief-lift-india-s-gemstone-export-sector-11797825440777.html",
-      "source": "livemint.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-819a41e991a6",
-      "title": "Non - tariff barriers Sri Lankan agricultural exporters face in India",
-      "url": "https://www.ft.lk/columns/Non-tariff-barriers-Sri-Lankan-agricultural-exporters-face-in-India/4-801808",
-      "source": "ft.lk",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-2b371ef98294",
-      "title": "Uncontrolled super technology : Arthur C . Clarke warning in 1968 creating real threat in 2026",
-      "url": "https://www.ft.lk/columns/Uncontrolled-super-technology-Arthur-C-Clarke-s-warning-in-1968-creating-real-threat-in-2026/4-801812",
-      "source": "ft.lk",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-e6bd2b3d6de1",
-      "title": "Gobierno afirma mantiene un diálogo activo con Estados Unidos por el arancel del 12 . 5 %, dice el MICM",
-      "url": "https://listindiario.com/economia/empleo/20261221/gobierno-afirma-mantiene-dialogo-activo-estados-unidos-arancel-12-5-dice-micm_934448.html",
-      "source": "listindiario.com",
       "source_type": "news",
       "published_at": "2026-12-21T06:15:00Z",
       "categories": [
