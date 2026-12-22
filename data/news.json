@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T16:54:09Z",
+  "generated_at": "2026-12-22T22:04:46Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": false,
-      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
+      "ok": true,
+      "count": 30
     },
     {
       "source": "한국은행 ECOS",
@@ -36,9 +36,8 @@
     },
     {
       "source": "한국투자증권",
-      "ok": false,
-      "skipped": true,
-      "reason": "수집 시각 아님(KST 7시·15시만, 이전 값 유지)"
+      "ok": true,
+      "count": 1
     },
     {
       "source": "FRED",
@@ -47,6 +46,32 @@
     }
   ],
   "items": [
+    {
+      "id": "market-f791f621401c",
+      "title": "미국 10년물 국채금리 5.02% (직전 대비 0%p)",
+      "url": "https://apiportal.koreainvestment.com/#Y0202",
+      "source": "한국투자증권",
+      "source_type": "market",
+      "published_at": "2026-12-22T00:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 5,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null,
+      "value": {
+        "latest": 5.02,
+        "previous": 5.02,
+        "change": 0.0,
+        "unit": "%",
+        "date": "2026-12-22",
+        "alert_threshold": 0.15,
+        "indicator": "us10y"
+      }
+    },
     {
       "id": "market-2391abb3205e",
       "title": "원/달러 환율(매매기준율) 1337.2원 (직전 대비 -3.7원)",
@@ -98,32 +123,6 @@
       }
     },
     {
-      "id": "market-8d78ca02c550",
-      "title": "미국 10년물 국채금리 4.98% (직전 대비 -0.01%p)",
-      "url": "https://apiportal.koreainvestment.com/#Y0202",
-      "source": "한국투자증권",
-      "source_type": "market",
-      "published_at": "2026-12-18T00:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 5,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null,
-      "value": {
-        "latest": 4.98,
-        "previous": 4.99,
-        "change": -0.01,
-        "unit": "%",
-        "date": "2026-12-18",
-        "alert_threshold": 0.15,
-        "indicator": "us10y"
-      }
-    },
-    {
       "id": "market-e0df7befe924",
       "title": "WTI 원유 가격 77.73달러 (직전 대비 -1.46달러)",
       "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
@@ -148,6 +147,42 @@
         "alert_threshold": 3.0,
         "indicator": "wti"
       }
+    },
+    {
+      "id": "news-c5cca26bded5",
+      "title": "Drops for Nvidia and other chip stocks threaten Wall Street 4 - day winning streak",
+      "url": "http://www.reflector.com/news/national/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/article_2eda43b2-b926-58af-b704-021bdd4b6321.html",
+      "source": "reflector.com",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "rates",
+        "semis"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-fa3c81f2ee42",
+      "title": "Apple Has Left Nvidia Behind in 2026 . Is the AI King Losing Its Crown ?",
+      "url": "https://www.aol.com/articles/apple-left-nvidia-behind-2026-173355000.html",
+      "source": "aol.com",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "geopolitics",
+        "semis"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
     },
     {
       "id": "news-ad117483ee7a",
@@ -234,6 +269,397 @@
         "fx"
       ],
       "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-2e68d88f6e62",
+      "title": "Portugal named world third - best - performing economy",
+      "url": "https://www.theportugalnews.com/news/2026-12-22/portugal-named-worlds-third-best-performing-economy/1134506",
+      "source": "theportugalnews.com",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a760f16e81e9",
+      "title": "Consumer Confidence Drops Amid Inflation Concerns",
+      "url": "https://wgiram.iheart.com/content/2026-12-22-consumer-confidence-drops-amid-inflation-concerns/",
+      "source": "wgiram.iheart.com",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-e009f6a24a4b",
+      "title": "U . S . consumer confidence dips in December",
+      "url": "https://www.bostonherald.com/2026/12/22/us-consumer-confidence-inflaction-jobs/",
+      "source": "bostonherald.com",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-3c48c28f7ca9",
+      "title": "Fed Rate Hikes Could Rattle Stocks in 2027 . Here What History Says Investors Should Do .",
+      "url": "https://www.fool.com/investing/2026/12/22/fed-rate-hikes-could-rattle-stocks-in-2027-heres-what-history-says-investors-should-do/?source=iedfolrf0000001",
+      "source": "fool.com",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-00212f3cac55",
+      "title": "Gadi Eisenkot se reunirá con Donald Trump por primera vez con foco en la guerra con Irán",
+      "url": "https://www.ambito.com/mundo/gadi-eisenkot-se-reunira-donald-trump-primera-vez-foco-la-guerra-iran-n6358636",
+      "source": "ambito.com",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-91ce6b9f4b4e",
+      "title": "- 40 % sur le Sony WH - 1000XM6 : le meilleur casque Bluetooth du marché vendu  prix cassé ðŸŽ",
+      "url": "https://www.01net.com/bons-plans/40-sur-le-sony-wh-1000xm6-le-meilleur-casque-bluetooth-du-marche-vendu-a-prix-casse.html",
+      "source": "01net.com",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-cb2c02bce284",
+      "title": "Тариф на газ – насколько он вырастет с 1 января 2027 года",
+      "url": "https://24tv.ua/economy/ru/tarif-na-gaz-naskolko-on-vyrastet-s-1-janvarja-2027-goda_n3231266",
+      "source": "24tv.ua",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f2f9dcf1a915",
+      "title": "La Unión Europea reducirá aranceles a productos venezolanos en 2027 para impulsar las exportaciones",
+      "url": "https://larepublica.pe/mundo/2026/12/22/la-union-europea-reducira-aranceles-a-productos-venezolanos-en-2027-para-impulsar-las-exportaciones-247940",
+      "source": "larepublica.pe",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-dc638f07a7d2",
+      "title": "Lanzará operación militar en Cuba",
+      "url": "https://elmen.pe/lanzara-operacion-militar-en-cuba/",
+      "source": "elmen.pe",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-d61d4e7b6b97",
+      "title": "На единстве держится мир - Dagpravda . ru",
+      "url": "https://dagpravda.ru/news/na-edinstve-derzhitsya-mir",
+      "source": "dagpravda.ru",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-3ae69d1e14de",
+      "title": "Ekonomisti upozoravaju - pet scenarija moglo bi da uzdrma svetsku ekonomiju u 2027",
+      "url": "https://bizportal.rs/biz-info/svet/101096417/ekonomisti-upozoravaju---pet-scenarija-moglo-bi-da-uzdrma-svetsku-ekonomiju-u-2027-jedan-se-posebno-izdvaja.html",
+      "source": "bizportal.rs",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-fe2c7ecfd8f7",
+      "title": "The Canada - U . S . tariff row is The Canadian Press News Story of the Year",
+      "url": "https://www.pentictonherald.ca/news/national_news/article_aca274a8-7f07-5b4a-833a-133fed7e433b.html",
+      "source": "pentictonherald.ca",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-d6b1686a8fe0",
+      "title": "Προειδοποίηση Δημοκρατικών στον Τραμπ για ενδεχόμενη εισβολή στην Κούβα : « Θα ήταν πρόσκληση σε καταστροφή »",
+      "url": "https://www.skaikritis.gr/proeidopoiisi-dimokratikon-ston-trab-gia-endechomeni-eisvoli-stin-kouva-tha-itan-prosklisi-se-katastrofi/",
+      "source": "skaikritis.gr",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-b3ba3e2d3e38",
+      "title": "Труд : Навроцкий наложил вето на закон ЕС о санкциях против России",
+      "url": "https://www.trud.ru/article/22-12-2026/1864641_navrotskij_nalozhil_veto_na_zakon_es_o_sanktsijax_protiv_rossii.html",
+      "source": "trud.ru",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-9859ace0e888",
+      "title": "Ο Τραμπ αγόρασε την έδρα του Ερυθρού Σταυρού για να επεκτείνει τον Λευκό Οίκο - Παράνομη η αγοραπωλησία , λένε οι Δημοκρατικοί",
+      "url": "https://www.inewsgr.com/184/o-trab-agorase-tin-edra-tou-erythrou-stavrou-gia-na-epekteinei-ton-lefko-oiko--paranomi-i-agorapolisia-lene-oi-dimokratikoi.htm",
+      "source": "inewsgr.com",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-698864d6b9b0",
+      "title": "终身合约不到4年告终 ， 耐克为何舍弃杜兰特 ？",
+      "url": "https://www.nbd.com.cn/articles/2026-12-22/4684896.html",
+      "source": "nbd.com.cn",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7ed65a4ac80f",
+      "title": "0 . 41元告别A股 ！ 1470亿元债务重整却难自救 ， 昔日  千亿房企  金科退场",
+      "url": "https://www.nbd.com.cn/articles/2026-12-22/4684775.html",
+      "source": "nbd.com.cn",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-88879ca22429",
+      "title": "乌克兰电诈产业曝光 ： 每天向俄罗斯打800万通电话 ， 连欧洲人一起骗",
+      "url": "https://news.ifeng.com/c/8z4P1ERHo6H",
+      "source": "news.ifeng.com",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-df12ef9e5108",
+      "title": "Küresel piyasalarda çip kısıtlamaları risk iştahını törpülüyor",
+      "url": "https://www.sozcu.com.tr/kuresel-piyasalarda-cip-kisitlamalari-risk-istahini-torpuluyor-p392601",
+      "source": "sozcu.com.tr",
+      "source_type": "news",
+      "published_at": "2026-12-22T06:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7f27a0c7cb8e",
+      "title": "扁王韓同台游錫堃新書會 ！ 韓國瑜笑喊 ： 壓力超大 | Newtalk新聞",
+      "url": "https://newtalk.tw/news/view/2026-12-22/1078230",
+      "source": "newtalk.tw",
+      "source_type": "news",
+      "published_at": "2026-12-22T06:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-d8ce37a7bba3",
+      "title": "2026年最后一次LPR出炉 ， 连续19个月保持不变 符合市场预期 _ 军事频道 _ 中华网",
+      "url": "https://military.china.com/news/13004177/20261222/50071860.html",
+      "source": "military.china.com",
+      "source_type": "news",
+      "published_at": "2026-12-22T06:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-ae968d9055ef",
+      "title": "Wallet - Hacks , Quanten - Alarm , Kursrutsch : Was Anleger jetzt über Bitcoin - ETPs wissen sollten",
+      "url": "https://www.finanzen.net/nachricht/zertifikate/werbung-wallet-hacks-quanten-alarm-kursrutsch-was-anleger-jetzt-ueber-bitcoin-etps-wissen-sollten-16127194",
+      "source": "finanzen.net",
+      "source_type": "news",
+      "published_at": "2026-12-22T06:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-6815e37f1c13",
+      "title": "李庚南 ： 10年期国债收益率历史性破位将改变什么 ？",
+      "url": "http://finance.sina.com.cn/zl/bank/2026-12-22/zl-inkeytrw2625722.shtml",
+      "source": "finance.sina.com.cn",
+      "source_type": "news",
+      "published_at": "2026-12-22T06:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -332,431 +758,6 @@
       "source": "republicanherald.com",
       "source_type": "news",
       "published_at": "2026-12-21T23:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-db0596c3d708",
-      "title": "Η φωνή του λαού δεν είναι εποχική",
-      "url": "https://www.902.gr/eidisi/arthra/435616/i-foni-toy-laoy-den-einai-epohiki",
-      "source": "902.gr",
-      "source_type": "news",
-      "published_at": "2026-12-21T23:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-53e1a17b4e07",
-      "title": "Com  è che lItalia mantiene il segreto sulle armi date allUcraina",
-      "url": "https://www.ilpost.it/2026/12/17/armi-ucraina-segreto-copasir-decreto-meloni-zelensky/?homepagePosition=12.1&referrerPost=3762226",
-      "source": "ilpost.it",
-      "source_type": "news",
-      "published_at": "2026-12-21T23:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-eeb44bab8c6c",
-      "title": "Участие России G20 в 2027 году : приглашение Британии , ограничения для Москвы , реакция РФ",
-      "url": "https://lenta.ru/news/2026/12/22/long-britaniya-priglasila-rossiyu-na-meropriyatiya-g20-kakie-usloviya-predlagaet-london-i-chto-otvetila-moskva/",
-      "source": "lenta.ru",
-      "source_type": "news",
-      "published_at": "2026-12-21T23:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-17a0e3987772",
-      "title": "2027 blir neppe noen krise",
-      "url": "https://www.banett.no/meninger/leder/o/7P5QAV/2027-blir-neppe-noen-krise",
-      "source": "banett.no",
-      "source_type": "news",
-      "published_at": "2026-12-21T23:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-fceed9ffb240",
-      "title": "U . S . FDA Approves Intravenous ENTYVIO® ( vedolizumab ) as First and Only Gut - Focused Treatment for Pediatric Moderately to Severely Active Ulcerative Colitis and Crohn Disease",
-      "url": "https://www.timminspress.com/press-releases/business-wire/u-s-fda-approves-intravenous-entyvio-vedolizumab-as-first-and-only-gut-focused-treatment-for-pediatric-moderately-to-severely-active-ulcerative-colitis-and-crohns-disease/",
-      "source": "timminspress.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T23:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-84965eed9166",
-      "title": "Schumer races to visit all 62 counties in NY in 2026",
-      "url": "https://www.dailygazette.com/hv360/cjfund/political/schumer-62-counties-new-york-senate-montgomery-fulton/article_f5bb9bfb-19be-4eb7-a931-893938c9e186.html",
-      "source": "dailygazette.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T23:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a0f9c0ff7f30",
-      "title": "El Senado debate el pacto con Trump entre las críticas opositoras y el apuro de Milei",
-      "url": "https://www.perfil.com/politica/el-senado-debate-el-pacto-con-trump-entre-las-criticas-opositoras-y-el-apuro-de-milei-aT0R00Q7q6br",
-      "source": "perfil.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T23:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-6785a5984b17",
-      "title": "Democratas acusam Trump de conspirar por ao militar em Cuba",
-      "url": "https://www.gazetadopovo.com.br/mundo/democratas-da-camara-dos-eua-acusam-trump-de-conspirar-por-operacao-militar-em-cuba/",
-      "source": "gazetadopovo.com.br",
-      "source_type": "news",
-      "published_at": "2026-12-21T23:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-7116a3217118",
-      "title": "Venta mundial de armas alcanza récord de US$766 , 000 millones en 2025",
-      "url": "https://diariodigitalrd.com/2026/12/21/venta-mundial-de-armas-alcanza-record-de-us766000-millones-en-2025.html",
-      "source": "diariodigitalrd.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T23:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-322243d1e03c",
-      "title": "CTPAT Participants Must Assess Supply Chain Security Risks",
-      "url": "https://natlawreview.com/article/tariff-ied-week-international-trade-december-21-2026",
-      "source": "natlawreview.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T23:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f6aad14b84d3",
-      "title": "Украина нервирует своих союзников , помогая связанным с  Аль - Каидой * повстанцам нападать на русских ( The Washington Post , США )",
-      "url": "https://inosmi.ru/20261222/afrika-281850750.html",
-      "source": "inosmi.ru",
-      "source_type": "news",
-      "published_at": "2026-12-21T23:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-517e41821c49",
-      "title": "Pertamina Diskon Harga Avtur hingga 10 Persen di 36 Bandara selama Nataru",
-      "url": "https://www.jawapos.com/energi/2612210236/pertamina-diskon-harga-avtur-hingga-10-persen-di-36-bandara-selama-nataru",
-      "source": "jawapos.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-836e14483a12",
-      "title": "Two oil tankers catch fire after hitting sea mines in Strait of Hormuz : Report",
-      "url": "http://www.azerbaijannews.net/news/279515784/two-oil-tankers-catch-fire-after-hitting-sea-mines-in-strait-of-hormuz-report",
-      "source": "azerbaijannews.net",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-b7ba31e51ac1",
-      "title": "Retail flow moderation can trigger market volatility : Sandip Bansal",
-      "url": "https://www.business-standard.com/markets/news/retail-flow-moderation-can-trigger-market-volatility-sandip-bansal-ask-investment-managers-126122100161_1.html",
-      "source": "business-standard.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c49cd4fe10b0",
-      "title": "21 Indian seafarers safe after Iraq drone attack ; 19 safe after Red Sea tanker hit : Sonowal",
-      "url": "http://www.arabherald.com/news/279515808/21-indian-seafarers-safe-after-iraq-drone-attack-19-safe-after-red-sea-tanker-hit-sonowal",
-      "source": "arabherald.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-fc634cf13caa",
-      "title": "Weekly policy watch : Infra output , bank deposits , forex reserves in focus",
-      "url": "https://www.business-standard.com/economy/news/infrastructure-output-bank-deposit-growth-forex-reserves-december-126122100166_1.html",
-      "source": "business-standard.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-32e63094a005",
-      "title": "Nigeria : Can NNPC China Deal Break the Refinery Jinx ?",
-      "url": "https://allafrica.com/stories/202612210163.html",
-      "source": "allafrica.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-042aeac1a614",
-      "title": "创新引领 稳健前行 透视开局之年中国经济韧性答卷",
-      "url": "https://www.cs.com.cn/xwzx/01/2026/12/21/detail_2026122110060589.html",
-      "source": "cs.com.cn",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-e6394da4e12f",
-      "title": "Orta Doğuda saldırılar petrolü uçurdu",
-      "url": "https://bigpara.hurriyet.com.tr/haberler/emtia-haberleri/orta-doguda-saldirilar-petrolu-ucurdu_ID102308995/",
-      "source": "bigpara.hurriyet.com.tr",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-0f517782227d",
-      "title": "机构研判2027年全球市场三大变量",
-      "url": "https://www.cs.com.cn/gppd/ggzx/2026/12/21/detail_2026122110060653.html",
-      "source": "cs.com.cn",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-5eff0c86f8a9",
-      "title": "India Holds Just 1 % Of Canada $550 Billion Market",
-      "url": "https://www.rediff.com/business/interview/india-holds-just-1-of-canadas-550-billion-market/20261221.htm",
-      "source": "rediff.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-66ab32c8a28f",
-      "title": "A rough year for Nifty , a big opportunity in 2027 : 10 bold moves to make money",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/a-rough-year-for-nifty-a-big-opportunity-in-2027-10-bold-moves-to-make-money/articleshow/136911445.cms",
-      "source": "economictimes.indiatimes.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-e3f751f76f83",
-      "title": "Yılın son kabinesi",
-      "url": "https://www.hurriyet.com.tr/gundem/yilin-son-kabinesi-43421204",
-      "source": "hurriyet.com.tr",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-ba3330a45c2a",
-      "title": "Sudan : Hamdok Warns of Famine in Sudan and Appeals for International Help to Save Lives",
-      "url": "https://allafrica.com/stories/202612210057.html",
-      "source": "allafrica.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-0cda70112af9",
-      "title": "Енергийна криза : Иран затваря учреждения и училища в цялата страна",
-      "url": "https://www.actualno.com/asia/energijna-kriza-iran-zatvarja-uchrejdenija-i-uchilishta-v-cjalata-strana-news_2678414.html",
-      "source": "actualno.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
       "categories": [
         "geopolitics"
       ],
