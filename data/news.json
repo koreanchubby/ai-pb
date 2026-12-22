@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T19:07:11Z",
+  "generated_at": "2026-12-22T01:31:44Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": false,
-      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
+      "ok": true,
+      "count": 15
     },
     {
       "source": "한국은행 ECOS",
@@ -48,12 +48,12 @@
   ],
   "items": [
     {
-      "id": "market-aaa7a8b55d65",
-      "title": "원/달러 환율(매매기준율) 1340.9원 (직전 대비 -9원)",
+      "id": "market-2391abb3205e",
+      "title": "원/달러 환율(매매기준율) 1337.2원 (직전 대비 -3.7원)",
       "url": "https://ecos.bok.or.kr/#731Y001",
       "source": "한국은행 ECOS",
       "source_type": "market",
-      "published_at": "2026-12-20T15:00:00Z",
+      "published_at": "2026-12-21T15:00:00Z",
       "categories": [
         "fx"
       ],
@@ -64,11 +64,11 @@
       "counter_evidence": null,
       "change_condition": null,
       "value": {
-        "latest": 1340.9,
-        "previous": 1349.9,
-        "change": -9.0,
+        "latest": 1337.2,
+        "previous": 1340.9,
+        "change": -3.7,
         "unit": "원",
-        "date": "20261221",
+        "date": "20261222",
         "alert_threshold": 15.0
       }
     },
@@ -150,6 +150,42 @@
       }
     },
     {
+      "id": "news-9e86d311f2bb",
+      "title": "Gold vs . the Dollar : The Tug - of - War of the Century",
+      "url": "https://www.wealthdaily.com/gold-vs-the-dollar-the-tug-of-war-of-the-century/",
+      "source": "wealthdaily.com",
+      "source_type": "news",
+      "published_at": "2026-12-21T23:30:00Z",
+      "categories": [
+        "fx",
+        "geopolitics"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-926da8d7af2d",
+      "title": "Congress just made it harder to sell Nvidia chips to China . Here what in the bill",
+      "url": "https://www.wkyufm.org/news/2026-12-21/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres-whats-in-the-bill",
+      "source": "wkyufm.org",
+      "source_type": "news",
+      "published_at": "2026-12-21T23:30:00Z",
+      "categories": [
+        "geopolitics",
+        "semis"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
       "id": "news-4ee37483f8ca",
       "title": "Russian state - backed blockbuster glorifies tsar praised by Putin for war of conquest",
       "url": "https://wsau.com/2026/12/19/russian-state-backed-blockbuster-glorifies-tsar-praised-by-putin-for-war-of-conquest/",
@@ -186,17 +222,16 @@
       "change_condition": null
     },
     {
-      "id": "news-a7801e0bffae",
-      "title": "Gold Carried Ghana Through the Oil Shock . The Harder Test Starts Now – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/19/gold-carried-ghana-through-the-oil-shock-the-harder-test-starts-now-2/",
-      "source": "ghanamma.com",
+      "id": "news-42ca1db5257a",
+      "title": "Homebuilders should watch these six policy pressure points in 2027",
+      "url": "https://www.housingwire.com/articles/2027-homebuilder-housing-policy-outlook/",
+      "source": "housingwire.com",
       "source_type": "news",
-      "published_at": "2026-12-19T01:00:00Z",
+      "published_at": "2026-12-21T23:30:00Z",
       "categories": [
-        "geopolitics",
-        "oil"
+        "geopolitics"
       ],
-      "importance": 4,
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -204,18 +239,203 @@
       "change_condition": null
     },
     {
-      "id": "news-a9505839931d",
-      "title": "Rare 1891 $50 Treasury Note headlines Heritage FUN US currency auction",
-      "url": "https://artdaily.com/news/204237/Rare-1891--50-Treasury-Note-headlines-Heritage-s-FUN-US-currency-auction",
-      "source": "artdaily.com",
+      "id": "news-0e6baf7aa23e",
+      "title": "US plans to send more military personnel to Cuba for training exercise",
+      "url": "https://www.republicanherald.com/2026/12/21/us-cuba-military-personnel-guantanamo-bay/",
+      "source": "republicanherald.com",
       "source_type": "news",
-      "published_at": "2026-12-19T01:00:00Z",
+      "published_at": "2026-12-21T23:30:00Z",
       "categories": [
-        "geopolitics",
-        "rates",
-        "fx"
+        "geopolitics"
       ],
-      "importance": 4,
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-db0596c3d708",
+      "title": "Η φωνή του λαού δεν είναι εποχική",
+      "url": "https://www.902.gr/eidisi/arthra/435616/i-foni-toy-laoy-den-einai-epohiki",
+      "source": "902.gr",
+      "source_type": "news",
+      "published_at": "2026-12-21T23:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-53e1a17b4e07",
+      "title": "Com  è che lItalia mantiene il segreto sulle armi date allUcraina",
+      "url": "https://www.ilpost.it/2026/12/17/armi-ucraina-segreto-copasir-decreto-meloni-zelensky/?homepagePosition=12.1&referrerPost=3762226",
+      "source": "ilpost.it",
+      "source_type": "news",
+      "published_at": "2026-12-21T23:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-eeb44bab8c6c",
+      "title": "Участие России G20 в 2027 году : приглашение Британии , ограничения для Москвы , реакция РФ",
+      "url": "https://lenta.ru/news/2026/12/22/long-britaniya-priglasila-rossiyu-na-meropriyatiya-g20-kakie-usloviya-predlagaet-london-i-chto-otvetila-moskva/",
+      "source": "lenta.ru",
+      "source_type": "news",
+      "published_at": "2026-12-21T23:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-17a0e3987772",
+      "title": "2027 blir neppe noen krise",
+      "url": "https://www.banett.no/meninger/leder/o/7P5QAV/2027-blir-neppe-noen-krise",
+      "source": "banett.no",
+      "source_type": "news",
+      "published_at": "2026-12-21T23:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-fceed9ffb240",
+      "title": "U . S . FDA Approves Intravenous ENTYVIO® ( vedolizumab ) as First and Only Gut - Focused Treatment for Pediatric Moderately to Severely Active Ulcerative Colitis and Crohn Disease",
+      "url": "https://www.timminspress.com/press-releases/business-wire/u-s-fda-approves-intravenous-entyvio-vedolizumab-as-first-and-only-gut-focused-treatment-for-pediatric-moderately-to-severely-active-ulcerative-colitis-and-crohns-disease/",
+      "source": "timminspress.com",
+      "source_type": "news",
+      "published_at": "2026-12-21T23:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-84965eed9166",
+      "title": "Schumer races to visit all 62 counties in NY in 2026",
+      "url": "https://www.dailygazette.com/hv360/cjfund/political/schumer-62-counties-new-york-senate-montgomery-fulton/article_f5bb9bfb-19be-4eb7-a931-893938c9e186.html",
+      "source": "dailygazette.com",
+      "source_type": "news",
+      "published_at": "2026-12-21T23:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a0f9c0ff7f30",
+      "title": "El Senado debate el pacto con Trump entre las críticas opositoras y el apuro de Milei",
+      "url": "https://www.perfil.com/politica/el-senado-debate-el-pacto-con-trump-entre-las-criticas-opositoras-y-el-apuro-de-milei-aT0R00Q7q6br",
+      "source": "perfil.com",
+      "source_type": "news",
+      "published_at": "2026-12-21T23:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-6785a5984b17",
+      "title": "Democratas acusam Trump de conspirar por ao militar em Cuba",
+      "url": "https://www.gazetadopovo.com.br/mundo/democratas-da-camara-dos-eua-acusam-trump-de-conspirar-por-operacao-militar-em-cuba/",
+      "source": "gazetadopovo.com.br",
+      "source_type": "news",
+      "published_at": "2026-12-21T23:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7116a3217118",
+      "title": "Venta mundial de armas alcanza récord de US$766 , 000 millones en 2025",
+      "url": "https://diariodigitalrd.com/2026/12/21/venta-mundial-de-armas-alcanza-record-de-us766000-millones-en-2025.html",
+      "source": "diariodigitalrd.com",
+      "source_type": "news",
+      "published_at": "2026-12-21T23:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-322243d1e03c",
+      "title": "CTPAT Participants Must Assess Supply Chain Security Risks",
+      "url": "https://natlawreview.com/article/tariff-ied-week-international-trade-december-21-2026",
+      "source": "natlawreview.com",
+      "source_type": "news",
+      "published_at": "2026-12-21T23:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f6aad14b84d3",
+      "title": "Украина нервирует своих союзников , помогая связанным с  Аль - Каидой * повстанцам нападать на русских ( The Washington Post , США )",
+      "url": "https://inosmi.ru/20261222/afrika-281850750.html",
+      "source": "inosmi.ru",
+      "source_type": "news",
+      "published_at": "2026-12-21T23:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -537,227 +757,6 @@
       "published_at": "2026-12-21T06:15:00Z",
       "categories": [
         "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-99f1d2552d23",
-      "title": "The War of the Machines : 20262075 . The Industrialization of Death",
-      "url": "http://www.bangladeshsun.com/news/279515855/the-war-of-the-machines-20262075-the-industrialization-of-death",
-      "source": "bangladeshsun.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-08a239a4a187",
-      "title": "Indecopi inicia investigación a Interbank por fallas en su app y cajeros automáticos | ECONOMIA",
-      "url": "https://gestion.pe/economia/empresas/indecopi-inicia-investigacion-a-interbank-por-fallas-en-su-app-y-cajeros-automaticos-noticia/",
-      "source": "gestion.pe",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d0629a958bec",
-      "title": "连续三年破百万杯 ： 沪上阿姨把  季节限定  做成了可复用的经营模型",
-      "url": "https://baijiahao.baidu.com/s?id=1885162355246227783",
-      "source": "baijiahao.baidu.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d44b6096589c",
-      "title": "特维斯退役赛球衣出自意大利小众品牌 ， 梅西竟穿上了上海申花蓝 ！",
-      "url": "https://www.163.com/dy/article/LEM6SR5F0549E278.html",
-      "source": "163.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T06:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-ed71ceb8a735",
-      "title": "همه ادارات و مراکز دولتی ایران در روز اول دی‌ماه تعطیل اعلام شدند",
-      "url": "https://www.radiofarda.com/a/33924505.html",
-      "source": "radiofarda.com",
-      "source_type": "news",
-      "published_at": "2026-12-20T17:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-508ae183e188",
-      "title": "终结K型消费 ？ 美国开始变  E  1元店业绩仍大涨 _ 东方财富网",
-      "url": "https://finance.eastmoney.com/a/202612203959910920.html",
-      "source": "finance.eastmoney.com",
-      "source_type": "news",
-      "published_at": "2026-12-20T17:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-331cd348239b",
-      "title": "Naftowy zwrot na Bliskim Wschodzie . Taka szansa zdarza się raz na pokolenie",
-      "url": "https://www.wnp.pl/energia/naftowy-zwrot-na-bliskim-wschodzie-taka-szansa-zdarza-sie-raz-na-pokolenie,1131873.html",
-      "source": "wnp.pl",
-      "source_type": "news",
-      "published_at": "2026-12-20T17:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-76efa7b7483c",
-      "title": "事关养老金 ， 明年将适当提高→ _ 东方财富网",
-      "url": "https://finance.eastmoney.com/a/202612203959882559.html",
-      "source": "finance.eastmoney.com",
-      "source_type": "news",
-      "published_at": "2026-12-20T12:15:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-ca5944cd689b",
-      "title": "Invest in these cyber - security firms and you would have doubled your money : Now financial legend ANNE ASHWORTH reveals which shed pick now ...",
-      "url": "https://www.dailymail.com/money/comment/article-16380501/AI-hacks-invest-cyber-security-firms.html",
-      "source": "dailymail.com",
-      "source_type": "news",
-      "published_at": "2026-12-20T12:15:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-8769b1b01de4",
-      "title": "Shqipëria nuk përballon dot konkurrencën me Spanjën , prodhimi i vajit të ullirit kushton dyfish",
-      "url": "https://zoom.al/shqiperia-nuk-perballon-dot-konkurrencen-me-spanjen-prodhimi-i-vajit-te-ullirit-kushton-dyfish/",
-      "source": "zoom.al",
-      "source_type": "news",
-      "published_at": "2026-12-19T08:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-2fe0152211c3",
-      "title": "Родители в ссоре : кто имеет право на общение с ребенком после развода",
-      "url": "https://vsluh.ru/novosti/obshchestvo/roditeli-v-ssore-kto-imeet-pravo-na-obshchenie-s-rebenkom-posle-razvoda_432751/",
-      "source": "vsluh.ru",
-      "source_type": "news",
-      "published_at": "2026-12-19T08:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c0aef45595d2",
-      "title": "মানিকগঞ্জে বাসে অগ্নিসংযোগ , রাতে একের পর এক ককটেল বিস্ফোরণ - মশাল মিছিল",
-      "url": "https://www.mzamin.com/article/71662",
-      "source": "mzamin.com",
-      "source_type": "news",
-      "published_at": "2026-12-19T08:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-b5a784b2a767",
-      "title": "El Banco de España mejora su previsión de inflación , pero empeora la de déficit , deuda pública y paro",
-      "url": "https://www.diariovasco.com/economia/banco-espana-mejora-prevision-inflacion-empeora-deficit-20261218120108-ntrc.html",
-      "source": "diariovasco.com",
-      "source_type": "news",
-      "published_at": "2026-12-19T08:30:00Z",
-      "categories": [
-        "oil"
       ],
       "importance": 3,
       "facts": null,
