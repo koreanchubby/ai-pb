@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T10:17:33Z",
+  "generated_at": "2026-12-23T17:55:37Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": false,
-      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
+      "ok": true,
+      "count": 15
     },
     {
       "source": "한국은행 ECOS",
@@ -150,6 +150,42 @@
       }
     },
     {
+      "id": "news-a22a6bed8836",
+      "title": "뉴욕증시 프리뷰 , 美 PCE 물가 앞두고 선물 소폭 상승 … 반도체주 혼조 · 희토류주 급등",
+      "url": "https://www.newspim.com/news/view/20261223001340",
+      "source": "newspim.com",
+      "source_type": "news",
+      "published_at": "2026-12-23T14:30:00Z",
+      "categories": [
+        "oil",
+        "semis"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-2870ff5af4f4",
+      "title": "World shares are mixed after chip stocks sank on Wall Street , while Brent crude falls 3 %",
+      "url": "https://www.sandiegouniontribune.com/2026/12/23/wall-street-chip-stocks-crude-prices/",
+      "source": "sandiegouniontribune.com",
+      "source_type": "news",
+      "published_at": "2026-12-23T14:30:00Z",
+      "categories": [
+        "oil",
+        "semis"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
       "id": "news-c5cca26bded5",
       "title": "Drops for Nvidia and other chip stocks threaten Wall Street 4 - day winning streak",
       "url": "http://www.reflector.com/news/national/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/article_2eda43b2-b926-58af-b704-021bdd4b6321.html",
@@ -157,7 +193,7 @@
       "source_type": "news",
       "published_at": "2026-12-22T18:15:00Z",
       "categories": [
-        "rates",
+        "oil",
         "semis"
       ],
       "importance": 4,
@@ -270,6 +306,193 @@
         "fx"
       ],
       "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a521e7e31b17",
+      "title": "Futures Suggest Wall Street To Open Mostly Up",
+      "url": "https://www.rttnews.com/story.aspx?Id=3725248",
+      "source": "rttnews.com",
+      "source_type": "news",
+      "published_at": "2026-12-23T14:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-563946814f3e",
+      "title": "Qatar among GCC fastest - growing economies in 2027 with projected 10 . 9 % surge : Fitch",
+      "url": "https://www.zawya.com/en/economy/qatar-among-gccs-fastest-growing-economies-in-2027-with-projected-10.9-surge-fitch-3088885",
+      "source": "zawya.com",
+      "source_type": "news",
+      "published_at": "2026-12-23T14:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a936abda7de0",
+      "title": "MÄRKTE united states / Wall Street vor Hängepartie - PCE - Daten ohne Reaktion",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/maerkte-usa-wall-street-vor-hangepartie-pce-daten-ohne-reaktion-1036851639",
+      "source": "finanzen.ch",
+      "source_type": "news",
+      "published_at": "2026-12-23T14:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a8a466b0e745",
+      "title": "Бензин і дизель ще подешевшали : які ціни на АЗС 23 грудня",
+      "url": "https://www.ukrinform.ua/rubric-economy/4198236-benzin-i-dizel-se-podesevsali-aki-cini-na-azs-23-grudna.html",
+      "source": "ukrinform.ua",
+      "source_type": "news",
+      "published_at": "2026-12-23T14:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-9752eed5fc65",
+      "title": "Financial Services led FPI inflows in November 2026 with Rs 83 , 318 crore : SEBI Bulletin",
+      "url": "http://www.pakistantelegraph.com/news/279520593/financial-services-led-fpi-inflows-in-november-2026-with-rs-83318-crore-sebi-bulletin",
+      "source": "pakistantelegraph.com",
+      "source_type": "news",
+      "published_at": "2026-12-23T14:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-5131c5d15088",
+      "title": "3 Tankers Carrying Indian Seafarers Hit By Projectiles In Gulf Waters , India Closely Monitors Situation Amid Maritime Security Concerns",
+      "url": "https://www.freepressjournal.in/world/3-tankers-carrying-indian-seafarers-hit-by-projectiles-in-gulf-waters-india-closely-monitors-situation-amid-maritime-security-concerns",
+      "source": "freepressjournal.in",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-d4d1519f4875",
+      "title": "Prezes Orlenu : nie doszliśmy do stuprocentowej sprawności działania po cyberataku ( aktl .)",
+      "url": "https://www.portalspozywczy.pl/technologie/wiadomosci/prezes-orlenu-nie-doszlismy-do-stuprocentowej-sprawnosci-dzialania-po-cyberataku-aktl,297077.html",
+      "source": "portalspozywczy.pl",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-98bf869ba528",
+      "title": "MÄRKTE united states / Schwache Technologietitel drücken Börsen",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70452366-maerkte-usa-schwache-technologietitel-druecken-boersen-015.htm",
+      "source": "finanznachrichten.de",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a83a0c72a851",
+      "title": "DZIEŃ NA GPW : Sesja z małymi zmianami głównych indeksów ; negatywnie na rynek wpływa KGHM",
+      "url": "https://www.portalspozywczy.pl/technologie/wiadomosci/dzien-na-gpw-sesja-z-malymi-zmianami-glownych-indeksow-negatywnie-na-rynek-wplywa-kghm,297083.html",
+      "source": "portalspozywczy.pl",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-3ae69d1e14de",
+      "title": "Ekonomisti upozoravaju - pet scenarija moglo bi da uzdrma svetsku ekonomiju u 2027",
+      "url": "https://bizportal.rs/biz-info/svet/101096417/ekonomisti-upozoravaju---pet-scenarija-moglo-bi-da-uzdrma-svetsku-ekonomiju-u-2027-jedan-se-posebno-izdvaja.html",
+      "source": "bizportal.rs",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-2eaafc36a804",
+      "title": "Two merchant vessels carrying Indian crew struck by projectiles in West Asia , no injuries reported",
+      "url": "https://www.thehindu.com/news/national/two-merchant-vessels-carrying-indian-crew-struck-by-projectiles-in-west-asia-no-injuries-reported/article71845429.ece",
+      "source": "thehindu.com",
+      "source_type": "news",
+      "published_at": "2026-12-22T18:15:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -447,23 +670,6 @@
       "change_condition": null
     },
     {
-      "id": "news-3ae69d1e14de",
-      "title": "Ekonomisti upozoravaju - pet scenarija moglo bi da uzdrma svetsku ekonomiju u 2027",
-      "url": "https://bizportal.rs/biz-info/svet/101096417/ekonomisti-upozoravaju---pet-scenarija-moglo-bi-da-uzdrma-svetsku-ekonomiju-u-2027-jedan-se-posebno-izdvaja.html",
-      "source": "bizportal.rs",
-      "source_type": "news",
-      "published_at": "2026-12-22T18:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
       "id": "news-fe2c7ecfd8f7",
       "title": "The Canada - U . S . tariff row is The Canadian Press News Story of the Year",
       "url": "https://www.pentictonherald.ca/news/national_news/article_aca274a8-7f07-5b4a-833a-133fed7e433b.html",
@@ -555,210 +761,6 @@
       "source": "nbd.com.cn",
       "source_type": "news",
       "published_at": "2026-12-22T18:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-88879ca22429",
-      "title": "乌克兰电诈产业曝光 ： 每天向俄罗斯打800万通电话 ， 连欧洲人一起骗",
-      "url": "https://news.ifeng.com/c/8z4P1ERHo6H",
-      "source": "news.ifeng.com",
-      "source_type": "news",
-      "published_at": "2026-12-22T18:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-df12ef9e5108",
-      "title": "Küresel piyasalarda çip kısıtlamaları risk iştahını törpülüyor",
-      "url": "https://www.sozcu.com.tr/kuresel-piyasalarda-cip-kisitlamalari-risk-istahini-torpuluyor-p392601",
-      "source": "sozcu.com.tr",
-      "source_type": "news",
-      "published_at": "2026-12-22T06:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-7f27a0c7cb8e",
-      "title": "扁王韓同台游錫堃新書會 ！ 韓國瑜笑喊 ： 壓力超大 | Newtalk新聞",
-      "url": "https://newtalk.tw/news/view/2026-12-22/1078230",
-      "source": "newtalk.tw",
-      "source_type": "news",
-      "published_at": "2026-12-22T06:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d8ce37a7bba3",
-      "title": "2026年最后一次LPR出炉 ， 连续19个月保持不变 符合市场预期 _ 军事频道 _ 中华网",
-      "url": "https://military.china.com/news/13004177/20261222/50071860.html",
-      "source": "military.china.com",
-      "source_type": "news",
-      "published_at": "2026-12-22T06:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-ae968d9055ef",
-      "title": "Wallet - Hacks , Quanten - Alarm , Kursrutsch : Was Anleger jetzt über Bitcoin - ETPs wissen sollten",
-      "url": "https://www.finanzen.net/nachricht/zertifikate/werbung-wallet-hacks-quanten-alarm-kursrutsch-was-anleger-jetzt-ueber-bitcoin-etps-wissen-sollten-16127194",
-      "source": "finanzen.net",
-      "source_type": "news",
-      "published_at": "2026-12-22T06:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-6815e37f1c13",
-      "title": "李庚南 ： 10年期国债收益率历史性破位将改变什么 ？",
-      "url": "http://finance.sina.com.cn/zl/bank/2026-12-22/zl-inkeytrw2625722.shtml",
-      "source": "finance.sina.com.cn",
-      "source_type": "news",
-      "published_at": "2026-12-22T06:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-6cb2aa6f830d",
-      "title": "2027年美元展望 ： 加息结束未必是美元拐点",
-      "url": "https://stock.jrj.com.cn/2026/12/22104559598847.shtml",
-      "source": "stock.jrj.com.cn",
-      "source_type": "news",
-      "published_at": "2026-12-22T04:00:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d64771377928",
-      "title": "Nordkoreas leder vil styrke landets arsenal af atomvåben",
-      "url": "https://www.kristeligt-dagblad.dk/udland/nordkoreas-leder-vil-styrke-landets-arsenal-af-atomvaaben",
-      "source": "kristeligt-dagblad.dk",
-      "source_type": "news",
-      "published_at": "2026-12-22T04:00:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-985d61570743",
-      "title": "Angka Makro Bertepuk Tangan di Atas Meja yang Makin Sempit",
-      "url": "https://beritajatim.com/angka-makro-bertepuk-tangan-di-atas-meja-yang-makin-sempit",
-      "source": "beritajatim.com",
-      "source_type": "news",
-      "published_at": "2026-12-22T01:15:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-65e40c5cdc75",
-      "title": "AI取代打工人 ， 英国研究对人工智能征税",
-      "url": "https://www.163.com/dy/article/LEO81BEV0511B8LM.html",
-      "source": "163.com",
-      "source_type": "news",
-      "published_at": "2026-12-22T01:15:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-42ca1db5257a",
-      "title": "Homebuilders should watch these six policy pressure points in 2027",
-      "url": "https://www.housingwire.com/articles/2027-homebuilder-housing-policy-outlook/",
-      "source": "housingwire.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T23:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-0e6baf7aa23e",
-      "title": "US plans to send more military personnel to Cuba for training exercise",
-      "url": "https://www.republicanherald.com/2026/12/21/us-cuba-military-personnel-guantanamo-bay/",
-      "source": "republicanherald.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T23:30:00Z",
       "categories": [
         "geopolitics"
       ],
