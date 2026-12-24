@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T11:37:23Z",
+  "generated_at": "2026-12-24T18:51:09Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": false,
-      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
+      "ok": true,
+      "count": 15
     },
     {
       "source": "한국은행 ECOS",
@@ -349,6 +349,210 @@
       "change_condition": null
     },
     {
+      "id": "news-bda71d134f2c",
+      "title": "US and China agree to extend their trade truce for 6 months",
+      "url": "https://www.jdnews.com/us-and-china-agree-to-extend-their-trade-truce-for-6-months/article_f589e5cd-55d6-5dc1-ad36-af5802768acd.html",
+      "source": "jdnews.com",
+      "source_type": "news",
+      "published_at": "2026-12-24T16:45:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a4d3acf91821",
+      "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US ex - White House official warns Northern Virginia could become a Chinese AI hub",
+      "url": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
+      "source": "tomshardware.com",
+      "source_type": "news",
+      "published_at": "2026-12-24T16:45:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-8108d694b0bd",
+      "title": "Samsung and SK hynix show two routes beyond today DRAM limitations at IEDM 2026 16 stacked cells from one , a capacitor - less cell from the other",
+      "url": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
+      "source": "tomshardware.com",
+      "source_type": "news",
+      "published_at": "2026-12-24T16:45:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-16e41321bff4",
+      "title": "Singapore to Sue Megaspeed Over Chip Smuggling | Sports Radio 800 KXIC",
+      "url": "https://kxic.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling/",
+      "source": "kxic.iheart.com",
+      "source_type": "news",
+      "published_at": "2026-12-24T16:45:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-605c8dc093ba",
+      "title": "Will Stocks Start 2027 Strong ? Here What 25 Years of S & P 500 History Suggests",
+      "url": "https://www.aol.com/articles/stocks-start-2027-strong-heres-160902000.html",
+      "source": "aol.com",
+      "source_type": "news",
+      "published_at": "2026-12-24T16:45:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-bd6aa93870ab",
+      "title": "Singapore to Sue Megaspeed Over Chip Smuggling",
+      "url": "https://powertalk967.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling/",
+      "source": "powertalk967.iheart.com",
+      "source_type": "news",
+      "published_at": "2026-12-24T16:45:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-14bdcc4c3d11",
+      "title": "China chipmaking equipment imports hit a record $31 . 5 billion US suppliers pivot to Southeast Asia as tight ASML supply limits lithography buys",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys",
+      "source": "tomshardware.com",
+      "source_type": "news",
+      "published_at": "2026-12-24T16:45:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-cb5fb1d4d150",
+      "title": "Singapore to Sue Megaspeed Over Chip Smuggling | Newsradio WTAM 1100",
+      "url": "https://wtam.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling/",
+      "source": "wtam.iheart.com",
+      "source_type": "news",
+      "published_at": "2026-12-24T16:45:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-ddaa68f8d1fa",
+      "title": "تمديد الهدنة التجارية بين أمريكا والصين حتى 10 يوليو",
+      "url": "https://www.albayan.ae/economy/business/world-economy/1574096",
+      "source": "albayan.ae",
+      "source_type": "news",
+      "published_at": "2026-12-24T16:45:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-2463d90c6a87",
+      "title": "Wall Street ticks higher on China trade truce extension ahead of holiday weekend",
+      "url": "https://www.ktvo.com/news/nation-world/wall-street-ticks-higher-on-china-trade-truce-extension-ahead-of-holiday-weekend/article_7243eb67-1c04-5d91-b5d5-ece2b9994489.html",
+      "source": "ktvo.com",
+      "source_type": "news",
+      "published_at": "2026-12-24T16:45:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-06fb034f788e",
+      "title": "Former Nvidia customer Megaspeed to face criminal charges in Singapore",
+      "url": "https://www.kztv10.com/science-and-tech/artificial-intelligence/former-nvidia-customer-megaspeed-to-face-criminal-charges-in-singapore",
+      "source": "kztv10.com",
+      "source_type": "news",
+      "published_at": "2026-12-24T16:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-92b594e9f09c",
+      "title": "Singapore to Sue Megaspeed Over Chip Smuggling | NewsRadio 1370 AM & 92 . 9 FM WSPD",
+      "url": "https://wspd.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling/",
+      "source": "wspd.iheart.com",
+      "source_type": "news",
+      "published_at": "2026-12-24T16:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
       "id": "news-deaddb3a6e3a",
       "title": "השלכות המצור : איראן מגבשת תקציב בלי הכנסות מייצוא נפט",
       "url": "https://www.ynet.co.il/news/article/hjadnjt117g",
@@ -561,210 +765,6 @@
       "published_at": "2026-12-23T14:30:00Z",
       "categories": [
         "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-563946814f3e",
-      "title": "Qatar among GCC fastest - growing economies in 2027 with projected 10 . 9 % surge : Fitch",
-      "url": "https://www.zawya.com/en/economy/qatar-among-gccs-fastest-growing-economies-in-2027-with-projected-10.9-surge-fitch-3088885",
-      "source": "zawya.com",
-      "source_type": "news",
-      "published_at": "2026-12-23T14:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a936abda7de0",
-      "title": "MÄRKTE united states / Wall Street vor Hängepartie - PCE - Daten ohne Reaktion",
-      "url": "https://www.finanzen.ch/nachrichten/aktien/maerkte-usa-wall-street-vor-hangepartie-pce-daten-ohne-reaktion-1036851639",
-      "source": "finanzen.ch",
-      "source_type": "news",
-      "published_at": "2026-12-23T14:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a8a466b0e745",
-      "title": "Бензин і дизель ще подешевшали : які ціни на АЗС 23 грудня",
-      "url": "https://www.ukrinform.ua/rubric-economy/4198236-benzin-i-dizel-se-podesevsali-aki-cini-na-azs-23-grudna.html",
-      "source": "ukrinform.ua",
-      "source_type": "news",
-      "published_at": "2026-12-23T14:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-9752eed5fc65",
-      "title": "Financial Services led FPI inflows in November 2026 with Rs 83 , 318 crore : SEBI Bulletin",
-      "url": "http://www.pakistantelegraph.com/news/279520593/financial-services-led-fpi-inflows-in-november-2026-with-rs-83318-crore-sebi-bulletin",
-      "source": "pakistantelegraph.com",
-      "source_type": "news",
-      "published_at": "2026-12-23T14:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-5131c5d15088",
-      "title": "3 Tankers Carrying Indian Seafarers Hit By Projectiles In Gulf Waters , India Closely Monitors Situation Amid Maritime Security Concerns",
-      "url": "https://www.freepressjournal.in/world/3-tankers-carrying-indian-seafarers-hit-by-projectiles-in-gulf-waters-india-closely-monitors-situation-amid-maritime-security-concerns",
-      "source": "freepressjournal.in",
-      "source_type": "news",
-      "published_at": "2026-12-22T18:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d4d1519f4875",
-      "title": "Prezes Orlenu : nie doszliśmy do stuprocentowej sprawności działania po cyberataku ( aktl .)",
-      "url": "https://www.portalspozywczy.pl/technologie/wiadomosci/prezes-orlenu-nie-doszlismy-do-stuprocentowej-sprawnosci-dzialania-po-cyberataku-aktl,297077.html",
-      "source": "portalspozywczy.pl",
-      "source_type": "news",
-      "published_at": "2026-12-22T18:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-98bf869ba528",
-      "title": "MÄRKTE united states / Schwache Technologietitel drücken Börsen",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70452366-maerkte-usa-schwache-technologietitel-druecken-boersen-015.htm",
-      "source": "finanznachrichten.de",
-      "source_type": "news",
-      "published_at": "2026-12-22T18:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a83a0c72a851",
-      "title": "DZIEŃ NA GPW : Sesja z małymi zmianami głównych indeksów ; negatywnie na rynek wpływa KGHM",
-      "url": "https://www.portalspozywczy.pl/technologie/wiadomosci/dzien-na-gpw-sesja-z-malymi-zmianami-glownych-indeksow-negatywnie-na-rynek-wplywa-kghm,297083.html",
-      "source": "portalspozywczy.pl",
-      "source_type": "news",
-      "published_at": "2026-12-22T18:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-3ae69d1e14de",
-      "title": "Ekonomisti upozoravaju - pet scenarija moglo bi da uzdrma svetsku ekonomiju u 2027",
-      "url": "https://bizportal.rs/biz-info/svet/101096417/ekonomisti-upozoravaju---pet-scenarija-moglo-bi-da-uzdrma-svetsku-ekonomiju-u-2027-jedan-se-posebno-izdvaja.html",
-      "source": "bizportal.rs",
-      "source_type": "news",
-      "published_at": "2026-12-22T18:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-2eaafc36a804",
-      "title": "Two merchant vessels carrying Indian crew struck by projectiles in West Asia , no injuries reported",
-      "url": "https://www.thehindu.com/news/national/two-merchant-vessels-carrying-indian-crew-struck-by-projectiles-in-west-asia-no-injuries-reported/article71845429.ece",
-      "source": "thehindu.com",
-      "source_type": "news",
-      "published_at": "2026-12-22T18:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-2e68d88f6e62",
-      "title": "Portugal named world third - best - performing economy",
-      "url": "https://www.theportugalnews.com/news/2026-12-22/portugal-named-worlds-third-best-performing-economy/1134506",
-      "source": "theportugalnews.com",
-      "source_type": "news",
-      "published_at": "2026-12-22T18:15:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a760f16e81e9",
-      "title": "Consumer Confidence Drops Amid Inflation Concerns",
-      "url": "https://wgiram.iheart.com/content/2026-12-22-consumer-confidence-drops-amid-inflation-concerns/",
-      "source": "wgiram.iheart.com",
-      "source_type": "news",
-      "published_at": "2026-12-22T18:15:00Z",
-      "categories": [
-        "rates"
       ],
       "importance": 3,
       "facts": null,
