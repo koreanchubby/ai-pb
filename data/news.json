@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T18:51:09Z",
+  "generated_at": "2026-12-24T23:31:26Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
     },
     {
       "source": "한국은행 ECOS",
@@ -286,60 +286,6 @@
         "fx",
         "rates",
         "semis"
-      ],
-      "importance": 4,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-9e86d311f2bb",
-      "title": "Gold vs . the Dollar : The Tug - of - War of the Century",
-      "url": "https://www.wealthdaily.com/gold-vs-the-dollar-the-tug-of-war-of-the-century/",
-      "source": "wealthdaily.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T23:30:00Z",
-      "categories": [
-        "fx",
-        "geopolitics"
-      ],
-      "importance": 4,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-926da8d7af2d",
-      "title": "Congress just made it harder to sell Nvidia chips to China . Here what in the bill",
-      "url": "https://www.wkyufm.org/news/2026-12-21/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres-whats-in-the-bill",
-      "source": "wkyufm.org",
-      "source_type": "news",
-      "published_at": "2026-12-21T23:30:00Z",
-      "categories": [
-        "geopolitics",
-        "semis"
-      ],
-      "importance": 4,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c8581b778509",
-      "title": "[ 채권 / 외환 ] 뉴욕 증시 반등에 10년물 금리 5 % 돌파 … 달러는 약세",
-      "url": "https://www.newspim.com/news/view/20261222000057",
-      "source": "newspim.com",
-      "source_type": "news",
-      "published_at": "2026-12-21T23:15:00Z",
-      "categories": [
-        "rates",
-        "fx"
       ],
       "importance": 4,
       "facts": null,
