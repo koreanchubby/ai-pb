@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T23:07:29Z",
+  "generated_at": "2026-12-24T03:23:08Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
     },
     {
       "source": "한국은행 ECOS",
@@ -48,12 +48,12 @@
   ],
   "items": [
     {
-      "id": "market-2f44da9d3164",
-      "title": "원/달러 환율(매매기준율) 1337.6원 (직전 대비 +0.4원)",
+      "id": "market-9593c1a9908d",
+      "title": "원/달러 환율(매매기준율) 1338.2원 (직전 대비 +0.6원)",
       "url": "https://ecos.bok.or.kr/#731Y001",
       "source": "한국은행 ECOS",
       "source_type": "market",
-      "published_at": "2026-12-22T15:00:00Z",
+      "published_at": "2026-12-23T15:00:00Z",
       "categories": [
         "fx"
       ],
@@ -64,11 +64,11 @@
       "counter_evidence": null,
       "change_condition": null,
       "value": {
-        "latest": 1337.6,
-        "previous": 1337.2,
-        "change": 0.4,
+        "latest": 1338.2,
+        "previous": 1337.6,
+        "change": 0.6,
         "unit": "원",
-        "date": "20261223",
+        "date": "20261224",
         "alert_threshold": 15.0
       }
     },
