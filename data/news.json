@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T06:16:56Z",
+  "generated_at": "2026-12-25T14:04:41Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
     },
     {
       "source": "한국은행 ECOS",
@@ -36,8 +36,9 @@
     },
     {
       "source": "한국투자증권",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "skipped": true,
+      "reason": "수집 시각 아님(KST 7시·15시만, 이전 값 유지)"
     },
     {
       "source": "FRED",
@@ -98,6 +99,31 @@
       }
     },
     {
+      "id": "market-04e60ebd67ab",
+      "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
+      "url": "https://ecos.bok.or.kr/#722Y001",
+      "source": "한국은행 ECOS",
+      "source_type": "market",
+      "published_at": "2026-12-22T15:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 5,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null,
+      "value": {
+        "latest": 3.25,
+        "previous": 3.25,
+        "change": 0.0,
+        "unit": "%",
+        "date": "20261223",
+        "alert_threshold": 0.25
+      }
+    },
+    {
       "id": "market-161aa2f209cb",
       "title": "WTI 원유 가격 86.64달러 (직전 대비 +2.17달러)",
       "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
@@ -121,31 +147,6 @@
         "date": "2026-12-22",
         "alert_threshold": 3.0,
         "indicator": "wti"
-      }
-    },
-    {
-      "id": "market-46248f1d6afb",
-      "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
-      "url": "https://ecos.bok.or.kr/#722Y001",
-      "source": "한국은행 ECOS",
-      "source_type": "market",
-      "published_at": "2026-12-21T15:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 5,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null,
-      "value": {
-        "latest": 3.25,
-        "previous": 3.25,
-        "change": 0.0,
-        "unit": "%",
-        "date": "20261222",
-        "alert_threshold": 0.25
       }
     },
     {
@@ -247,24 +248,6 @@
       "published_at": "2026-12-22T18:15:00Z",
       "categories": [
         "geopolitics",
-        "semis"
-      ],
-      "importance": 4,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-ad117483ee7a",
-      "title": "Lascesa della Corea : dallonda K - pop al dominio nei chip · Quotidiano Nazionale",
-      "url": "https://www.quotidiano.net/esteri/lascesa-della-corea-dallonda-k-pop-al-dominio-nei-chip-ptmw7ejh",
-      "source": "quotidiano.net",
-      "source_type": "news",
-      "published_at": "2026-12-22T06:30:00Z",
-      "categories": [
-        "fx",
         "semis"
       ],
       "importance": 4,
