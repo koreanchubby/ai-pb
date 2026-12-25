@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T23:31:26Z",
+  "generated_at": "2026-12-25T06:16:56Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": false,
-      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
+      "ok": true,
+      "count": 0
     },
     {
       "source": "한국은행 ECOS",
@@ -36,9 +36,8 @@
     },
     {
       "source": "한국투자증권",
-      "ok": false,
-      "skipped": true,
-      "reason": "수집 시각 아님(KST 7시·15시만, 이전 값 유지)"
+      "ok": true,
+      "count": 1
     },
     {
       "source": "FRED",
@@ -47,6 +46,32 @@
     }
   ],
   "items": [
+    {
+      "id": "market-150b83a67e79",
+      "title": "미국 10년물 국채금리 5.04% (직전 대비 +0.01%p)",
+      "url": "https://apiportal.koreainvestment.com/#Y0202",
+      "source": "한국투자증권",
+      "source_type": "market",
+      "published_at": "2026-12-24T00:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 5,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null,
+      "value": {
+        "latest": 5.04,
+        "previous": 5.03,
+        "change": 0.01,
+        "unit": "%",
+        "date": "2026-12-24",
+        "alert_threshold": 0.15,
+        "indicator": "us10y"
+      }
+    },
     {
       "id": "market-9593c1a9908d",
       "title": "원/달러 환율(매매기준율) 1338.2원 (직전 대비 +0.6원)",
@@ -96,32 +121,6 @@
         "date": "2026-12-22",
         "alert_threshold": 3.0,
         "indicator": "wti"
-      }
-    },
-    {
-      "id": "market-f791f621401c",
-      "title": "미국 10년물 국채금리 5.02% (직전 대비 0%p)",
-      "url": "https://apiportal.koreainvestment.com/#Y0202",
-      "source": "한국투자증권",
-      "source_type": "market",
-      "published_at": "2026-12-22T00:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 5,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null,
-      "value": {
-        "latest": 5.02,
-        "previous": 5.02,
-        "change": 0.0,
-        "unit": "%",
-        "date": "2026-12-22",
-        "alert_threshold": 0.15,
-        "indicator": "us10y"
       }
     },
     {
@@ -266,25 +265,6 @@
       "published_at": "2026-12-22T06:30:00Z",
       "categories": [
         "fx",
-        "semis"
-      ],
-      "importance": 4,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-4ca99a062d93",
-      "title": "[ 개장시황 ] 코스피 , 반도체 수출 규제 강화 · 美 국채금리 상승 부담에 약세 출발",
-      "url": "https://www.newspim.com/news/view/20261222000295",
-      "source": "newspim.com",
-      "source_type": "news",
-      "published_at": "2026-12-22T01:15:00Z",
-      "categories": [
-        "fx",
-        "rates",
         "semis"
       ],
       "importance": 4,
