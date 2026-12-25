@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T14:04:41Z",
+  "generated_at": "2026-12-25T19:55:12Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -212,42 +212,6 @@
       "published_at": "2026-12-23T14:30:00Z",
       "categories": [
         "oil",
-        "semis"
-      ],
-      "importance": 4,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c5cca26bded5",
-      "title": "Drops for Nvidia and other chip stocks threaten Wall Street 4 - day winning streak",
-      "url": "http://www.reflector.com/news/national/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/article_2eda43b2-b926-58af-b704-021bdd4b6321.html",
-      "source": "reflector.com",
-      "source_type": "news",
-      "published_at": "2026-12-22T18:15:00Z",
-      "categories": [
-        "oil",
-        "semis"
-      ],
-      "importance": 4,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-fa3c81f2ee42",
-      "title": "Apple Has Left Nvidia Behind in 2026 . Is the AI King Losing Its Crown ?",
-      "url": "https://www.aol.com/articles/apple-left-nvidia-behind-2026-173355000.html",
-      "source": "aol.com",
-      "source_type": "news",
-      "published_at": "2026-12-22T18:15:00Z",
-      "categories": [
-        "geopolitics",
         "semis"
       ],
       "importance": 4,
