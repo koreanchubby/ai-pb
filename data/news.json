@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T19:55:12Z",
+  "generated_at": "2026-12-26T06:04:58Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": false,
-      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
+      "ok": true,
+      "count": 3
     },
     {
       "source": "한국은행 ECOS",
@@ -37,8 +37,7 @@
     {
       "source": "한국투자증권",
       "ok": false,
-      "skipped": true,
-      "reason": "수집 시각 아님(KST 7시·15시만, 이전 값 유지)"
+      "reason": "URLError: <urlopen error timed out>"
     },
     {
       "source": "FRED",
@@ -215,6 +214,57 @@
         "semis"
       ],
       "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-5b83aadf69ab",
+      "title": "从1000点到2 . 5万点 ， 拆解印度股市30年增长逻辑 | 国际金融观察",
+      "url": "https://www.163.com/dy/article/LF0U0CBM0519DTSV.html",
+      "source": "163.com",
+      "source_type": "news",
+      "published_at": "2026-12-25T10:15:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-aaadae7d6727",
+      "title": "Ocakta gözler Fitch ve Moody  te ! İşte 2027  nin  not  takvimi",
+      "url": "https://www.turkiyegazetesi.com.tr/ekonomi/ocakta-gozler-fitch-ve-moodyste-iste-2027nin-not-takvimi-1838289",
+      "source": "turkiyegazetesi.com.tr",
+      "source_type": "news",
+      "published_at": "2026-12-25T10:15:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-54c2ecc8ecb7",
+      "title": "오늘 금가격 ( 금값 ) 하락 ... 국제 금시세는 올랐는데 왜 떨어졌나",
+      "url": "https://www.wikitree.co.kr/articles/1186413",
+      "source": "wikitree.co.kr",
+      "source_type": "news",
+      "published_at": "2026-12-25T10:15:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
