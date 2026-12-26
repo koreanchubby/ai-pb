@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T13:19:20Z",
+  "generated_at": "2026-12-26T18:55:20Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 17
+      "count": 6
     },
     {
       "source": "한국은행 ECOS",
@@ -150,6 +150,24 @@
       }
     },
     {
+      "id": "news-37f63afe4c56",
+      "title": "반도체 호황에 가려진 경제 리스크 … AI 수익성 · 글로벌 금리는  복병",
+      "url": "https://www.segye.com:443/newsView/20261225503178",
+      "source": "segye.com",
+      "source_type": "news",
+      "published_at": "2026-12-26T06:30:00Z",
+      "categories": [
+        "rates",
+        "semis"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
       "id": "news-7bec2e8b6114",
       "title": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
       "url": "http://www.batonrougepost.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
@@ -186,17 +204,16 @@
       "change_condition": null
     },
     {
-      "id": "news-a22a6bed8836",
-      "title": "뉴욕증시 프리뷰 , 美 PCE 물가 앞두고 선물 소폭 상승 … 반도체주 혼조 · 희토류주 급등",
-      "url": "https://www.newspim.com/news/view/20261223001340",
-      "source": "newspim.com",
+      "id": "news-78d24870adb5",
+      "title": "Менталитет неудачника . Почему советы Далио и Кийосаки мешают разбогатеть",
+      "url": "https://www.rbc.ru/education/01/09/2026/6a914e089a79475bf6d9d0a9",
+      "source": "rbc.ru",
       "source_type": "news",
-      "published_at": "2026-12-23T14:30:00Z",
+      "published_at": "2026-12-26T06:30:00Z",
       "categories": [
-        "oil",
-        "semis"
+        "rates"
       ],
-      "importance": 4,
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -204,17 +221,33 @@
       "change_condition": null
     },
     {
-      "id": "news-2870ff5af4f4",
-      "title": "World shares are mixed after chip stocks sank on Wall Street , while Brent crude falls 3 %",
-      "url": "https://www.sandiegouniontribune.com/2026/12/23/wall-street-chip-stocks-crude-prices/",
-      "source": "sandiegouniontribune.com",
+      "id": "news-476bd30d6e63",
+      "title": "세르비아 27일 대선 …  학생 후보  사이치치 당선 유력",
+      "url": "https://www.segye.com:443/newsView/20261226502719",
+      "source": "segye.com",
       "source_type": "news",
-      "published_at": "2026-12-23T14:30:00Z",
+      "published_at": "2026-12-26T06:30:00Z",
       "categories": [
-        "oil",
-        "semis"
+        "rates"
       ],
-      "importance": 4,
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f8994f244d54",
+      "title": "年终报道丨2026 ， 世界经济在变局中承压前行",
+      "url": "https://baijiahao.baidu.com/s?id=1885616290503897927",
+      "source": "baijiahao.baidu.com",
+      "source_type": "news",
+      "published_at": "2026-12-26T06:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -719,40 +752,6 @@
       "title": "Hapur Sankalp Rally : PM Modi highlights farmer welfare , fertiliser subsidy , trade deals ; targets Congress - SP over supply rumours",
       "url": "http://www.bangladeshsun.com/news/279521247/hapur-sankalp-rally-pm-modi-highlights-farmer-welfare-fertiliser-subsidy-trade-deals-targets-congress-sp-over-supply-rumours",
       "source": "bangladeshsun.com",
-      "source_type": "news",
-      "published_at": "2026-12-23T21:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-2cbdbae22ca3",
-      "title": "Jermenija u strahu od Rusije : Bombardovaće nas  Orešnicima !",
-      "url": "https://www.alo.rs/vesti/svet/17110774/jermenija-u-strahu-od-rusije-bombardovace-nas-oresnicima.html",
-      "source": "alo.rs",
-      "source_type": "news",
-      "published_at": "2026-12-23T21:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d464888d8ccc",
-      "title": "Geht nicht automatisch – Sozialhilfe wird gekürzt , wenn diese Schritte fehlen",
-      "url": "https://www.heute.at/s/sozialhilfe-wird-gekuerzt-wenn-diese-schritte-fehlen-120301320",
-      "source": "heute.at",
       "source_type": "news",
       "published_at": "2026-12-23T21:15:00Z",
       "categories": [
