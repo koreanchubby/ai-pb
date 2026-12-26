@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T06:04:58Z",
+  "generated_at": "2026-12-26T13:19:20Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 3
+      "count": 17
     },
     {
       "source": "한국은행 ECOS",
@@ -37,7 +37,8 @@
     {
       "source": "한국투자증권",
       "ok": false,
-      "reason": "URLError: <urlopen error timed out>"
+      "skipped": true,
+      "reason": "수집 시각 아님(KST 7시·15시만, 이전 값 유지)"
     },
     {
       "source": "FRED",
@@ -73,6 +74,31 @@
       }
     },
     {
+      "id": "market-fec52e05ec15",
+      "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
+      "url": "https://ecos.bok.or.kr/#722Y001",
+      "source": "한국은행 ECOS",
+      "source_type": "market",
+      "published_at": "2026-12-23T15:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 5,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null,
+      "value": {
+        "latest": 3.25,
+        "previous": 3.25,
+        "change": 0.0,
+        "unit": "%",
+        "date": "20261224",
+        "alert_threshold": 0.25
+      }
+    },
+    {
       "id": "market-9593c1a9908d",
       "title": "원/달러 환율(매매기준율) 1338.2원 (직전 대비 +0.6원)",
       "url": "https://ecos.bok.or.kr/#731Y001",
@@ -95,31 +121,6 @@
         "unit": "원",
         "date": "20261224",
         "alert_threshold": 15.0
-      }
-    },
-    {
-      "id": "market-04e60ebd67ab",
-      "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
-      "url": "https://ecos.bok.or.kr/#722Y001",
-      "source": "한국은행 ECOS",
-      "source_type": "market",
-      "published_at": "2026-12-22T15:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 5,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null,
-      "value": {
-        "latest": 3.25,
-        "previous": 3.25,
-        "change": 0.0,
-        "unit": "%",
-        "date": "20261223",
-        "alert_threshold": 0.25
       }
     },
     {
@@ -214,6 +215,227 @@
         "semis"
       ],
       "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-47d78f7613b5",
+      "title": "三星押注1 . 4nm ！ 组建专项团队 2027年启动试产线建设",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-26/doc-inkfmuam6571658.shtml",
+      "source": "finance.sina.com.cn",
+      "source_type": "news",
+      "published_at": "2026-12-26T06:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-881d8d75408c",
+      "title": "본주 85 % 까지 붙은 삼성전자우 … 개인은 담는데 기관은 왜 팔았나",
+      "url": "https://www.segye.com:443/newsView/20261225505656",
+      "source": "segye.com",
+      "source_type": "news",
+      "published_at": "2026-12-26T06:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-d7db47d6b84b",
+      "title": "Beyond tariffs : India next seafood revolution starts at the pond",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/beyond-tariffs-indias-next-seafood-revolution-starts-at-the-pond/article71856663.ece",
+      "source": "thehindubusinessline.com",
+      "source_type": "news",
+      "published_at": "2026-12-26T06:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-2eb59a674391",
+      "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+      "url": "https://www.kcci.com/article/trump-questions-suspected-russian-sabotage-serbia-blasts/74795019",
+      "source": "kcci.com",
+      "source_type": "news",
+      "published_at": "2026-12-26T06:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-2d62e311c2c4",
+      "title": "Households urged to seek out fixed deals ahead of January 1 energy price jump",
+      "url": "https://www.clactonandfrintongazette.co.uk/news/national/26847518.households-urged-seek-fixed-deals-ahead-january-1-energy-price-jump/",
+      "source": "clactonandfrintongazette.co.uk",
+      "source_type": "news",
+      "published_at": "2026-12-26T06:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-501abfeb8029",
+      "title": "Thế giới 2026 : Kinh tế toàn cầu và cuộc chuyển dịch những động lực tăng trưởng",
+      "url": "https://baotintuc.vn/kinh-te-toan-cau-va-cuoc-chuyen-dich-nhung-dong-luc-tang-truong-post1414149.html",
+      "source": "baotintuc.vn",
+      "source_type": "news",
+      "published_at": "2026-12-26T06:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-6de164882765",
+      "title": "МИД Молдавии заявил о подготовке к возможным ответным санкциям России",
+      "url": "https://news.mail.ru/politics/73620947/",
+      "source": "news.mail.ru",
+      "source_type": "news",
+      "published_at": "2026-12-26T06:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-e2cd9740934a",
+      "title": "Το 1982 μια μηχανή εκθρόνισε τους ισχυρούς του πλανήτη . Και ένα περιοδικό προέβλεψε όσα ζούμε σήμερα",
+      "url": "https://www.naftemporiki.gr/stories/2208307/to-1982-mia-michani-ekthronise-toys-ischyroys-toy-planiti-kai-ena-periodiko-proevlepse-osa-zoyme-simera/",
+      "source": "naftemporiki.gr",
+      "source_type": "news",
+      "published_at": "2026-12-26T06:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-4e59fbc07cd1",
+      "title": "Six new London plaques in 2026 which honour pioneers",
+      "url": "https://www.newsshopper.co.uk/news/26806331.six-new-london-plaques-2026-honour-pioneers/",
+      "source": "newsshopper.co.uk",
+      "source_type": "news",
+      "published_at": "2026-12-26T06:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-25c56ac7126c",
+      "title": "Глава МИД Молдавии заявил о подготовке страны к возможным ответным санкциям России РБК",
+      "url": "https://www.rbc.ru/rbcfreenews/6b2f47ed67b2efd52b310ff7",
+      "source": "rbc.ru",
+      "source_type": "news",
+      "published_at": "2026-12-26T06:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-11d1a8bab8ec",
+      "title": "Đạo luật Hiện đại hóa Kiểm soát Xuất khẩu 2026 :  Vòng kim cô  mới của Mỹ và phép thử sinh tử với chuỗi cung ứng toàn cầu",
+      "url": "https://baomoi.com/dao-luat-hien-dai-hoa-kiem-soat-xuat-khau-2026-vong-kim-co-moi-cua-my-va-phep-thu-sinh-tu-voi-chuoi-cung-ung-toan-cau-c56853591.epi",
+      "source": "baomoi.com",
+      "source_type": "news",
+      "published_at": "2026-12-26T06:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-3698b4578ae4",
+      "title": "一周新闻小测 ： 2026年12月26日",
+      "url": "http://www.ftchinese.com/interactive/ee654a42-b77b-4bb2-9a4c-d76d0c6c1bb0",
+      "source": "ftchinese.com",
+      "source_type": "news",
+      "published_at": "2026-12-26T06:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-3766ff059ac0",
+      "title": "G20서 전쟁 얘기 왜 꺼내나 … 푸틴 , 영국 총리에  뒤끝",
+      "url": "https://www.segye.com:443/newsView/20261226501929",
+      "source": "segye.com",
+      "source_type": "news",
+      "published_at": "2026-12-26T06:30:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -535,159 +757,6 @@
       "published_at": "2026-12-23T21:15:00Z",
       "categories": [
         "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-7c9daa9111c8",
-      "title": "Culture - Phantis",
-      "url": "https://wiki.phantis.com/index.php/Culture",
-      "source": "wiki.phantis.com",
-      "source_type": "news",
-      "published_at": "2026-12-23T21:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-0882d7457763",
-      "title": "Nur noch 380 Züchter : Waldecker Höhenvieh droht in Vergessenheit zu geraten",
-      "url": "https://www.wlz-online.de/waldeck/bad-arolsen/nur-noch-380-zuechter-waldecker-hoehenvieh-droht-in-vergessenheit-zu-geraten-94653281.html",
-      "source": "wlz-online.de",
-      "source_type": "news",
-      "published_at": "2026-12-23T21:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-638de8d6e637",
-      "title": "Voters Want an End to the Iran War . Why Are Democrats So Focused on China ?",
-      "url": "https://truthout.org/articles/voters-want-an-end-to-the-iran-war-why-are-democrats-so-focused-on-china/",
-      "source": "truthout.org",
-      "source_type": "news",
-      "published_at": "2026-12-23T21:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-3424b180e37d",
-      "title": "an appalling record of human rights abuses ....",
-      "url": "https://yourdemocracy.net/drupal/node/62317",
-      "source": "yourdemocracy.net",
-      "source_type": "news",
-      "published_at": "2026-12-23T21:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-43cc5917dbd1",
-      "title": "США инвестирует 100 млн долларов в госнедвижимость Украины",
-      "url": "https://novosti.ua/economic/amerikanskiy-fond-investiruet-100-mln-dollarov-v-gosnedvizhimost-ukrainy",
-      "source": "novosti.ua",
-      "source_type": "news",
-      "published_at": "2026-12-23T21:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-970535b15523",
-      "title": "CHRIS WALTERS / PASSAGES / Jeff Shero Nightbyrd",
-      "url": "https://www.theragblog.com/chris-walters-passages-jeff-shero-nightbyrd/",
-      "source": "theragblog.com",
-      "source_type": "news",
-      "published_at": "2026-12-23T21:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-5ef30afbc856",
-      "title": "У МВФ , попри транш , прогнозують скорочення економіки України у 2027 році Finance . ua",
-      "url": "https://news.finance.ua/ua/u-mvf-popry-transh-prohnozuyut-skorochennya-ekonomiky-ukrainy-u-2027-roci",
-      "source": "news.finance.ua",
-      "source_type": "news",
-      "published_at": "2026-12-23T21:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-6dafb70e3f32",
-      "title": "Krig i Ukraina : Hva betyr våpenhvilene ?",
-      "url": "https://www.vg.no/nyheter/i/4Ezgz9/krig-i-ukraina-hva-betyr-vaapenhvilene",
-      "source": "vg.no",
-      "source_type": "news",
-      "published_at": "2026-12-23T21:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a521e7e31b17",
-      "title": "Futures Suggest Wall Street To Open Mostly Up",
-      "url": "https://www.rttnews.com/story.aspx?Id=3725248",
-      "source": "rttnews.com",
-      "source_type": "news",
-      "published_at": "2026-12-23T14:30:00Z",
-      "categories": [
-        "oil"
       ],
       "importance": 3,
       "facts": null,
