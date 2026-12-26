@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T18:55:20Z",
+  "generated_at": "2026-12-26T22:50:12Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 6
+      "count": 15
     },
     {
       "source": "한국은행 ECOS",
@@ -37,8 +37,7 @@
     {
       "source": "한국투자증권",
       "ok": false,
-      "skipped": true,
-      "reason": "수집 시각 아님(KST 7시·15시만, 이전 값 유지)"
+      "reason": "URLError: <urlopen error timed out>"
     },
     {
       "source": "FRED",
@@ -150,6 +149,24 @@
       }
     },
     {
+      "id": "news-8a041e5910e7",
+      "title": "Trump to sign chip export bill but keep say on chip sales",
+      "url": "http://www.newyorktelegraph.com/news/279525153/trump-to-sign-chip-export-bill-but-keep-say-on-chip-sales",
+      "source": "newyorktelegraph.com",
+      "source_type": "news",
+      "published_at": "2026-12-26T22:30:00Z",
+      "categories": [
+        "geopolitics",
+        "semis"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
       "id": "news-37f63afe4c56",
       "title": "반도체 호황에 가려진 경제 리스크 … AI 수익성 · 글로벌 금리는  복병",
       "url": "https://www.segye.com:443/newsView/20261225503178",
@@ -168,17 +185,16 @@
       "change_condition": null
     },
     {
-      "id": "news-7bec2e8b6114",
-      "title": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
-      "url": "http://www.batonrougepost.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
-      "source": "batonrougepost.com",
+      "id": "news-5a87042d3a31",
+      "title": "Λούλα : Επιστροφή στο Νταβός έπειτα από δύο δεκαετίες",
+      "url": "https://www.sofokleousin.gr/epikairotita/diethni/loula-epistrofi-sto-ntavos-epeita-apo-dyo-dekaeties",
+      "source": "sofokleousin.gr",
       "source_type": "news",
-      "published_at": "2026-12-23T21:15:00Z",
+      "published_at": "2026-12-26T22:30:00Z",
       "categories": [
-        "semis",
         "geopolitics"
       ],
-      "importance": 4,
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -186,32 +202,14 @@
       "change_condition": null
     },
     {
-      "id": "news-5a95ea021744",
-      "title": "Asia fuel oil faces downside risk in early 2027 as supplies improve",
-      "url": "https://www.hydrocarbonprocessing.com/news/2026/12/asia-fuel-oil-faces-downside-risk-in-early-2027-as-supplies-improve/",
-      "source": "hydrocarbonprocessing.com",
+      "id": "news-eb4ec0883551",
+      "title": "GUEST VIEWPOINT : Who governs AI ? Restoring democracy in the age of big tech",
+      "url": "http://www.dailyrecordnews.com/opinion/guest-viewpoint-who-governs-ai-restoring-democracy-in-the-age-of-big-tech/article_fe23530e-23d0-4b13-bce1-741ee48e31f6.html",
+      "source": "dailyrecordnews.com",
       "source_type": "news",
-      "published_at": "2026-12-23T21:15:00Z",
+      "published_at": "2026-12-26T22:30:00Z",
       "categories": [
-        "geopolitics",
-        "oil"
-      ],
-      "importance": 4,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-78d24870adb5",
-      "title": "Менталитет неудачника . Почему советы Далио и Кийосаки мешают разбогатеть",
-      "url": "https://www.rbc.ru/education/01/09/2026/6a914e089a79475bf6d9d0a9",
-      "source": "rbc.ru",
-      "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
-      "categories": [
-        "rates"
+        "geopolitics"
       ],
       "importance": 3,
       "facts": null,
@@ -221,14 +219,14 @@
       "change_condition": null
     },
     {
-      "id": "news-476bd30d6e63",
-      "title": "세르비아 27일 대선 …  학생 후보  사이치치 당선 유력",
-      "url": "https://www.segye.com:443/newsView/20261226502719",
-      "source": "segye.com",
+      "id": "news-199b1e1dae74",
+      "title": "Tarifas tombam de 150 % para 20 %! Índia abre as portas ao vinho de Setúbal … mas há um travão escondido neste acordo !",
+      "url": "https://sapo.pt/artigo/tarifas-tombam-de-150-para-20-india-abre-as-portas-ao-vinho-de-setubal-mas-ha-um-travao-escondido-neste-acordo-6b303774425707e5abd4866b",
+      "source": "sapo.pt",
       "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
+      "published_at": "2026-12-26T22:30:00Z",
       "categories": [
-        "rates"
+        "geopolitics"
       ],
       "importance": 3,
       "facts": null,
@@ -238,48 +236,14 @@
       "change_condition": null
     },
     {
-      "id": "news-f8994f244d54",
-      "title": "年终报道丨2026 ， 世界经济在变局中承压前行",
-      "url": "https://baijiahao.baidu.com/s?id=1885616290503897927",
-      "source": "baijiahao.baidu.com",
+      "id": "news-56d55fbe7696",
+      "title": "Estados Unidos desplazó a China como principal destino de las exportaciones argentinas en 2026",
+      "url": "http://www.lanueva.com/nota/2026-12-26-14-53-0-estados-unidos-desplazo-a-china-como-principal-destino-de-las-exportaciones-argentinas-en-2026",
+      "source": "lanueva.com",
       "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
+      "published_at": "2026-12-26T22:30:00Z",
       "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-47d78f7613b5",
-      "title": "三星押注1 . 4nm ！ 组建专项团队 2027年启动试产线建设",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-26/doc-inkfmuam6571658.shtml",
-      "source": "finance.sina.com.cn",
-      "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-881d8d75408c",
-      "title": "본주 85 % 까지 붙은 삼성전자우 … 개인은 담는데 기관은 왜 팔았나",
-      "url": "https://www.segye.com:443/newsView/20261225505656",
-      "source": "segye.com",
-      "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
-      "categories": [
-        "semis"
+        "geopolitics"
       ],
       "importance": 3,
       "facts": null,
@@ -399,6 +363,91 @@
       "published_at": "2026-12-26T06:30:00Z",
       "categories": [
         "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-78d24870adb5",
+      "title": "Менталитет неудачника . Почему советы Далио и Кийосаки мешают разбогатеть",
+      "url": "https://www.rbc.ru/education/01/09/2026/6a914e089a79475bf6d9d0a9",
+      "source": "rbc.ru",
+      "source_type": "news",
+      "published_at": "2026-12-26T06:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-476bd30d6e63",
+      "title": "세르비아 27일 대선 …  학생 후보  사이치치 당선 유력",
+      "url": "https://www.segye.com:443/newsView/20261226502719",
+      "source": "segye.com",
+      "source_type": "news",
+      "published_at": "2026-12-26T06:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f8994f244d54",
+      "title": "年终报道丨2026 ， 世界经济在变局中承压前行",
+      "url": "https://baijiahao.baidu.com/s?id=1885616290503897927",
+      "source": "baijiahao.baidu.com",
+      "source_type": "news",
+      "published_at": "2026-12-26T06:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-47d78f7613b5",
+      "title": "三星押注1 . 4nm ！ 组建专项团队 2027年启动试产线建设",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-26/doc-inkfmuam6571658.shtml",
+      "source": "finance.sina.com.cn",
+      "source_type": "news",
+      "published_at": "2026-12-26T06:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-881d8d75408c",
+      "title": "본주 85 % 까지 붙은 삼성전자우 … 개인은 담는데 기관은 왜 팔았나",
+      "url": "https://www.segye.com:443/newsView/20261225505656",
+      "source": "segye.com",
+      "source_type": "news",
+      "published_at": "2026-12-26T06:30:00Z",
+      "categories": [
+        "semis"
       ],
       "importance": 3,
       "facts": null,
@@ -705,57 +754,6 @@
       "published_at": "2026-12-24T16:00:00Z",
       "categories": [
         "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-92b594e9f09c",
-      "title": "Singapore to Sue Megaspeed Over Chip Smuggling | NewsRadio 1370 AM & 92 . 9 FM WSPD",
-      "url": "https://wspd.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling/",
-      "source": "wspd.iheart.com",
-      "source_type": "news",
-      "published_at": "2026-12-24T16:00:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-deaddb3a6e3a",
-      "title": "השלכות המצור : איראן מגבשת תקציב בלי הכנסות מייצוא נפט",
-      "url": "https://www.ynet.co.il/news/article/hjadnjt117g",
-      "source": "ynet.co.il",
-      "source_type": "news",
-      "published_at": "2026-12-23T21:15:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-dc0280a7c586",
-      "title": "Hapur Sankalp Rally : PM Modi highlights farmer welfare , fertiliser subsidy , trade deals ; targets Congress - SP over supply rumours",
-      "url": "http://www.bangladeshsun.com/news/279521247/hapur-sankalp-rally-pm-modi-highlights-farmer-welfare-fertiliser-subsidy-trade-deals-targets-congress-sp-over-supply-rumours",
-      "source": "bangladeshsun.com",
-      "source_type": "news",
-      "published_at": "2026-12-23T21:15:00Z",
-      "categories": [
-        "geopolitics"
       ],
       "importance": 3,
       "facts": null,
