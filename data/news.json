@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T10:26:18Z",
+  "generated_at": "2026-12-27T17:24:40Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -150,6 +150,24 @@
       }
     },
     {
+      "id": "news-f90d769ae80a",
+      "title": "IRGC Christmas message shatters anti - Iran propaganda , calls out Washington war - driven agenda",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/27/784195/irgcs-christmas-message-shatters-anti-iran-propaganda-and-calls-out-washingtons-war-driven-agenda",
+      "source": "presstv.co.uk",
+      "source_type": "news",
+      "published_at": "2026-12-27T16:00:00Z",
+      "categories": [
+        "oil",
+        "geopolitics"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
       "id": "news-8a041e5910e7",
       "title": "Trump to sign chip export bill but keep say on chip sales",
       "url": "http://www.newyorktelegraph.com/news/279525153/trump-to-sign-chip-export-bill-but-keep-say-on-chip-sales",
@@ -179,6 +197,244 @@
         "semis"
       ],
       "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-076feae7ee5c",
+      "title": "Energiekrise : Strom kaum teurer , Heizöl stark – Ember",
+      "url": "https://www.tierwelt.ch/artikel/natur-umwelt/energiekrise-strom-wurde-in-der-eu-kaum-teurer-heizoel-stark",
+      "source": "tierwelt.ch",
+      "source_type": "news",
+      "published_at": "2026-12-27T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-d9b922a4aa8e",
+      "title": "El colón se apreció 30 % en 4 años frente al dólar y supera a otras monedas de la región y del mundo",
+      "url": "https://www.elfinancierocr.com/finanzas/el-colon-se-aprecio-30-en-4-anos-frente-al-dolar-y/ALWPORMA6BCFJIQAJWXAMAEYNQ/story/",
+      "source": "elfinancierocr.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-43b6a5706c17",
+      "title": "Quem manda na Venezuela ?",
+      "url": "https://www.esquerda.net/artigo/quem-manda-na-venezuela/99775",
+      "source": "esquerda.net",
+      "source_type": "news",
+      "published_at": "2026-12-27T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-3cd21cb6f494",
+      "title": "Iraq appoints new military commanders amid tensions with Shia militia",
+      "url": "https://cyprus-mail.com/2026/12/27/iraq-appoints-new-military-commanders-amid-tensions-with-shia-militia",
+      "source": "cyprus-mail.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1efaea8e7e06",
+      "title": "Cuba , democratici e repubblicani frenano Trump : nessun attacco senza il voto del Congresso . Lui deciderà entro 2 settimane",
+      "url": "https://www.notiziegeopolitiche.net/cuba-democratici-e-repubblicani-frenano-trump-nessun-attacco-senza-il-voto-del-congresso-lui-decidera-entro-2-settimane/",
+      "source": "notiziegeopolitiche.net",
+      "source_type": "news",
+      "published_at": "2026-12-27T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-0726ca9014f5",
+      "title": "Зрителите съсипаха от критика  Под прикритие",
+      "url": "https://www.burgas24.bg/novini/interesno/Zritelite-susipaha-ot-kritika-Pod-prikritie-3078063",
+      "source": "burgas24.bg",
+      "source_type": "news",
+      "published_at": "2026-12-27T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1df11e6b7c45",
+      "title": "Two tankers suffer explosions in Hormuz ; IRGC Navy warns against unauthorized passage",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/27/784190/two-tankers-suffer-explosions-in-hormuz-irgc-navy-warns-against-unauthorized-passage",
+      "source": "presstv.co.uk",
+      "source_type": "news",
+      "published_at": "2026-12-27T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-8969ef8826da",
+      "title": "The key milestones coming down the pipe in 2027 for Canada energy patch",
+      "url": "https://toronto.citynews.ca/2026/12/27/the-key-milestones-coming-down-the-pipe-in-2027-for-canadas-energy-patch/",
+      "source": "toronto.citynews.ca",
+      "source_type": "news",
+      "published_at": "2026-12-27T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-fc6bc7fc1c7b",
+      "title": "קצין שב  ס הכה באכזריות אסיר ששכב על הרצפה - וייכנס לכלא",
+      "url": "https://www.srugim.co.il/101020099-%D7%A7%D7%A6%D7%99%D7%9F-%D7%A9%D7%91%D7%A1-%D7%94%D7%9B%D7%94-%D7%91%D7%90%D7%9B%D7%96%D7%A8%D7%99%D7%95%D7%AA-%D7%90%D7%A1%D7%99%D7%A8-%D7%A9%D7%A9%D7%9B%D7%91-%D7%A2%D7%9C-%D7%94%D7%A8%D7%A6%D7%A4%D7%94",
+      "source": "srugim.co.il",
+      "source_type": "news",
+      "published_at": "2026-12-27T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-88259fff2628",
+      "title": "قانون الضمان … أمّا المراد فهو الضَّبّان ! | كتاب عمون",
+      "url": "https://www.ammonnews.net/article/1055248",
+      "source": "ammonnews.net",
+      "source_type": "news",
+      "published_at": "2026-12-27T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-5d4478a306ff",
+      "title": "UNCTAD : Higher Borrowing , Investment Costs Among Five Potential Economic Risks to Shape Global Economy in 2027 – THISDAYLIVE",
+      "url": "https://www.thisdaylive.com/2026/12/27/unctad-higher-borrowing-investment-costs-among-five-potential-economic-risks-to-shape-global-economy-in-2027/",
+      "source": "thisdaylive.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-66e8694a6b22",
+      "title": "The Return of the People",
+      "url": "https://www.morungexpress.com/the-return-of-the-people",
+      "source": "morungexpress.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-d64a3ab20130",
+      "title": "العراق يعتمد سياسة تسويقية جديدة لضمان استمرار تصدير النفط | اقتصاد",
+      "url": "https://www.ammonnews.net/article/1055277",
+      "source": "ammonnews.net",
+      "source_type": "news",
+      "published_at": "2026-12-27T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-ba346d35f648",
+      "title": "Inflation , forex reserve pressures to test RBI in 2027 , say experts",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/inflation-forex-reserve-pressures-to-test-rbi-in-2027-say-experts/article71862159.ece",
+      "source": "thehindubusinessline.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T16:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -498,261 +754,6 @@
       "source": "lanueva.com",
       "source_type": "news",
       "published_at": "2026-12-26T22:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d7db47d6b84b",
-      "title": "Beyond tariffs : India next seafood revolution starts at the pond",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/beyond-tariffs-indias-next-seafood-revolution-starts-at-the-pond/article71856663.ece",
-      "source": "thehindubusinessline.com",
-      "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-2eb59a674391",
-      "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
-      "url": "https://www.kcci.com/article/trump-questions-suspected-russian-sabotage-serbia-blasts/74795019",
-      "source": "kcci.com",
-      "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-2d62e311c2c4",
-      "title": "Households urged to seek out fixed deals ahead of January 1 energy price jump",
-      "url": "https://www.clactonandfrintongazette.co.uk/news/national/26847518.households-urged-seek-fixed-deals-ahead-january-1-energy-price-jump/",
-      "source": "clactonandfrintongazette.co.uk",
-      "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-501abfeb8029",
-      "title": "Thế giới 2026 : Kinh tế toàn cầu và cuộc chuyển dịch những động lực tăng trưởng",
-      "url": "https://baotintuc.vn/kinh-te-toan-cau-va-cuoc-chuyen-dich-nhung-dong-luc-tang-truong-post1414149.html",
-      "source": "baotintuc.vn",
-      "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-6de164882765",
-      "title": "МИД Молдавии заявил о подготовке к возможным ответным санкциям России",
-      "url": "https://news.mail.ru/politics/73620947/",
-      "source": "news.mail.ru",
-      "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-e2cd9740934a",
-      "title": "Το 1982 μια μηχανή εκθρόνισε τους ισχυρούς του πλανήτη . Και ένα περιοδικό προέβλεψε όσα ζούμε σήμερα",
-      "url": "https://www.naftemporiki.gr/stories/2208307/to-1982-mia-michani-ekthronise-toys-ischyroys-toy-planiti-kai-ena-periodiko-proevlepse-osa-zoyme-simera/",
-      "source": "naftemporiki.gr",
-      "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-4e59fbc07cd1",
-      "title": "Six new London plaques in 2026 which honour pioneers",
-      "url": "https://www.newsshopper.co.uk/news/26806331.six-new-london-plaques-2026-honour-pioneers/",
-      "source": "newsshopper.co.uk",
-      "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-78d24870adb5",
-      "title": "Менталитет неудачника . Почему советы Далио и Кийосаки мешают разбогатеть",
-      "url": "https://www.rbc.ru/education/01/09/2026/6a914e089a79475bf6d9d0a9",
-      "source": "rbc.ru",
-      "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-476bd30d6e63",
-      "title": "세르비아 27일 대선 …  학생 후보  사이치치 당선 유력",
-      "url": "https://www.segye.com:443/newsView/20261226502719",
-      "source": "segye.com",
-      "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f8994f244d54",
-      "title": "年终报道丨2026 ， 世界经济在变局中承压前行",
-      "url": "https://baijiahao.baidu.com/s?id=1885616290503897927",
-      "source": "baijiahao.baidu.com",
-      "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-47d78f7613b5",
-      "title": "三星押注1 . 4nm ！ 组建专项团队 2027年启动试产线建设",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-26/doc-inkfmuam6571658.shtml",
-      "source": "finance.sina.com.cn",
-      "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-881d8d75408c",
-      "title": "본주 85 % 까지 붙은 삼성전자우 … 개인은 담는데 기관은 왜 팔았나",
-      "url": "https://www.segye.com:443/newsView/20261225505656",
-      "source": "segye.com",
-      "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-25c56ac7126c",
-      "title": "Глава МИД Молдавии заявил о подготовке страны к возможным ответным санкциям России РБК",
-      "url": "https://www.rbc.ru/rbcfreenews/6b2f47ed67b2efd52b310ff7",
-      "source": "rbc.ru",
-      "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-11d1a8bab8ec",
-      "title": "Đạo luật Hiện đại hóa Kiểm soát Xuất khẩu 2026 :  Vòng kim cô  mới của Mỹ và phép thử sinh tử với chuỗi cung ứng toàn cầu",
-      "url": "https://baomoi.com/dao-luat-hien-dai-hoa-kiem-soat-xuat-khau-2026-vong-kim-co-moi-cua-my-va-phep-thu-sinh-tu-voi-chuoi-cung-ung-toan-cau-c56853591.epi",
-      "source": "baomoi.com",
-      "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-3698b4578ae4",
-      "title": "一周新闻小测 ： 2026年12月26日",
-      "url": "http://www.ftchinese.com/interactive/ee654a42-b77b-4bb2-9a4c-d76d0c6c1bb0",
-      "source": "ftchinese.com",
-      "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
       "categories": [
         "geopolitics"
       ],
