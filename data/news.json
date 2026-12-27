@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T17:24:40Z",
+  "generated_at": "2026-12-27T22:24:05Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -36,9 +36,8 @@
     },
     {
       "source": "한국투자증권",
-      "ok": false,
-      "skipped": true,
-      "reason": "수집 시각 아님(KST 7시·15시만, 이전 값 유지)"
+      "ok": true,
+      "count": 1
     },
     {
       "source": "FRED",
@@ -197,6 +196,261 @@
         "semis"
       ],
       "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-02890c2a577e",
+      "title": "Invest long term in equities ; let specialists do the job : Anand Rathi",
+      "url": "https://www.business-standard.com/markets/interviews/invest-long-term-in-equities-let-specialists-do-the-job-anand-rathi-126122700295_1.html",
+      "source": "business-standard.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T21:45:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-749e78916f29",
+      "title": "Dólar en 2026 : casi todas las monedas perdieron , pero en Argentina la inflación volvió a disparar el carry trade",
+      "url": "https://www.rionegro.com.ar/economia/dolar-en-2026-casi-todas-las-monedas-perdieron-pero-en-argentina-la-inflacion-volvio-a-disparar-el-carry-trade-4850137/",
+      "source": "rionegro.com.ar",
+      "source_type": "news",
+      "published_at": "2026-12-27T21:15:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7127810ed290",
+      "title": "Σερβία : Ο « καθηγητής » των φοιτητών κερδίζει την προεδρία - Ο Σάιτσιτς και η επόμενη μέρα",
+      "url": "https://www.newsbomb.gr/kosmos/story/1786015/servia-o-kathigitis-ton-foititon-kerdizei-tin-proedria-o-alximistis-saitsits-kai-i-epomeni-mera",
+      "source": "newsbomb.gr",
+      "source_type": "news",
+      "published_at": "2026-12-27T21:15:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-dcba62e4622f",
+      "title": "每经专访瑞银财富管理投资总监办公室李萌博士 ： 美债收益率或已处峰值 ， 2027年AI资本开支若放缓将间接利好黄金 _ 东方财富网",
+      "url": "https://finance.eastmoney.com/a/202612283965311961.html",
+      "source": "finance.eastmoney.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T21:15:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-e0dff78d103f",
+      "title": "10 Monthly Dividend Stocks That Pay $730+ Per Month",
+      "url": "https://www.insidermonkey.com/news/10-monthly-dividend-stocks-that-pay-730-per-month-1881950/",
+      "source": "insidermonkey.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T21:15:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-d6bc871faf16",
+      "title": "한은 기준금리 0 . 75 % P 올려 … 자영업자 年이자 5 . 8조 증가  ｜동아일보",
+      "url": "https://www.donga.com/news/Economy/article/all/20261228/135273323/2",
+      "source": "donga.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T20:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7f4efc30c618",
+      "title": "코로나때가 더 나아  대출 연체율 최고 , 투잡 뛰는 자영업자들｜동아일보",
+      "url": "https://www.donga.com/news/Economy/article/all/20261228/135273326/2",
+      "source": "donga.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T20:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-5523cfcbc58b",
+      "title": "Gold : Steuert aufs schwächste Jahr seit 2013 zu",
+      "url": "https://www.boerse-express.com/news/articles/gold-steuert-aufs-schwaechste-jahr-seit-2013-zu-974706",
+      "source": "boerse-express.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T19:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-da2b722aecf9",
+      "title": "이언주  한국은행 이전 , 강제할 수 없는 노릇",
+      "url": "https://www.munhwa.com:443/article/11641500",
+      "source": "munhwa.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T18:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-bb7ca7e69bc4",
+      "title": "U . S . Stock Market : S & P 500 , Nasdaq , Dow Jones set to be driven by key factors on last Monday of 2026 , check Wall Street outlook for January , 2027",
+      "url": "https://economictimes.indiatimes.com/world/business/u-s-stock-market-sp-500-nasdaq-dow-jones-set-to-be-driven-by-key-factors-on-last-monday-of-2026-check-wall-street-outlook-for-january-2027/articleshow/137086486.cms",
+      "source": "economictimes.indiatimes.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T17:45:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-c6cce1a85ca5",
+      "title": "天风证券策略首席分析师吴开达前瞻2027年 ： 流动性为王 ， 紧扣  红利防御 、 成长搏弹性  两大主线 _ 东方财富网",
+      "url": "https://finance.eastmoney.com/a/202612283965315091.html",
+      "source": "finance.eastmoney.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T17:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-163a9ae0795e",
+      "title": "长江证券宏观研究首席分析师宋筱筱前瞻2027年 ： 利率债具配置价值 ， 权益机会逐步显现 ， 黄金短空长多 _ 东方财富网",
+      "url": "https://finance.eastmoney.com/a/202612283965315710.html",
+      "source": "finance.eastmoney.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T17:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-bf868db4266d",
+      "title": "Αγορές : Χάσμα χιλιάδων μονάδων στις προβλέψεις του 2027 - Τι οπλίζει τους ταύρους , τι φοβίζει τις αρκούδες",
+      "url": "https://www.naftemporiki.gr/finance/markets/2208454/agores-chasma-chiliadon-monadon-stis-provlepseis-toy-2027-ti-oplizei-toys-tayroys-ti-fovizei-tis-arkoydes/",
+      "source": "naftemporiki.gr",
+      "source_type": "news",
+      "published_at": "2026-12-27T17:15:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-567c33e1f551",
+      "title": "Calendário econômico da semana tem IGP - M , desemprego e dados fiscais",
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/igp-m-desemprego-ano-novo-e-contas-publicas-encerram-o-calendario-economico-de-2026/",
+      "source": "estadao.com.br",
+      "source_type": "news",
+      "published_at": "2026-12-27T17:15:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-0c51402dad99",
+      "title": "有色金属2027年投资展望 ： 紧缩尾声渐近 ， 供给端重掌定价权",
+      "url": "https://www.nbd.com.cn/articles/2026-12-21/4683572.html",
+      "source": "nbd.com.cn",
+      "source_type": "news",
+      "published_at": "2026-12-27T17:15:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -501,261 +755,6 @@
       "published_at": "2026-12-27T10:00:00Z",
       "categories": [
         "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-88dbc4a20904",
-      "title": "حذف درآمد صادرات نفت از بودجه ۱۴۰۶ ؛ دولت ۹۰۰ همت استقراض از بانک مرکزی پیش‌بینی کرد",
-      "url": "https://www.radiofarda.com/a/iran-oil-budget/33928599.html",
-      "source": "radiofarda.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T10:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-2a4102c10a89",
-      "title": "В Рязани состоялись ёлки главы администрации для одаренных детей , детей под опекой и находящихся в трудной жизненной ситуации",
-      "url": "https://rv-ryazan.ru/v-ryazani-sostoyalis-yolki-glavy-administracii-dlya-odarennyx-detej-detej-pod-opekoj-i-naxodyashhixsya-v-trudnoj-zhiznennoj-situacii/",
-      "source": "rv-ryazan.ru",
-      "source_type": "news",
-      "published_at": "2026-12-27T10:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-6849d7915751",
-      "title": "感群众冷暖 知城市发展 ！ 盘点这一年菏泽发展的活力与温度",
-      "url": "https://baijiahao.baidu.com/s?id=1885721553076566808",
-      "source": "baijiahao.baidu.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T10:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-bb8eeb803fe3",
-      "title": "Bộ Công Thương rà soát quy hoạch hạ tầng xăng dầu , khí đốt , bảo đảm an ninh năng lượng",
-      "url": "https://thanhtra.com.vn/dau-tu-72A9E3223/bo-cong-thuong-ra-soat-quy-hoach-ha-tang-xang-dau-khi-dot-bao-dam-an-ninh-nang-luong-45d33739b.html",
-      "source": "thanhtra.com.vn",
-      "source_type": "news",
-      "published_at": "2026-12-27T10:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-6039dde968ae",
-      "title": "Цветок для ленивого сада , который превращает обычную клумбу в роскошь",
-      "url": "https://www.pravda.ru/news/gardening/2467777-rudbeckia-care-and-varieties/",
-      "source": "pravda.ru",
-      "source_type": "news",
-      "published_at": "2026-12-27T10:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-99aa5056ad40",
-      "title": "One dead , BGB vehicles set ablaze , Padma Bridge traffic halted as Awami League violence hits Faridpur",
-      "url": "http://www.southeastasiapost.com/news/279527520/one-dead-bgb-vehicles-set-ablaze-padma-bridge-traffic-halted-as-awami-league-violence-hits-faridpur",
-      "source": "southeastasiapost.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T10:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-cf22c8d16dbd",
-      "title": "Brasil amplia exportaes à China e supera impactos do tarifaço de Trump",
-      "url": "https://www.brasil247.com/economia/brasil-amplia-exportacoes-a-china-e-supera-impactos-do-tarifaco-de-trump/",
-      "source": "brasil247.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T09:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1436bb35f409",
-      "title": "Moravskoslezské novinky - Komentáře - 35 . výročí pádu Sovětského svazu",
-      "url": "https://www.moravskoslezskenovinky.cz/sloupky/35-vyroci-padu-sovetskeho-svazu/",
-      "source": "moravskoslezskenovinky.cz",
-      "source_type": "news",
-      "published_at": "2026-12-27T09:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a4ecddcfff70",
-      "title": "前11月规上工业企业利润同比增长14 . 8 %， 医疗细分赛道高速增长 、 采矿业利润增长38 . 3 %",
-      "url": "https://www.nbd.com.cn/articles/2026-12-27/4688335.html",
-      "source": "nbd.com.cn",
-      "source_type": "news",
-      "published_at": "2026-12-27T09:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-dc7df08a75eb",
-      "title": "साल के आखिरी हफ्ते में  सैंटा - रैली  की उम्मीद : विदेशी निवेश और कच्चे तेल समेत 5 फैक्टर तय करेंगे चाल ; इस साल 3 % गिरे सेंसेक्स - निफ्टी - Sensex Nifty Market Outlook",
-      "url": "https://www.bhaskar.com/g/business/news/sensex-nifty-market-outlook-2026-santa-rally-investor-tips-140114290.html",
-      "source": "bhaskar.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T09:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-e52f5db813ee",
-      "title": "Emtia piyasasında bu hafta ürün bazlı ayrışma öne çıktı , altın geriledi",
-      "url": "https://www.haberler.com/ekonomi/emtia-piyasasinda-bu-hafta-urun-bazli-ayrisma-one-20565650-haberi/",
-      "source": "haberler.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T09:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-5a87042d3a31",
-      "title": "Λούλα : Επιστροφή στο Νταβός έπειτα από δύο δεκαετίες",
-      "url": "https://www.sofokleousin.gr/epikairotita/diethni/loula-epistrofi-sto-ntavos-epeita-apo-dyo-dekaeties",
-      "source": "sofokleousin.gr",
-      "source_type": "news",
-      "published_at": "2026-12-26T22:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-eb4ec0883551",
-      "title": "GUEST VIEWPOINT : Who governs AI ? Restoring democracy in the age of big tech",
-      "url": "http://www.dailyrecordnews.com/opinion/guest-viewpoint-who-governs-ai-restoring-democracy-in-the-age-of-big-tech/article_fe23530e-23d0-4b13-bce1-741ee48e31f6.html",
-      "source": "dailyrecordnews.com",
-      "source_type": "news",
-      "published_at": "2026-12-26T22:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-199b1e1dae74",
-      "title": "Tarifas tombam de 150 % para 20 %! Índia abre as portas ao vinho de Setúbal … mas há um travão escondido neste acordo !",
-      "url": "https://sapo.pt/artigo/tarifas-tombam-de-150-para-20-india-abre-as-portas-ao-vinho-de-setubal-mas-ha-um-travao-escondido-neste-acordo-6b303774425707e5abd4866b",
-      "source": "sapo.pt",
-      "source_type": "news",
-      "published_at": "2026-12-26T22:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-56d55fbe7696",
-      "title": "Estados Unidos desplazó a China como principal destino de las exportaciones argentinas en 2026",
-      "url": "http://www.lanueva.com/nota/2026-12-26-14-53-0-estados-unidos-desplazo-a-china-como-principal-destino-de-las-exportaciones-argentinas-en-2026",
-      "source": "lanueva.com",
-      "source_type": "news",
-      "published_at": "2026-12-26T22:30:00Z",
-      "categories": [
-        "geopolitics"
       ],
       "importance": 3,
       "facts": null,
