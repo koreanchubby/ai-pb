@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T02:39:11Z",
+  "generated_at": "2026-12-27T10:26:18Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": false,
-      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
+      "ok": true,
+      "count": 15
     },
     {
       "source": "한국은행 ECOS",
@@ -47,6 +47,31 @@
     }
   ],
   "items": [
+    {
+      "id": "market-71f61457ccf7",
+      "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
+      "url": "https://ecos.bok.or.kr/#722Y001",
+      "source": "한국은행 ECOS",
+      "source_type": "market",
+      "published_at": "2026-12-24T15:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 5,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null,
+      "value": {
+        "latest": 3.25,
+        "previous": 3.25,
+        "change": 0.0,
+        "unit": "%",
+        "date": "20261225",
+        "alert_threshold": 0.25
+      }
+    },
     {
       "id": "market-150b83a67e79",
       "title": "미국 10년물 국채금리 5.04% (직전 대비 +0.01%p)",
@@ -71,31 +96,6 @@
         "date": "2026-12-24",
         "alert_threshold": 0.15,
         "indicator": "us10y"
-      }
-    },
-    {
-      "id": "market-fec52e05ec15",
-      "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
-      "url": "https://ecos.bok.or.kr/#722Y001",
-      "source": "한국은행 ECOS",
-      "source_type": "market",
-      "published_at": "2026-12-23T15:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 5,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null,
-      "value": {
-        "latest": 3.25,
-        "previous": 3.25,
-        "change": 0.0,
-        "unit": "%",
-        "date": "20261224",
-        "alert_threshold": 0.25
       }
     },
     {
@@ -179,6 +179,261 @@
         "semis"
       ],
       "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-13c09ba0210e",
+      "title": "İranda neftin bu cür satışı dayandırılır",
+      "url": "https://musavat.com/news/iranda-neftin-bu-cur-satisi-dayandirilir_1315878.html",
+      "source": "musavat.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T10:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-053c61dedfda",
+      "title": "Tension reported across Bangladesh as Hasina stays firm on threat to return",
+      "url": "http://www.southeastasiapost.com/news/279527246/tension-reported-across-bangladesh-as-hasina-stays-firm-on-threat-to-return",
+      "source": "southeastasiapost.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T10:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-10f9a1caa303",
+      "title": "Mideast seeks way out of turmoil",
+      "url": "https://pmnewsnigeria.com/2026/12/27/mideast-seeks-way-out-of-turmoil/",
+      "source": "pmnewsnigeria.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T10:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-582791236c45",
+      "title": "Seriously rude joke that made the late Queen  shriek with laughter",
+      "url": "https://www.express.co.uk/news/royal/2276512/seriously-rude-joke-made-late",
+      "source": "express.co.uk",
+      "source_type": "news",
+      "published_at": "2026-12-27T10:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-88dbc4a20904",
+      "title": "حذف درآمد صادرات نفت از بودجه ۱۴۰۶ ؛ دولت ۹۰۰ همت استقراض از بانک مرکزی پیش‌بینی کرد",
+      "url": "https://www.radiofarda.com/a/iran-oil-budget/33928599.html",
+      "source": "radiofarda.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T10:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-2a4102c10a89",
+      "title": "В Рязани состоялись ёлки главы администрации для одаренных детей , детей под опекой и находящихся в трудной жизненной ситуации",
+      "url": "https://rv-ryazan.ru/v-ryazani-sostoyalis-yolki-glavy-administracii-dlya-odarennyx-detej-detej-pod-opekoj-i-naxodyashhixsya-v-trudnoj-zhiznennoj-situacii/",
+      "source": "rv-ryazan.ru",
+      "source_type": "news",
+      "published_at": "2026-12-27T10:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-6849d7915751",
+      "title": "感群众冷暖 知城市发展 ！ 盘点这一年菏泽发展的活力与温度",
+      "url": "https://baijiahao.baidu.com/s?id=1885721553076566808",
+      "source": "baijiahao.baidu.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T10:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-bb8eeb803fe3",
+      "title": "Bộ Công Thương rà soát quy hoạch hạ tầng xăng dầu , khí đốt , bảo đảm an ninh năng lượng",
+      "url": "https://thanhtra.com.vn/dau-tu-72A9E3223/bo-cong-thuong-ra-soat-quy-hoach-ha-tang-xang-dau-khi-dot-bao-dam-an-ninh-nang-luong-45d33739b.html",
+      "source": "thanhtra.com.vn",
+      "source_type": "news",
+      "published_at": "2026-12-27T10:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-6039dde968ae",
+      "title": "Цветок для ленивого сада , который превращает обычную клумбу в роскошь",
+      "url": "https://www.pravda.ru/news/gardening/2467777-rudbeckia-care-and-varieties/",
+      "source": "pravda.ru",
+      "source_type": "news",
+      "published_at": "2026-12-27T10:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-99aa5056ad40",
+      "title": "One dead , BGB vehicles set ablaze , Padma Bridge traffic halted as Awami League violence hits Faridpur",
+      "url": "http://www.southeastasiapost.com/news/279527520/one-dead-bgb-vehicles-set-ablaze-padma-bridge-traffic-halted-as-awami-league-violence-hits-faridpur",
+      "source": "southeastasiapost.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T10:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-cf22c8d16dbd",
+      "title": "Brasil amplia exportaes à China e supera impactos do tarifaço de Trump",
+      "url": "https://www.brasil247.com/economia/brasil-amplia-exportacoes-a-china-e-supera-impactos-do-tarifaco-de-trump/",
+      "source": "brasil247.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T09:45:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1436bb35f409",
+      "title": "Moravskoslezské novinky - Komentáře - 35 . výročí pádu Sovětského svazu",
+      "url": "https://www.moravskoslezskenovinky.cz/sloupky/35-vyroci-padu-sovetskeho-svazu/",
+      "source": "moravskoslezskenovinky.cz",
+      "source_type": "news",
+      "published_at": "2026-12-27T09:45:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a4ecddcfff70",
+      "title": "前11月规上工业企业利润同比增长14 . 8 %， 医疗细分赛道高速增长 、 采矿业利润增长38 . 3 %",
+      "url": "https://www.nbd.com.cn/articles/2026-12-27/4688335.html",
+      "source": "nbd.com.cn",
+      "source_type": "news",
+      "published_at": "2026-12-27T09:45:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-dc7df08a75eb",
+      "title": "साल के आखिरी हफ्ते में  सैंटा - रैली  की उम्मीद : विदेशी निवेश और कच्चे तेल समेत 5 फैक्टर तय करेंगे चाल ; इस साल 3 % गिरे सेंसेक्स - निफ्टी - Sensex Nifty Market Outlook",
+      "url": "https://www.bhaskar.com/g/business/news/sensex-nifty-market-outlook-2026-santa-rally-investor-tips-140114290.html",
+      "source": "bhaskar.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T09:45:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-e52f5db813ee",
+      "title": "Emtia piyasasında bu hafta ürün bazlı ayrışma öne çıktı , altın geriledi",
+      "url": "https://www.haberler.com/ekonomi/emtia-piyasasinda-bu-hafta-urun-bazli-ayrisma-one-20565650-haberi/",
+      "source": "haberler.com",
+      "source_type": "news",
+      "published_at": "2026-12-27T09:45:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -500,261 +755,6 @@
       "published_at": "2026-12-26T06:30:00Z",
       "categories": [
         "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-3766ff059ac0",
-      "title": "G20서 전쟁 얘기 왜 꺼내나 … 푸틴 , 영국 총리에  뒤끝",
-      "url": "https://www.segye.com:443/newsView/20261226501929",
-      "source": "segye.com",
-      "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
-      "categories": [
-        "geopolitics"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-5b83aadf69ab",
-      "title": "从1000点到2 . 5万点 ， 拆解印度股市30年增长逻辑 | 国际金融观察",
-      "url": "https://www.163.com/dy/article/LF0U0CBM0519DTSV.html",
-      "source": "163.com",
-      "source_type": "news",
-      "published_at": "2026-12-25T10:15:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-aaadae7d6727",
-      "title": "Ocakta gözler Fitch ve Moody  te ! İşte 2027  nin  not  takvimi",
-      "url": "https://www.turkiyegazetesi.com.tr/ekonomi/ocakta-gozler-fitch-ve-moodyste-iste-2027nin-not-takvimi-1838289",
-      "source": "turkiyegazetesi.com.tr",
-      "source_type": "news",
-      "published_at": "2026-12-25T10:15:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-54c2ecc8ecb7",
-      "title": "오늘 금가격 ( 금값 ) 하락 ... 국제 금시세는 올랐는데 왜 떨어졌나",
-      "url": "https://www.wikitree.co.kr/articles/1186413",
-      "source": "wikitree.co.kr",
-      "source_type": "news",
-      "published_at": "2026-12-25T10:15:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-bda71d134f2c",
-      "title": "US and China agree to extend their trade truce for 6 months",
-      "url": "https://www.jdnews.com/us-and-china-agree-to-extend-their-trade-truce-for-6-months/article_f589e5cd-55d6-5dc1-ad36-af5802768acd.html",
-      "source": "jdnews.com",
-      "source_type": "news",
-      "published_at": "2026-12-24T16:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a4d3acf91821",
-      "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US ex - White House official warns Northern Virginia could become a Chinese AI hub",
-      "url": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
-      "source": "tomshardware.com",
-      "source_type": "news",
-      "published_at": "2026-12-24T16:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-8108d694b0bd",
-      "title": "Samsung and SK hynix show two routes beyond today DRAM limitations at IEDM 2026 16 stacked cells from one , a capacitor - less cell from the other",
-      "url": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
-      "source": "tomshardware.com",
-      "source_type": "news",
-      "published_at": "2026-12-24T16:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-16e41321bff4",
-      "title": "Singapore to Sue Megaspeed Over Chip Smuggling | Sports Radio 800 KXIC",
-      "url": "https://kxic.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling/",
-      "source": "kxic.iheart.com",
-      "source_type": "news",
-      "published_at": "2026-12-24T16:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-605c8dc093ba",
-      "title": "Will Stocks Start 2027 Strong ? Here What 25 Years of S & P 500 History Suggests",
-      "url": "https://www.aol.com/articles/stocks-start-2027-strong-heres-160902000.html",
-      "source": "aol.com",
-      "source_type": "news",
-      "published_at": "2026-12-24T16:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-bd6aa93870ab",
-      "title": "Singapore to Sue Megaspeed Over Chip Smuggling",
-      "url": "https://powertalk967.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling/",
-      "source": "powertalk967.iheart.com",
-      "source_type": "news",
-      "published_at": "2026-12-24T16:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-14bdcc4c3d11",
-      "title": "China chipmaking equipment imports hit a record $31 . 5 billion US suppliers pivot to Southeast Asia as tight ASML supply limits lithography buys",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys",
-      "source": "tomshardware.com",
-      "source_type": "news",
-      "published_at": "2026-12-24T16:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-cb5fb1d4d150",
-      "title": "Singapore to Sue Megaspeed Over Chip Smuggling | Newsradio WTAM 1100",
-      "url": "https://wtam.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling/",
-      "source": "wtam.iheart.com",
-      "source_type": "news",
-      "published_at": "2026-12-24T16:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-ddaa68f8d1fa",
-      "title": "تمديد الهدنة التجارية بين أمريكا والصين حتى 10 يوليو",
-      "url": "https://www.albayan.ae/economy/business/world-economy/1574096",
-      "source": "albayan.ae",
-      "source_type": "news",
-      "published_at": "2026-12-24T16:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-2463d90c6a87",
-      "title": "Wall Street ticks higher on China trade truce extension ahead of holiday weekend",
-      "url": "https://www.ktvo.com/news/nation-world/wall-street-ticks-higher-on-china-trade-truce-extension-ahead-of-holiday-weekend/article_7243eb67-1c04-5d91-b5d5-ece2b9994489.html",
-      "source": "ktvo.com",
-      "source_type": "news",
-      "published_at": "2026-12-24T16:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-06fb034f788e",
-      "title": "Former Nvidia customer Megaspeed to face criminal charges in Singapore",
-      "url": "https://www.kztv10.com/science-and-tech/artificial-intelligence/former-nvidia-customer-megaspeed-to-face-criminal-charges-in-singapore",
-      "source": "kztv10.com",
-      "source_type": "news",
-      "published_at": "2026-12-24T16:00:00Z",
-      "categories": [
-        "semis"
       ],
       "importance": 3,
       "facts": null,
