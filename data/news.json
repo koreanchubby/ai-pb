@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T11:43:43Z",
+  "generated_at": "2026-12-28T22:35:44Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -36,9 +36,8 @@
     },
     {
       "source": "한국투자증권",
-      "ok": false,
-      "skipped": true,
-      "reason": "수집 시각 아님(KST 7시·15시만, 이전 값 유지)"
+      "ok": true,
+      "count": 1
     },
     {
       "source": "FRED",
@@ -47,6 +46,32 @@
     }
   ],
   "items": [
+    {
+      "id": "market-42ddab02eaf0",
+      "title": "미국 10년물 국채금리 5.04% (직전 대비 0%p)",
+      "url": "https://apiportal.koreainvestment.com/#Y0202",
+      "source": "한국투자증권",
+      "source_type": "market",
+      "published_at": "2026-12-28T00:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 5,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null,
+      "value": {
+        "latest": 5.04,
+        "previous": 5.04,
+        "change": 0.0,
+        "unit": "%",
+        "date": "2026-12-28",
+        "alert_threshold": 0.15,
+        "indicator": "us10y"
+      }
+    },
     {
       "id": "market-1f6c85f2a73f",
       "title": "원/달러 환율(매매기준율) 1335.4원 (직전 대비 -2.8원)",
@@ -98,32 +123,6 @@
       }
     },
     {
-      "id": "market-150b83a67e79",
-      "title": "미국 10년물 국채금리 5.04% (직전 대비 +0.01%p)",
-      "url": "https://apiportal.koreainvestment.com/#Y0202",
-      "source": "한국투자증권",
-      "source_type": "market",
-      "published_at": "2026-12-24T00:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 5,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null,
-      "value": {
-        "latest": 5.04,
-        "previous": 5.03,
-        "change": 0.01,
-        "unit": "%",
-        "date": "2026-12-24",
-        "alert_threshold": 0.15,
-        "indicator": "us10y"
-      }
-    },
-    {
       "id": "market-161aa2f209cb",
       "title": "WTI 원유 가격 86.64달러 (직전 대비 +2.17달러)",
       "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
@@ -148,6 +147,78 @@
         "alert_threshold": 3.0,
         "indicator": "wti"
       }
+    },
+    {
+      "id": "news-500436b6f403",
+      "title": "뉴욕증시 , 반도체 수출통제 · 쿠바 공습에 하락 … 나스닥 0 . 38 % ↓",
+      "url": "https://www.newspim.com/news/view/20261229000017",
+      "source": "newspim.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T22:15:00Z",
+      "categories": [
+        "oil",
+        "semis"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7df5ae11145f",
+      "title": "뉴욕증시 , 쿠바 공습 · 대중 AI 칩 규제에 하락 … WTI 80달러 붕괴",
+      "url": "https://www.ddaily.co.kr:443/page/view/2026122906330101404",
+      "source": "ddaily.co.kr",
+      "source_type": "news",
+      "published_at": "2026-12-28T22:15:00Z",
+      "categories": [
+        "fx",
+        "oil"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-9c934c49c9c1",
+      "title": "[ 금 / 유가 ] 美 쿠바 공습에도 달러 강세에 유가 하락 … 금값도 후퇴",
+      "url": "https://www.newspim.com/news/view/20261229000016",
+      "source": "newspim.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T22:15:00Z",
+      "categories": [
+        "fx",
+        "oil"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-0d942bd9d755",
+      "title": "Stocks falter on chip woes ; attack on Cuba lifts dollar",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/29/2003870239",
+      "source": "taipeitimes.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T17:00:00Z",
+      "categories": [
+        "fx",
+        "semis"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
     },
     {
       "id": "news-fa28e7166e86",
@@ -330,12 +401,12 @@
       "change_condition": null
     },
     {
-      "id": "news-4af6a0076eef",
-      "title": "Belum Ada Keputusan Kenaikan Harga BBM Subsidi pada 2027",
-      "url": "https://www.hariansinggalang.co.id/berita/256012/belum-ada-keputusan-kenaikan-harga-bbm-subsidi-pada-2027",
-      "source": "hariansinggalang.co.id",
+      "id": "news-222efbae5e1f",
+      "title": "Inside Dangote grand plan to take over regional petroleum sector",
+      "url": "https://www.standardmedia.co.ke/national/article/2001565041/inside-dangotes-grand-plan-to-take-over-regional-petroleum-sector",
+      "source": "standardmedia.co.ke",
       "source_type": "news",
-      "published_at": "2026-12-28T11:15:00Z",
+      "published_at": "2026-12-28T22:15:00Z",
       "categories": [
         "oil"
       ],
@@ -347,12 +418,12 @@
       "change_condition": null
     },
     {
-      "id": "news-ac1dee908913",
-      "title": "Nhập siêu trở lại sau 5 kỳ xuất siêu liên tiếp",
-      "url": "https://baomoi.com/nhap-sieu-tro-lai-sau-5-ky-xuat-sieu-lien-tiep-c56868628.epi",
-      "source": "baomoi.com",
+      "id": "news-b1065e85c8de",
+      "title": "No Fuel Relief for Pakistanis as Govt Keeps Petrol at Rs305 , Diesel at Rs314 for Dec . 29",
+      "url": "https://pakobserver.net/no-fuel-relief-for-pakistanis-as-govt-keeps-petrol-at-rs305-diesel-at-rs314-for-dec-29/",
+      "source": "pakobserver.net",
       "source_type": "news",
-      "published_at": "2026-12-28T11:15:00Z",
+      "published_at": "2026-12-28T22:15:00Z",
       "categories": [
         "oil"
       ],
@@ -364,12 +435,12 @@
       "change_condition": null
     },
     {
-      "id": "news-9b0400633d56",
-      "title": "Analysis - US stock bull market under pressure as 2027 kicks off",
-      "url": "https://www.aol.com/articles/analysis-us-stock-bull-market-100056000.html",
-      "source": "aol.com",
+      "id": "news-72d327a94e04",
+      "title": "美国炸古巴 ， 新的黑天鹅来了",
+      "url": "https://www.163.com/dy/article/LF9TRUCA051188EA.html",
+      "source": "163.com",
       "source_type": "news",
-      "published_at": "2026-12-28T11:15:00Z",
+      "published_at": "2026-12-28T22:15:00Z",
       "categories": [
         "oil"
       ],
@@ -381,12 +452,12 @@
       "change_condition": null
     },
     {
-      "id": "news-99bc92afc11e",
-      "title": "Küba krizi akaryakıt fiyatlarını etkiler mi ? Benzin ve motorine zam gelecek mi ?",
-      "url": "https://www.bursadabugun.com/haber/kuba-krizi-akaryakit-fiyatlarini-etkiler-mi-benzin-ve-motorine-zam-gelecek-mi-1975382.html",
-      "source": "bursadabugun.com",
+      "id": "news-851135e9e9ba",
+      "title": "The Latest : Trump calls Cuba  a direct threat  in effort to justify US strikes | National News",
+      "url": "http://www.goskagit.com/news/nation/the-latest-trump-calls-cuba-a-direct-threat-in-effort-to-justify-us-strikes/article_e97d3028-2971-56ff-aa4f-8598fb8434fa.html",
+      "source": "goskagit.com",
       "source_type": "news",
-      "published_at": "2026-12-28T11:15:00Z",
+      "published_at": "2026-12-28T22:15:00Z",
       "categories": [
         "oil"
       ],
@@ -398,12 +469,12 @@
       "change_condition": null
     },
     {
-      "id": "news-590691eff4c4",
-      "title": "Labour MP urges quick rollout of employment schemes for young disabled people",
-      "url": "https://www.theguardian.com/society/2026/dec/28/labour-mp-marie-tidball-employment-young-disabled-people-milburn-report",
-      "source": "theguardian.com",
+      "id": "news-f985ef2671c0",
+      "title": "US stocks slip following US strikes on Cuba , pullback in Big Tech stocks",
+      "url": "http://www.goskagit.com/news/world/us-stocks-slip-following-us-strikes-on-cuba-pullback-in-big-tech-stocks/article_c45da0b6-71ed-5cc0-bde1-49d1e3878905.html",
+      "source": "goskagit.com",
       "source_type": "news",
-      "published_at": "2026-12-28T11:15:00Z",
+      "published_at": "2026-12-28T22:15:00Z",
       "categories": [
         "oil"
       ],
@@ -415,12 +486,12 @@
       "change_condition": null
     },
     {
-      "id": "news-1b94226a6db6",
-      "title": "What we know about the U . S . strikes on Cuba",
-      "url": "https://www.wlky.com/article/what-we-know-us-strikes-cuba/74801348",
-      "source": "wlky.com",
+      "id": "news-0336b1109dc9",
+      "title": "The Latest : Trump justifies strikes on Cuba , claiming its drones could reach the US in  minutes",
+      "url": "http://www.theitem.com/stories/the-latest-trump-justifies-strikes-on-cuba-claiming-its-drones-could-reach-the-us-in-minutes,449818",
+      "source": "theitem.com",
       "source_type": "news",
-      "published_at": "2026-12-28T11:15:00Z",
+      "published_at": "2026-12-28T22:15:00Z",
       "categories": [
         "oil"
       ],
@@ -432,12 +503,12 @@
       "change_condition": null
     },
     {
-      "id": "news-fc5dd989418f",
-      "title": "નીચા સ્તરથી શાનદાર રિકવરી : સેન્સેક્સ ૩૪૦ પોઈન્ટ ઉછળ્યો ,...",
-      "url": "http://www.akilanews.com/main-news-detail/great-recovery-lows-sensex-rises-340-points-closes-at",
-      "source": "akilanews.com",
+      "id": "news-512a68868a5b",
+      "title": "Wall Street rattled as US strikes Cuba",
+      "url": "https://www.nbr.co.nz/morning-brew/template-morning-brew-change-url-23/",
+      "source": "nbr.co.nz",
       "source_type": "news",
-      "published_at": "2026-12-28T11:15:00Z",
+      "published_at": "2026-12-28T22:15:00Z",
       "categories": [
         "oil"
       ],
@@ -449,12 +520,12 @@
       "change_condition": null
     },
     {
-      "id": "news-d6ed7c0ea0b7",
-      "title": "Ευρωαγορές : Θετικό ξεκίνημα – Στο επίκεντρο η κρίση στην Κούβα και το πετρέλαιο",
-      "url": "https://www.sofokleousin.gr/agores/eyroagores-thetiko-ksekinima-sto-epikentro-i-krisi-stin-kouva-kai",
-      "source": "sofokleousin.gr",
+      "id": "news-bc379e429aac",
+      "title": "Rocío Nahle avisa que Pemex puede dar más concesiones en las Altas Montañas",
+      "url": "https://www.eldictamen.mx/rocio-nahle-avisa-que-pemex-puede-dar-mas-concesiones-en-las-altas-montanas-tras-suspension-de-las-estaciones/",
+      "source": "eldictamen.mx",
       "source_type": "news",
-      "published_at": "2026-12-28T11:15:00Z",
+      "published_at": "2026-12-28T22:15:00Z",
       "categories": [
         "oil"
       ],
@@ -466,12 +537,12 @@
       "change_condition": null
     },
     {
-      "id": "news-1ed3dbdd3eed",
-      "title": "Hasina fails to cross into Bangladesh , vows to return later",
-      "url": "https://www.samaa.tv/2087362992-hasina-fails-to-cross-into-bangladesh-vows-to-return-later",
-      "source": "samaa.tv",
+      "id": "news-87d55b4c5653",
+      "title": "Dow Drops 57 , Nasdaq Slides 97 , S & P 500 Loses 12",
+      "url": "https://tvnewscheck.com/business/article/dow-drops-57-nasdaq-slides-97-sp-500-loses-12/",
+      "source": "tvnewscheck.com",
       "source_type": "news",
-      "published_at": "2026-12-28T11:15:00Z",
+      "published_at": "2026-12-28T22:15:00Z",
       "categories": [
         "oil"
       ],
@@ -483,12 +554,12 @@
       "change_condition": null
     },
     {
-      "id": "news-0182a7faa420",
-      "title": "Off - grid Devon couple build £5 , 000 rainwater system to beat droughts and water rationing",
-      "url": "https://www.plymouthherald.co.uk/news/local-news/grid-devon-couple-build-5000-11294413",
-      "source": "plymouthherald.co.uk",
+      "id": "news-9eee82af6edc",
+      "title": "Στον αέρα η ευρωπαϊκή στρατηγική ; Η TotalEnergies συνεχίζει να ποντάρει στο ρωσικό φυσικό αέριο",
+      "url": "https://www.bankingnews.gr/diethni/articles/919671/ston-aera-e-europaike-strategike-e-totalenergies-synechizei-na-pontarei-sto-rosiko-physiko-aerio",
+      "source": "bankingnews.gr",
       "source_type": "news",
-      "published_at": "2026-12-28T11:15:00Z",
+      "published_at": "2026-12-28T21:45:00Z",
       "categories": [
         "oil"
       ],
@@ -500,12 +571,12 @@
       "change_condition": null
     },
     {
-      "id": "news-f0c62392afe7",
-      "title": "Barril de Brent abaixo dos 90 dólares",
-      "url": "https://www.angonoticias.com/Artigos/item/83009/barril-de-brent-abaixo-dos-90-dolares",
-      "source": "angonoticias.com",
+      "id": "news-e1db29be1939",
+      "title": "الوطني مؤشرات النشاط الاقتصادي مستقرة مع",
+      "url": "https://www.alanba.com.kw/1391162/",
+      "source": "alanba.com.kw",
       "source_type": "news",
-      "published_at": "2026-12-28T11:15:00Z",
+      "published_at": "2026-12-28T21:45:00Z",
       "categories": [
         "oil"
       ],
@@ -517,29 +588,12 @@
       "change_condition": null
     },
     {
-      "id": "news-f45adafcaf21",
-      "title": "Mercati 2026 , tra energia , oro e IA : i vincitori e i rischi chiave per il 2027",
-      "url": "https://it.euronews.com/2026/12/28/mercati-2026-tra-energia-oro-e-ia-i-vincitori-e-i-rischi-chiave-per-il-2027",
-      "source": "it.euronews.com",
+      "id": "news-54d0f3d426c4",
+      "title": "쿠바 타격직후 원 - 달러 환율 1340원대로 … 비트코인 3 . 2 % 하락",
+      "url": "https://www.donga.com/news/Economy/article/all/20261229/135280428/2",
+      "source": "donga.com",
       "source_type": "news",
-      "published_at": "2026-12-28T11:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-cf6445f01d0b",
-      "title": "中金 ： 开年后该如何配置 ？ - 华尔街见闻",
-      "url": "https://wallstreetcn.com/articles/3789031",
-      "source": "wallstreetcn.com",
-      "source_type": "news",
-      "published_at": "2026-12-28T10:30:00Z",
+      "published_at": "2026-12-28T20:00:00Z",
       "categories": [
         "fx"
       ],
@@ -551,12 +605,12 @@
       "change_condition": null
     },
     {
-      "id": "news-55a62a945664",
-      "title": "存储之王争霸读秒 ： SK海力士率先启动8层HBM4E生产 ， 三星步步紧逼",
-      "url": "https://original.ifeng.com/c/8zDwZ89G60v",
-      "source": "original.ifeng.com",
+      "id": "news-b90567dc677a",
+      "title": "FPI outflows dont indicate weakness in Indian market : MoS Finance",
+      "url": "https://www.business-standard.com/economy/news/fpi-outflows-don-t-indicate-weakness-in-indian-market-mos-finance-126122800975_1.html",
+      "source": "business-standard.com",
       "source_type": "news",
-      "published_at": "2026-12-28T09:00:00Z",
+      "published_at": "2026-12-28T20:00:00Z",
       "categories": [
         "fx"
       ],
@@ -568,12 +622,12 @@
       "change_condition": null
     },
     {
-      "id": "news-db99ff2ae0a8",
-      "title": "연말 증시 찬바람 … 코스피 2 % 대 하락 [ 포토 ]",
-      "url": "https://www.etoday.co.kr/news/view/2665968",
-      "source": "etoday.co.kr",
+      "id": "news-c4c473711bbd",
+      "title": "窮人才去日本玩 ？ 旅日達人揭台灣人原話 ： 不是瞧不起日本 - 生活",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5686339",
+      "source": "news.ltn.com.tw",
       "source_type": "news",
-      "published_at": "2026-12-28T08:30:00Z",
+      "published_at": "2026-12-28T18:00:00Z",
       "categories": [
         "fx"
       ],
@@ -585,12 +639,46 @@
       "change_condition": null
     },
     {
-      "id": "news-174ce3928b3b",
-      "title": "存储之王之争进入读秒阶段 ： 三星追兵已至 ， SK海力士抢先量产下一代产品 - CFi . CN 中财网",
-      "url": "http://www.cfi.net.cn/p20261228000475.html",
+      "id": "news-a2214f20e000",
+      "title": "印尼资源出口外汇专户资金可全额兑换为盾币",
+      "url": "https://www.shangbaoindonesia.com/read/2026/12/28/economy-1798464295",
+      "source": "shangbaoindonesia.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T16:00:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-0fa401c66c2c",
+      "title": "美国空袭古巴再推升美元 ！ 华尔街最拥挤的多头交易 ， 2027年还能走多远 ？",
+      "url": "https://stock.jrj.com.cn/2026/12/28192859684111.shtml",
+      "source": "stock.jrj.com.cn",
+      "source_type": "news",
+      "published_at": "2026-12-28T15:45:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1eb4f1071d4e",
+      "title": "[ 收购 ] 丽尚国潮 ( 600738 ): 财通证券股份有限公司关于浙江元明控股有限公司要约收购兰州丽尚国潮实业集团股份有限公司之独立核查意见 - CFi . CN 中财网",
+      "url": "http://www.cfi.net.cn/p20261228003243.html",
       "source": "cfi.net.cn",
       "source_type": "news",
-      "published_at": "2026-12-28T08:15:00Z",
+      "published_at": "2026-12-28T14:00:00Z",
       "categories": [
         "fx"
       ],
@@ -602,12 +690,12 @@
       "change_condition": null
     },
     {
-      "id": "news-138429788f02",
-      "title": "Indonesia Lifts FX Earnings Conversion Cap for Natural Resources Exporters",
-      "url": "https://english.kontan.co.id/news/indonesia-lifts-fx-earnings-conversion-cap-for-natural-resources-exporters",
-      "source": "english.kontan.co.id",
+      "id": "news-e1e379e621ab",
+      "title": "World shares are mixed and US futures slip after US launches strikes on Cuba – KTBB News , Weather , Talk",
+      "url": "https://ktbb.com/post/?p=1571066",
+      "source": "ktbb.com",
       "source_type": "news",
-      "published_at": "2026-12-28T08:00:00Z",
+      "published_at": "2026-12-28T14:00:00Z",
       "categories": [
         "fx"
       ],
@@ -619,12 +707,12 @@
       "change_condition": null
     },
     {
-      "id": "news-b206182cc9e0",
-      "title": "开心果价格暴涨  开心  不起来了 进口受限推高售价 _ 新闻频道 _ 中华网",
-      "url": "https://news.china.com/socialgd/10000169/20261228/50095031.html",
-      "source": "news.china.com",
+      "id": "news-fa1d3eb4a542",
+      "title": "_ 大地熊 ( 688077 ) 股吧 _ 东方财富网股吧",
+      "url": "https://guba.eastmoney.com/o/news,688077,1815778619.html",
+      "source": "guba.eastmoney.com",
       "source_type": "news",
-      "published_at": "2026-12-28T08:00:00Z",
+      "published_at": "2026-12-28T14:00:00Z",
       "categories": [
         "fx"
       ],
@@ -636,12 +724,12 @@
       "change_condition": null
     },
     {
-      "id": "news-845e7a1b6759",
-      "title": "超音波レベルスイッチマーケットリサーチ ： 調査方法 ・ 市場動向 ・ 業界規模 -- 年平均成長率 （ CAGR ） 約4 . 10 ％",
-      "url": "https://japan.cnet.com/release/31236587/",
-      "source": "japan.cnet.com",
+      "id": "news-80f008a8ae86",
+      "title": "美 , 쿠바 정밀 타격 … 韓 금융 · 산업 · 안보 영향 촉각",
+      "url": "https://www.etnews.com/20261228000427",
+      "source": "etnews.com",
       "source_type": "news",
-      "published_at": "2026-12-28T07:45:00Z",
+      "published_at": "2026-12-28T13:15:00Z",
       "categories": [
         "fx"
       ],
@@ -653,12 +741,12 @@
       "change_condition": null
     },
     {
-      "id": "news-e92c21fa5da9",
-      "title": "终结22年历史 ： 本田12月31日正式退出韩国汽车市场 ， 今年一季度销量仅211台",
-      "url": "https://tech.ifeng.com/c/8zDnwpQBgin",
-      "source": "tech.ifeng.com",
+      "id": "news-8d7a8a4d0bd5",
+      "title": "[ 收购 ] 丽尚国潮 ( 600738 ): 兰州丽尚董事会关于浙江元明控股有限公司要约收购事宜致全体股东的报告书 - CFi . CN 中财网",
+      "url": "http://www.cfi.net.cn/p20261228002623.html",
+      "source": "cfi.net.cn",
       "source_type": "news",
-      "published_at": "2026-12-28T07:30:00Z",
+      "published_at": "2026-12-28T12:15:00Z",
       "categories": [
         "fx"
       ],
@@ -670,99 +758,14 @@
       "change_condition": null
     },
     {
-      "id": "news-b8b76c656d1e",
-      "title": "AI 芯片涨价催生  内鬼  盗窃潮 ， SK 海力士合作商员工偷走 1 . 7 亿韩元存储卡获刑后已上诉 _ 新浪科技 _ 新浪网",
-      "url": "https://finance.sina.com.cn/tech/digi/2026-12-28/doc-inkfsnqf5165263.shtml",
-      "source": "finance.sina.com.cn",
+      "id": "news-58844a49fc49",
+      "title": "AI热潮推动美元强势 2026年或成最佳一年 - CFi . CN 中财网",
+      "url": "http://www.cfi.net.cn/p20261228002470.html",
+      "source": "cfi.net.cn",
       "source_type": "news",
-      "published_at": "2026-12-28T07:30:00Z",
+      "published_at": "2026-12-28T12:00:00Z",
       "categories": [
         "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-465c64d53d88",
-      "title": "외환당국 - 국민연금 , 외환스와프 650억달러 계약 1년 연장",
-      "url": "https://www.hani.co.kr/arti/economy/finance/1293963.html",
-      "source": "hani.co.kr",
-      "source_type": "news",
-      "published_at": "2026-12-28T07:00:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f4a600af8a19",
-      "title": "Why US investors are paying 40 % more for SK hynix shares",
-      "url": "https://www.koreaherald.com/article/10981822",
-      "source": "koreaherald.com",
-      "source_type": "news",
-      "published_at": "2026-12-28T06:45:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d191e3a96a43",
-      "title": "외환당국 - 국민연금 , 외환스와프 거래 1년 연장 … 650억달러 한도",
-      "url": "https://biz.heraldcorp.com/article/10981847",
-      "source": "biz.heraldcorp.com",
-      "source_type": "news",
-      "published_at": "2026-12-28T06:45:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-91de7c47d408",
-      "title": "十五五  金融业发展规划印发 北京锚定打造全球金融治理网络重要枢纽 - 千龙网 · 中国首都网",
-      "url": "https://beijing.qianlong.com/2026/1228/8768273.shtml",
-      "source": "beijing.qianlong.com",
-      "source_type": "news",
-      "published_at": "2026-12-28T02:30:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-9b7c91cac22c",
-      "title": "Atak na tankowiec przy cieśninie Ormuz . Jest komunikat Brytyjczyków",
-      "url": "https://wiadomosci.wp.pl/atak-na-tankowiec-przy-ciesninie-ormuz-jest-komunikat-brytyjczykow-7366340141373920a",
-      "source": "wiadomosci.wp.pl",
-      "source_type": "news",
-      "published_at": "2026-12-28T02:30:00Z",
-      "categories": [
-        "oil"
       ],
       "importance": 3,
       "facts": null,
