@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T22:24:05Z",
+  "generated_at": "2026-12-28T02:53:15Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 15
+      "count": 44
     },
     {
       "source": "한국은행 ECOS",
@@ -36,8 +36,9 @@
     },
     {
       "source": "한국투자증권",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "skipped": true,
+      "reason": "수집 시각 아님(KST 7시·15시만, 이전 값 유지)"
     },
     {
       "source": "FRED",
@@ -46,6 +47,31 @@
     }
   ],
   "items": [
+    {
+      "id": "market-1f6c85f2a73f",
+      "title": "원/달러 환율(매매기준율) 1335.4원 (직전 대비 -2.8원)",
+      "url": "https://ecos.bok.or.kr/#731Y001",
+      "source": "한국은행 ECOS",
+      "source_type": "market",
+      "published_at": "2026-12-27T15:00:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 5,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null,
+      "value": {
+        "latest": 1335.4,
+        "previous": 1338.2,
+        "change": -2.8,
+        "unit": "원",
+        "date": "20261228",
+        "alert_threshold": 15.0
+      }
+    },
     {
       "id": "market-71f61457ccf7",
       "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
@@ -98,31 +124,6 @@
       }
     },
     {
-      "id": "market-9593c1a9908d",
-      "title": "원/달러 환율(매매기준율) 1338.2원 (직전 대비 +0.6원)",
-      "url": "https://ecos.bok.or.kr/#731Y001",
-      "source": "한국은행 ECOS",
-      "source_type": "market",
-      "published_at": "2026-12-23T15:00:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 5,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null,
-      "value": {
-        "latest": 1338.2,
-        "previous": 1337.6,
-        "change": 0.6,
-        "unit": "원",
-        "date": "20261224",
-        "alert_threshold": 15.0
-      }
-    },
-    {
       "id": "market-161aa2f209cb",
       "title": "WTI 원유 가격 86.64달러 (직전 대비 +2.17달러)",
       "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
@@ -167,6 +168,24 @@
       "change_condition": null
     },
     {
+      "id": "news-4683365a2286",
+      "title": "반도체가 받쳐 세운 수출 1조달러 … 새해에도 기댈 곳은 반도체",
+      "url": "https://www.etoday.co.kr/news/view/2665474",
+      "source": "etoday.co.kr",
+      "source_type": "news",
+      "published_at": "2026-12-27T05:30:00Z",
+      "categories": [
+        "fx",
+        "semis"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
       "id": "news-8a041e5910e7",
       "title": "Trump to sign chip export bill but keep say on chip sales",
       "url": "http://www.newyorktelegraph.com/news/279525153/trump-to-sign-chip-export-bill-but-keep-say-on-chip-sales",
@@ -196,6 +215,499 @@
         "semis"
       ],
       "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-91de7c47d408",
+      "title": "十五五  金融业发展规划印发 北京锚定打造全球金融治理网络重要枢纽 - 千龙网 · 中国首都网",
+      "url": "https://beijing.qianlong.com/2026/1228/8768273.shtml",
+      "source": "beijing.qianlong.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-9b7c91cac22c",
+      "title": "Atak na tankowiec przy cieśninie Ormuz . Jest komunikat Brytyjczyków",
+      "url": "https://wiadomosci.wp.pl/atak-na-tankowiec-przy-ciesninie-ormuz-jest-komunikat-brytyjczykow-7366340141373920a",
+      "source": "wiadomosci.wp.pl",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-249af365dbf6",
+      "title": "Giá vàng thế giới vẫn yếu",
+      "url": "https://baomoi.com/gia-vang-the-gioi-van-yeu-c56864170.epi",
+      "source": "baomoi.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-6e873010ef44",
+      "title": "33 . 3 كيلومتراً من خصب : مقذوف مجهول يصيب ناقلة عند مدخل هرمز",
+      "url": "https://www.source-7.com/8806/33-3-%D9%83%D9%8A%D9%84%D9%88%D9%85%D8%AA%D8%B1%D8%A7%D9%8B-%D9%85%D9%86-%D8%AE%D8%B5%D8%A8-%D9%85%D9%82%D8%B0%D9%88%D9%81-%D9%85%D8%AC%D9%87%D9%88%D9%84-%D9%8A%D8%B5%D9%8A%D8%A8-%D9%86%D8%A7%D9%82/",
+      "source": "source-7.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-b58565f3ea1a",
+      "title": "赵伟 ： 11月盈利 成本压力再度上行",
+      "url": "https://www.163.com/dy/article/LF7QVV0B0519IGF7.html",
+      "source": "163.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-29a25943e13d",
+      "title": "Suzlon , Ola Electric , GMDC : Top stocks to trade Check key levels , supports & resistance",
+      "url": "https://www.businesstoday.in/markets/trending-stocks/story/suzlon-ola-electric-gmdc-top-stocks-to-trade-check-key-levels-supports-resistance-575816-2026-12-28",
+      "source": "businesstoday.in",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-d4b259afd3c7",
+      "title": "美联储纪要将定2027加息节奏 圣诞行情面临考验 - CFi . CN 中财网",
+      "url": "http://www.cfi.net.cn/p20261228000140.html",
+      "source": "cfi.net.cn",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-5348f7e42810",
+      "title": "Phố Wall dự báo giá dầu giảm trong năm 2027",
+      "url": "https://baomoi.com/pho-wall-du-bao-gia-dau-giam-trong-nam-2027-c56864054.epi",
+      "source": "baomoi.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-055960e022cf",
+      "title": "12月27日92 、 95号汽油价格 年末调价结束 ， 下轮或上涨 _ 新闻频道 _ 中华网",
+      "url": "https://news.china.com/socialgd/10000169/20261228/50092504.html",
+      "source": "news.china.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-07d07027d073",
+      "title": "悬壶金翁 ： 12 . 28黄金跌跌不休 ， 日内关注3642 _ 国际原油市场 _ 黄金网 _ 中金在线",
+      "url": "https://gold.cnfol.com/guojiyuanyousc/20261228/32455357.shtml",
+      "source": "gold.cnfol.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7f851b6400fa",
+      "title": "旷世点金 ： 黄金历经圣诞休市后 今日支撑3600继续上攻 _ 名家点金 _ 黄金网 _ 中金在线",
+      "url": "https://gold.cnfol.com/mingjiadianjin/20261228/32455334.shtml",
+      "source": "gold.cnfol.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-5348529f8a27",
+      "title": "Jelang Tahun Baru , PIHPS Catat Harga Cabai Rawit Merah Rp89 . 700 per Kg , Telur Ayam Rp29 . 500",
+      "url": "https://www.viva.co.id/bisnis/1953491-jelang-tahun-baru-pihps-catat-harga-cabai-rawit-merah-rp89700-per-kg-telur-ayam-rp29500",
+      "source": "viva.co.id",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-ec72c64fb47b",
+      "title": "Đục đẽo cây  tỷ phú , cặp vợ chồng thu 500 triệu đồng mỗi năm",
+      "url": "https://dantri.com.vn/lao-dong-viec-lam/duc-deo-cay-ty-phu-cap-vo-chong-thu-500-trieu-dong-moi-nam-20261224143010434.htm",
+      "source": "dantri.com.vn",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-826249f9eeea",
+      "title": "Trump refuses to sign China chip export control bill but will let it become law without veto",
+      "url": "https://www.businesstoday.in/world/story/trump-refuses-to-sign-china-chip-export-control-bill-but-will-let-it-become-law-without-veto-575815-2026-12-28",
+      "source": "businesstoday.in",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-48a84c860eec",
+      "title": "Trump wont sign chips export control bill",
+      "url": "https://www.wmtw.com/article/trump-chips-export-control-bill-china/74799377",
+      "source": "wmtw.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-9402399a621e",
+      "title": "Trump says he wont sign chips export control bill but it will become law without him | Associated Press National",
+      "url": "https://www.nvdaily.com/associated_press_national/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_17f810bb-957d-5973-9e22-bd4513d02e11.html",
+      "source": "nvdaily.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-2510ee602281",
+      "title": "Trump wont sign China AI chip bill but will let it become law",
+      "url": "https://www.asiaone.com/world/trump-wont-sign-china-ai-chip-bill-will-let-it-become-law",
+      "source": "asiaone.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-279a1902c345",
+      "title": "Trump declines to sign  unnecessary  chip bill , citing tariffs and existing authority",
+      "url": "https://www.oann.com/newsroom/trump-declines-to-sign-unnecessary-chip-bill-citing-tariffs-and-existing-authority/",
+      "source": "oann.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-951501eb7ec2",
+      "title": "Democrats Lay Groundwork For Trump Investigations",
+      "url": "https://newsradio710.iheart.com/content/2026-12-28-democrats-lay-groundwork-for-trump-investigations/",
+      "source": "newsradio710.iheart.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-0b8ca9060306",
+      "title": "Citing pressure of  damaging ties with China , Trump refuses to sign AI Chip export control bill , allows it to take effect",
+      "url": "http://www.asiabulletin.com/news/279528613/citing-pressure-of-damaging-ties-with-china-trump-refuses-to-sign-ai-chip-export-control-bill-allows-it-to-take-effect",
+      "source": "asiabulletin.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-9fcfb27899f4",
+      "title": "2026年全球最疯狂的12笔交易 ： 有人暴赚500亿美元 ， 有人单月回撤67 %",
+      "url": "https://original.ifeng.com/c/8zDS7SguDCh",
+      "source": "original.ifeng.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-3e536a9472c7",
+      "title": "Trump says he wont sign chip export control bill but will let it become law",
+      "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+      "source": "abcnews.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T02:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-87d7143986b3",
+      "title": "Seoul shares open lower on year - end dividend cutoff",
+      "url": "https://www.koreaherald.com/article/10981275",
+      "source": "koreaherald.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T01:00:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1ea3eb13d935",
+      "title": "消息称三星电子将废除软件能力认证考试 员工评价转向AI应用能力 _ 东方财富网",
+      "url": "https://finance.eastmoney.com/a/202612283965381468.html",
+      "source": "finance.eastmoney.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T01:00:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-4ac001ee6675",
+      "title": "How oil gains , energy pains , global strains shaped 2026",
+      "url": "https://thesun.ng/how-oil-gains-energy-pains-global-strains-shaped-2026/",
+      "source": "thesun.ng",
+      "source_type": "news",
+      "published_at": "2026-12-28T01:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-ae89137e1e0a",
+      "title": "开盘早知道｜贵金属期货大涨 优必选人形机器人下线突破5000台",
+      "url": "https://baijiahao.baidu.com/s?id=1885777567376219518",
+      "source": "baijiahao.baidu.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T01:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7e8fa3078912",
+      "title": "华尔街见闻早餐FM - Radio | 2026年12月28日",
+      "url": "https://wallstreetcn.com/articles/3788963",
+      "source": "wallstreetcn.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T01:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-d9c72d28c5b7",
+      "title": "Trump to allow China AI chip export bill to become law",
+      "url": "https://www.centralwesterndaily.com.au/story/9414400/trump-to-allow-china-ai-chip-export-bill-to-become-law/",
+      "source": "centralwesterndaily.com.au",
+      "source_type": "news",
+      "published_at": "2026-12-28T01:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-767c0e3918d9",
+      "title": "开心果价格暴涨 ， 全球农业也不开心",
+      "url": "https://www.163.com/dy/article/LF6NVBV40519DDQ2.html",
+      "source": "163.com",
+      "source_type": "news",
+      "published_at": "2026-12-28T00:00:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -245,516 +757,6 @@
       "published_at": "2026-12-27T21:15:00Z",
       "categories": [
         "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-dcba62e4622f",
-      "title": "每经专访瑞银财富管理投资总监办公室李萌博士 ： 美债收益率或已处峰值 ， 2027年AI资本开支若放缓将间接利好黄金 _ 东方财富网",
-      "url": "https://finance.eastmoney.com/a/202612283965311961.html",
-      "source": "finance.eastmoney.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T21:15:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-e0dff78d103f",
-      "title": "10 Monthly Dividend Stocks That Pay $730+ Per Month",
-      "url": "https://www.insidermonkey.com/news/10-monthly-dividend-stocks-that-pay-730-per-month-1881950/",
-      "source": "insidermonkey.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T21:15:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d6bc871faf16",
-      "title": "한은 기준금리 0 . 75 % P 올려 … 자영업자 年이자 5 . 8조 증가  ｜동아일보",
-      "url": "https://www.donga.com/news/Economy/article/all/20261228/135273323/2",
-      "source": "donga.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T20:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-7f4efc30c618",
-      "title": "코로나때가 더 나아  대출 연체율 최고 , 투잡 뛰는 자영업자들｜동아일보",
-      "url": "https://www.donga.com/news/Economy/article/all/20261228/135273326/2",
-      "source": "donga.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T20:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-5523cfcbc58b",
-      "title": "Gold : Steuert aufs schwächste Jahr seit 2013 zu",
-      "url": "https://www.boerse-express.com/news/articles/gold-steuert-aufs-schwaechste-jahr-seit-2013-zu-974706",
-      "source": "boerse-express.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T19:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-da2b722aecf9",
-      "title": "이언주  한국은행 이전 , 강제할 수 없는 노릇",
-      "url": "https://www.munhwa.com:443/article/11641500",
-      "source": "munhwa.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T18:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-bb7ca7e69bc4",
-      "title": "U . S . Stock Market : S & P 500 , Nasdaq , Dow Jones set to be driven by key factors on last Monday of 2026 , check Wall Street outlook for January , 2027",
-      "url": "https://economictimes.indiatimes.com/world/business/u-s-stock-market-sp-500-nasdaq-dow-jones-set-to-be-driven-by-key-factors-on-last-monday-of-2026-check-wall-street-outlook-for-january-2027/articleshow/137086486.cms",
-      "source": "economictimes.indiatimes.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T17:45:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c6cce1a85ca5",
-      "title": "天风证券策略首席分析师吴开达前瞻2027年 ： 流动性为王 ， 紧扣  红利防御 、 成长搏弹性  两大主线 _ 东方财富网",
-      "url": "https://finance.eastmoney.com/a/202612283965315091.html",
-      "source": "finance.eastmoney.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T17:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-163a9ae0795e",
-      "title": "长江证券宏观研究首席分析师宋筱筱前瞻2027年 ： 利率债具配置价值 ， 权益机会逐步显现 ， 黄金短空长多 _ 东方财富网",
-      "url": "https://finance.eastmoney.com/a/202612283965315710.html",
-      "source": "finance.eastmoney.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T17:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-bf868db4266d",
-      "title": "Αγορές : Χάσμα χιλιάδων μονάδων στις προβλέψεις του 2027 - Τι οπλίζει τους ταύρους , τι φοβίζει τις αρκούδες",
-      "url": "https://www.naftemporiki.gr/finance/markets/2208454/agores-chasma-chiliadon-monadon-stis-provlepseis-toy-2027-ti-oplizei-toys-tayroys-ti-fovizei-tis-arkoydes/",
-      "source": "naftemporiki.gr",
-      "source_type": "news",
-      "published_at": "2026-12-27T17:15:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-567c33e1f551",
-      "title": "Calendário econômico da semana tem IGP - M , desemprego e dados fiscais",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/igp-m-desemprego-ano-novo-e-contas-publicas-encerram-o-calendario-economico-de-2026/",
-      "source": "estadao.com.br",
-      "source_type": "news",
-      "published_at": "2026-12-27T17:15:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-0c51402dad99",
-      "title": "有色金属2027年投资展望 ： 紧缩尾声渐近 ， 供给端重掌定价权",
-      "url": "https://www.nbd.com.cn/articles/2026-12-21/4683572.html",
-      "source": "nbd.com.cn",
-      "source_type": "news",
-      "published_at": "2026-12-27T17:15:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-076feae7ee5c",
-      "title": "Energiekrise : Strom kaum teurer , Heizöl stark – Ember",
-      "url": "https://www.tierwelt.ch/artikel/natur-umwelt/energiekrise-strom-wurde-in-der-eu-kaum-teurer-heizoel-stark",
-      "source": "tierwelt.ch",
-      "source_type": "news",
-      "published_at": "2026-12-27T16:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d9b922a4aa8e",
-      "title": "El colón se apreció 30 % en 4 años frente al dólar y supera a otras monedas de la región y del mundo",
-      "url": "https://www.elfinancierocr.com/finanzas/el-colon-se-aprecio-30-en-4-anos-frente-al-dolar-y/ALWPORMA6BCFJIQAJWXAMAEYNQ/story/",
-      "source": "elfinancierocr.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T16:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-43b6a5706c17",
-      "title": "Quem manda na Venezuela ?",
-      "url": "https://www.esquerda.net/artigo/quem-manda-na-venezuela/99775",
-      "source": "esquerda.net",
-      "source_type": "news",
-      "published_at": "2026-12-27T16:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-3cd21cb6f494",
-      "title": "Iraq appoints new military commanders amid tensions with Shia militia",
-      "url": "https://cyprus-mail.com/2026/12/27/iraq-appoints-new-military-commanders-amid-tensions-with-shia-militia",
-      "source": "cyprus-mail.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T16:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1efaea8e7e06",
-      "title": "Cuba , democratici e repubblicani frenano Trump : nessun attacco senza il voto del Congresso . Lui deciderà entro 2 settimane",
-      "url": "https://www.notiziegeopolitiche.net/cuba-democratici-e-repubblicani-frenano-trump-nessun-attacco-senza-il-voto-del-congresso-lui-decidera-entro-2-settimane/",
-      "source": "notiziegeopolitiche.net",
-      "source_type": "news",
-      "published_at": "2026-12-27T16:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-0726ca9014f5",
-      "title": "Зрителите съсипаха от критика  Под прикритие",
-      "url": "https://www.burgas24.bg/novini/interesno/Zritelite-susipaha-ot-kritika-Pod-prikritie-3078063",
-      "source": "burgas24.bg",
-      "source_type": "news",
-      "published_at": "2026-12-27T16:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1df11e6b7c45",
-      "title": "Two tankers suffer explosions in Hormuz ; IRGC Navy warns against unauthorized passage",
-      "url": "https://www.presstv.co.uk/Detail/2026/12/27/784190/two-tankers-suffer-explosions-in-hormuz-irgc-navy-warns-against-unauthorized-passage",
-      "source": "presstv.co.uk",
-      "source_type": "news",
-      "published_at": "2026-12-27T16:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-8969ef8826da",
-      "title": "The key milestones coming down the pipe in 2027 for Canada energy patch",
-      "url": "https://toronto.citynews.ca/2026/12/27/the-key-milestones-coming-down-the-pipe-in-2027-for-canadas-energy-patch/",
-      "source": "toronto.citynews.ca",
-      "source_type": "news",
-      "published_at": "2026-12-27T16:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-fc6bc7fc1c7b",
-      "title": "קצין שב  ס הכה באכזריות אסיר ששכב על הרצפה - וייכנס לכלא",
-      "url": "https://www.srugim.co.il/101020099-%D7%A7%D7%A6%D7%99%D7%9F-%D7%A9%D7%91%D7%A1-%D7%94%D7%9B%D7%94-%D7%91%D7%90%D7%9B%D7%96%D7%A8%D7%99%D7%95%D7%AA-%D7%90%D7%A1%D7%99%D7%A8-%D7%A9%D7%A9%D7%9B%D7%91-%D7%A2%D7%9C-%D7%94%D7%A8%D7%A6%D7%A4%D7%94",
-      "source": "srugim.co.il",
-      "source_type": "news",
-      "published_at": "2026-12-27T16:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-88259fff2628",
-      "title": "قانون الضمان … أمّا المراد فهو الضَّبّان ! | كتاب عمون",
-      "url": "https://www.ammonnews.net/article/1055248",
-      "source": "ammonnews.net",
-      "source_type": "news",
-      "published_at": "2026-12-27T16:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-5d4478a306ff",
-      "title": "UNCTAD : Higher Borrowing , Investment Costs Among Five Potential Economic Risks to Shape Global Economy in 2027 – THISDAYLIVE",
-      "url": "https://www.thisdaylive.com/2026/12/27/unctad-higher-borrowing-investment-costs-among-five-potential-economic-risks-to-shape-global-economy-in-2027/",
-      "source": "thisdaylive.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T16:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-66e8694a6b22",
-      "title": "The Return of the People",
-      "url": "https://www.morungexpress.com/the-return-of-the-people",
-      "source": "morungexpress.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T16:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d64a3ab20130",
-      "title": "العراق يعتمد سياسة تسويقية جديدة لضمان استمرار تصدير النفط | اقتصاد",
-      "url": "https://www.ammonnews.net/article/1055277",
-      "source": "ammonnews.net",
-      "source_type": "news",
-      "published_at": "2026-12-27T16:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-ba346d35f648",
-      "title": "Inflation , forex reserve pressures to test RBI in 2027 , say experts",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/inflation-forex-reserve-pressures-to-test-rbi-in-2027-say-experts/article71862159.ece",
-      "source": "thehindubusinessline.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T16:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-13c09ba0210e",
-      "title": "İranda neftin bu cür satışı dayandırılır",
-      "url": "https://musavat.com/news/iranda-neftin-bu-cur-satisi-dayandirilir_1315878.html",
-      "source": "musavat.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T10:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-053c61dedfda",
-      "title": "Tension reported across Bangladesh as Hasina stays firm on threat to return",
-      "url": "http://www.southeastasiapost.com/news/279527246/tension-reported-across-bangladesh-as-hasina-stays-firm-on-threat-to-return",
-      "source": "southeastasiapost.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T10:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-10f9a1caa303",
-      "title": "Mideast seeks way out of turmoil",
-      "url": "https://pmnewsnigeria.com/2026/12/27/mideast-seeks-way-out-of-turmoil/",
-      "source": "pmnewsnigeria.com",
-      "source_type": "news",
-      "published_at": "2026-12-27T10:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-582791236c45",
-      "title": "Seriously rude joke that made the late Queen  shriek with laughter",
-      "url": "https://www.express.co.uk/news/royal/2276512/seriously-rude-joke-made-late",
-      "source": "express.co.uk",
-      "source_type": "news",
-      "published_at": "2026-12-27T10:00:00Z",
-      "categories": [
-        "oil"
       ],
       "importance": 3,
       "facts": null,
