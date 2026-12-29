@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T04:40:23Z",
+  "generated_at": "2026-12-29T13:37:42Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 15
+      "count": 45
     },
     {
       "source": "한국은행 ECOS",
@@ -99,12 +99,12 @@
       }
     },
     {
-      "id": "market-763ab6836f9d",
+      "id": "market-67fb7f90e538",
       "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
       "url": "https://ecos.bok.or.kr/#722Y001",
       "source": "한국은행 ECOS",
       "source_type": "market",
-      "published_at": "2026-12-25T15:00:00Z",
+      "published_at": "2026-12-26T15:00:00Z",
       "categories": [
         "rates"
       ],
@@ -119,7 +119,7 @@
         "previous": 3.25,
         "change": 0.0,
         "unit": "%",
-        "date": "20261226",
+        "date": "20261227",
         "alert_threshold": 0.25
       }
     },
@@ -148,6 +148,24 @@
         "alert_threshold": 3.0,
         "indicator": "wti"
       }
+    },
+    {
+      "id": "news-ff823f0bb815",
+      "title": "[ fn광장 ] 반도체산업 지속성장 위한 5가지 조건",
+      "url": "https://www.fnnews.com/news/202612291910366136",
+      "source": "fnnews.com",
+      "source_type": "news",
+      "published_at": "2026-12-29T12:00:00Z",
+      "categories": [
+        "rates",
+        "semis"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
     },
     {
       "id": "news-89306a5cb679",
@@ -420,30 +438,12 @@
       "change_condition": null
     },
     {
-      "id": "news-37f63afe4c56",
-      "title": "반도체 호황에 가려진 경제 리스크 … AI 수익성 · 글로벌 금리는  복병",
-      "url": "https://www.segye.com:443/newsView/20261225503178",
-      "source": "segye.com",
+      "id": "news-61a2ae18b410",
+      "title": "Borsa : lEuropa resiste , future united states in rosso , Milano +0 , 05 %",
+      "url": "https://www.ilgiornaledivicenza.it/argomenti/economia/economia-nazionale/borsa-l-europa-resiste-future-usa-in-rosso-milano-0-05-1.13224123",
+      "source": "ilgiornaledivicenza.it",
       "source_type": "news",
-      "published_at": "2026-12-26T06:30:00Z",
-      "categories": [
-        "rates",
-        "semis"
-      ],
-      "importance": 4,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-52f2783cf508",
-      "title": "Ngày càng có nhiều người tử vong vì tiểu đường , bác sĩ nói thẳng : Thà ăn nhiều thịt còn ít hại hơn 4 món !",
-      "url": "https://cafebiz.vn/ngay-cang-co-nhieu-nguoi-tu-vong-vi-tieu-duong-bac-si-noi-thang-tha-an-nhieu-thit-con-it-hai-hon-4-mon-176261229092455728.chn",
-      "source": "cafebiz.vn",
-      "source_type": "news",
-      "published_at": "2026-12-29T04:15:00Z",
+      "published_at": "2026-12-29T13:15:00Z",
       "categories": [
         "oil"
       ],
@@ -455,12 +455,12 @@
       "change_condition": null
     },
     {
-      "id": "news-f57fc151e229",
-      "title": "Здесь никто не сдается ! Что известно о ситуации на Кубе на утро вторника",
-      "url": "https://rg.ru/2026/12/29/kuba-rezko-otreagirovala-na-udary-ssha-iskliuchiv-dialog-s-vashingtonom.html",
-      "source": "rg.ru",
+      "id": "news-b58f4cf1f3dd",
+      "title": "Stock Market : ಷೇರುಪೇಟೆ ಸೂಚ್ಯಂಕ 300ಕ್ಕೂ ಅಧಿಕ ಅಂಕ ಇಳಿಕೆ : ವಹಿವಾಟು ಅಂತ್ಯ | Udayavani - Latest Kannada News , Udayavani Newspaper",
+      "url": "https://udayavani.com/business-news/stock-settles-350-pts-lower-from-days-high-nifty-ends-below-25300-113282",
+      "source": "udayavani.com",
       "source_type": "news",
-      "published_at": "2026-12-29T04:15:00Z",
+      "published_at": "2026-12-29T13:15:00Z",
       "categories": [
         "oil"
       ],
@@ -472,12 +472,12 @@
       "change_condition": null
     },
     {
-      "id": "news-a20b60469613",
-      "title": "笃行研究路 ， 上医学子再添新成果",
-      "url": "https://news.fudan.edu.cn/2026/1221/c40a151678/page.htm",
-      "source": "news.fudan.edu.cn",
+      "id": "news-2a58fc9e46fa",
+      "title": "FRONTERA AND EXCELERATE FINALIZE AGREEMENTS TO SECURE FSRU DEPLOYMENTS FOR THE PUERTO BAHÍA REGASIFICATION PROJECT",
+      "url": "https://www.prnewswire.com/news-releases/frontera-and-excelerate-finalize-agreements-to-secure-fsru-deployments-for-the-puerto-bahia-regasification-project-302975810.html",
+      "source": "prnewswire.com",
       "source_type": "news",
-      "published_at": "2026-12-29T04:15:00Z",
+      "published_at": "2026-12-29T13:15:00Z",
       "categories": [
         "oil"
       ],
@@ -489,97 +489,12 @@
       "change_condition": null
     },
     {
-      "id": "news-d5ef9644fce1",
-      "title": "Russian shadow fleet tankers go dark near North Atlantic deep - sea cable",
-      "url": "https://www.thenationalnews.com/news/uk/2026/12/28/russian-shadow-fleet-tankers-go-dark-near-north-atlantic-deep-sea-cable/",
-      "source": "thenationalnews.com",
-      "source_type": "news",
-      "published_at": "2026-12-29T04:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-0f2eac6d1520",
-      "title": "Experts question Trump claim of Cuban  deadly threat",
-      "url": "https://www.dailyadvertiser.com.au/story/9414908/experts-question-trumps-claim-of-cuban-deadly-threat/",
-      "source": "dailyadvertiser.com.au",
-      "source_type": "news",
-      "published_at": "2026-12-29T04:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-7b07e86fc069",
-      "title": "Trump bets on Cuba strike as uncertainty grows over next phase of US policy",
-      "url": "https://www.business-standard.com/world-news/trump-bets-on-cuba-strike-as-uncertainty-grows-over-next-phase-of-us-policy-126122900100_1.html",
-      "source": "business-standard.com",
-      "source_type": "news",
-      "published_at": "2026-12-29T04:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-3baa5b88f609",
-      "title": "Markets likely to open flat as Hormuz tanker attacks lift crude above $91",
-      "url": "https://www.thehindubusinessline.com/markets/markets-likely-to-open-flat-as-hormuz-tanker-attacks-lift-crude-above-91/article71867316.ece",
-      "source": "thehindubusinessline.com",
-      "source_type": "news",
-      "published_at": "2026-12-29T04:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-32925998603f",
-      "title": "미국 쿠바 공습 , 불법적인 침략 행위  진보당과 농민단체 비판",
-      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298299&PAGE_CD=N0002&BLCK_NO=&CMPT_CD=M0147",
-      "source": "ohmynews.com",
-      "source_type": "news",
-      "published_at": "2026-12-29T04:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a31e52bfd350",
-      "title": "Argentina rumbo a un récord de exportaciones y a un superávit de u$s30 . 000M",
-      "url": "https://www.iprofesional.com/comex/473570-record-exportador-argentino-sacude-economia-afectar-bolsillo-diciembre-2026",
+      "id": "news-b2f9692eb798",
+      "title": "El mercado anticipa que YPF invertirá u$s8 . 000 M en 2027",
+      "url": "https://www.iprofesional.com/energia/473559-el-mercado-anticipa-que-ypf-invertira-8000-millones-de-dolares-en-2027",
       "source": "iprofesional.com",
       "source_type": "news",
-      "published_at": "2026-12-29T04:00:00Z",
+      "published_at": "2026-12-29T13:15:00Z",
       "categories": [
         "oil"
       ],
@@ -591,12 +506,12 @@
       "change_condition": null
     },
     {
-      "id": "news-81504c3c33e0",
-      "title": "Bí quyết để không gian sống luôn thảnh thơi và tươi mới suốt năm 2027",
-      "url": "https://dantri.com.vn/cong-nghe/bi-quyet-de-khong-gian-song-luon-thanh-thoi-va-tuoi-moi-suot-nam-2027-20261228153501714.htm",
-      "source": "dantri.com.vn",
+      "id": "news-d32c2b6b1ca2",
+      "title": "Markets decline as rising crude prices weigh on sentiment ; Sensex falls 337 points , Nifty slips below 25 , 300",
+      "url": "https://www.tribuneindia.com/news/business/markets-decline-as-rising-crude-prices-weigh-on-sentiment-sensex-falls-337-points-nifty-slips-below-25300/",
+      "source": "tribuneindia.com",
       "source_type": "news",
-      "published_at": "2026-12-29T04:00:00Z",
+      "published_at": "2026-12-29T13:15:00Z",
       "categories": [
         "oil"
       ],
@@ -608,12 +523,12 @@
       "change_condition": null
     },
     {
-      "id": "news-389c63508433",
-      "title": "Plzeňské novinky - Domácí - Kroky united states vytvářejí nebezpečný precedent a hrozby pro celý svět",
-      "url": "https://www.plzenskenovinky.cz/zpravy/zpravy/kroky-usa-vytvareji-nebezpecny-precedent-a-hrozby-pro-cely-svet/",
-      "source": "plzenskenovinky.cz",
+      "id": "news-62d35cc81004",
+      "title": "На Дону более 80 % твердой пшеницы соответствует продовольственным классам качества",
+      "url": "https://u-f.ru/news/food_security/u24974/2026/12/29/432327",
+      "source": "u-f.ru",
       "source_type": "news",
-      "published_at": "2026-12-29T04:00:00Z",
+      "published_at": "2026-12-29T13:15:00Z",
       "categories": [
         "oil"
       ],
@@ -625,12 +540,12 @@
       "change_condition": null
     },
     {
-      "id": "news-222efbae5e1f",
-      "title": "Inside Dangote grand plan to take over regional petroleum sector",
-      "url": "https://www.standardmedia.co.ke/national/article/2001565041/inside-dangotes-grand-plan-to-take-over-regional-petroleum-sector",
-      "source": "standardmedia.co.ke",
+      "id": "news-c49aad5012cd",
+      "title": "中汽协 ： 2026年1至11月新能源汽车销量1646 . 1万辆 ， 同比增长11 . 4 %",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfvhmh1774860.shtml",
+      "source": "finance.sina.com.cn",
       "source_type": "news",
-      "published_at": "2026-12-28T22:15:00Z",
+      "published_at": "2026-12-29T13:15:00Z",
       "categories": [
         "oil"
       ],
@@ -642,12 +557,12 @@
       "change_condition": null
     },
     {
-      "id": "news-b1065e85c8de",
-      "title": "No Fuel Relief for Pakistanis as Govt Keeps Petrol at Rs305 , Diesel at Rs314 for Dec . 29",
-      "url": "https://pakobserver.net/no-fuel-relief-for-pakistanis-as-govt-keeps-petrol-at-rs305-diesel-at-rs314-for-dec-29/",
-      "source": "pakobserver.net",
+      "id": "news-c3c583bd5cef",
+      "title": "Bangladesh : Fear grips Dhaka residents amid worsening law and order situation",
+      "url": "https://www.prokerala.com/news/articles/a1854967.html",
+      "source": "prokerala.com",
       "source_type": "news",
-      "published_at": "2026-12-28T22:15:00Z",
+      "published_at": "2026-12-29T13:15:00Z",
       "categories": [
         "oil"
       ],
@@ -659,12 +574,12 @@
       "change_condition": null
     },
     {
-      "id": "news-72d327a94e04",
-      "title": "美国炸古巴 ， 新的黑天鹅来了",
-      "url": "https://www.163.com/dy/article/LF9TRUCA051188EA.html",
-      "source": "163.com",
+      "id": "news-bf5d361defd8",
+      "title": "Benzin Ve Motorinde ÖTV Artışı Askıya Alınabilir",
+      "url": "https://www.haberts.com/benzin-ve-motorinde-otv-artisi-askiya-alinabilir",
+      "source": "haberts.com",
       "source_type": "news",
-      "published_at": "2026-12-28T22:15:00Z",
+      "published_at": "2026-12-29T13:15:00Z",
       "categories": [
         "oil"
       ],
@@ -676,12 +591,12 @@
       "change_condition": null
     },
     {
-      "id": "news-851135e9e9ba",
-      "title": "The Latest : Trump calls Cuba  a direct threat  in effort to justify US strikes | National News",
-      "url": "http://www.goskagit.com/news/nation/the-latest-trump-calls-cuba-a-direct-threat-in-effort-to-justify-us-strikes/article_e97d3028-2971-56ff-aa4f-8598fb8434fa.html",
-      "source": "goskagit.com",
+      "id": "news-56965afd142a",
+      "title": "Inside Cuba $200 Drone Secret : Expert Warns How Cheap Hobby Tech Could Be Turned Into Deadly Weapons",
+      "url": "https://www.ibtimes.co.uk/cuba-alleged-weapons-programme-200-drone-1841610",
+      "source": "ibtimes.co.uk",
       "source_type": "news",
-      "published_at": "2026-12-28T22:15:00Z",
+      "published_at": "2026-12-29T13:15:00Z",
       "categories": [
         "oil"
       ],
@@ -693,12 +608,12 @@
       "change_condition": null
     },
     {
-      "id": "news-f985ef2671c0",
-      "title": "US stocks slip following US strikes on Cuba , pullback in Big Tech stocks",
-      "url": "http://www.goskagit.com/news/world/us-stocks-slip-following-us-strikes-on-cuba-pullback-in-big-tech-stocks/article_c45da0b6-71ed-5cc0-bde1-49d1e3878905.html",
-      "source": "goskagit.com",
+      "id": "news-b4dd8d8631a9",
+      "title": "US - Angriff auf Kuba : Diese Branchen könnte es noch hart treffen",
+      "url": "https://www.boerse-online.de/nachrichten/aktien/us-angriff-auf-kuba-diese-branchen-koennte-es-noch-hart-treffen--20480734.html",
+      "source": "boerse-online.de",
       "source_type": "news",
-      "published_at": "2026-12-28T22:15:00Z",
+      "published_at": "2026-12-29T13:15:00Z",
       "categories": [
         "oil"
       ],
@@ -710,12 +625,12 @@
       "change_condition": null
     },
     {
-      "id": "news-0336b1109dc9",
-      "title": "The Latest : Trump justifies strikes on Cuba , claiming its drones could reach the US in  minutes",
-      "url": "http://www.theitem.com/stories/the-latest-trump-justifies-strikes-on-cuba-claiming-its-drones-could-reach-the-us-in-minutes,449818",
-      "source": "theitem.com",
+      "id": "news-2e6895e14328",
+      "title": "BÖRSE ONLINE : Börsennachrichten & Aktienanalysen",
+      "url": "https://www.boerse-online.de/dpa-afx/roundupaktien-frankfurt-eroeffnung-jahresendally-laeuft-weiter-575426.html",
+      "source": "boerse-online.de",
       "source_type": "news",
-      "published_at": "2026-12-28T22:15:00Z",
+      "published_at": "2026-12-29T13:15:00Z",
       "categories": [
         "oil"
       ],
@@ -727,12 +642,12 @@
       "change_condition": null
     },
     {
-      "id": "news-512a68868a5b",
-      "title": "Wall Street rattled as US strikes Cuba",
-      "url": "https://www.nbr.co.nz/morning-brew/template-morning-brew-change-url-23/",
-      "source": "nbr.co.nz",
+      "id": "news-c6bea89cecc7",
+      "title": "Ohromte návštěvu bez hodin u plotny ! Jednohubky přímo od šéfkuchaře",
+      "url": "https://www.ahaonline.cz/clanek/musite-vedet/240399/ohromte-navstevu-bez-hodin-u-plotny-jednohubky-primo-od-sefkuchare.html",
+      "source": "ahaonline.cz",
       "source_type": "news",
-      "published_at": "2026-12-28T22:15:00Z",
+      "published_at": "2026-12-29T13:15:00Z",
       "categories": [
         "oil"
       ],
@@ -744,12 +659,12 @@
       "change_condition": null
     },
     {
-      "id": "news-bc379e429aac",
-      "title": "Rocío Nahle avisa que Pemex puede dar más concesiones en las Altas Montañas",
-      "url": "https://www.eldictamen.mx/rocio-nahle-avisa-que-pemex-puede-dar-mas-concesiones-en-las-altas-montanas-tras-suspension-de-las-estaciones/",
-      "source": "eldictamen.mx",
+      "id": "news-186a0fdf6baf",
+      "title": "El precio del petróleo se ubica por los 90 dólares en medio de las dudas por los diálogos entre EE . UU . e Irán",
+      "url": "https://www.portafolio.co/internacional/el-precio-del-petroleo-se-ubica-por-los-90-dolares-en-medio-de-las-dudas-por-los-dialogos-entre-ee-uu-e-iran-509174",
+      "source": "portafolio.co",
       "source_type": "news",
-      "published_at": "2026-12-28T22:15:00Z",
+      "published_at": "2026-12-29T13:15:00Z",
       "categories": [
         "oil"
       ],
@@ -761,14 +676,99 @@
       "change_condition": null
     },
     {
-      "id": "news-87d55b4c5653",
-      "title": "Dow Drops 57 , Nasdaq Slides 97 , S & P 500 Loses 12",
-      "url": "https://tvnewscheck.com/business/article/dow-drops-57-nasdaq-slides-97-sp-500-loses-12/",
-      "source": "tvnewscheck.com",
+      "id": "news-891421b6ff10",
+      "title": "Європа послаблює ESG - вимоги : чому українському бізнесу рано святкувати перемогу",
+      "url": "https://focus.ua/uk/opinions/779763-yevropa-poslablyuye-esg-vimogi-chomu-ukrajinskomu-biznesu-rano-svyatkuvati-peremogu",
+      "source": "focus.ua",
       "source_type": "news",
-      "published_at": "2026-12-28T22:15:00Z",
+      "published_at": "2026-12-29T13:15:00Z",
       "categories": [
-        "oil"
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-eacf75e3c644",
+      "title": "Porter pilots deal may strain airline finances as it looks to lock in growth",
+      "url": "https://www.thepeterboroughexaminer.com/business/porter-pilots-deal-may-strain-airline-s-finances-as-it-looks-to-lock-in-growth/article_514bddad-198e-5b02-b082-9ca977e2e19a.html",
+      "source": "thepeterboroughexaminer.com",
+      "source_type": "news",
+      "published_at": "2026-12-29T13:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-26c890525690",
+      "title": "Xinhua Headlines : U . S . military strike on Cuba draws widespread intl condemnation",
+      "url": "http://www.austinglobe.com/news/279531518/xinhua-headlines-us-military-strike-on-cuba-draws-widespread-intl-condemnation",
+      "source": "austinglobe.com",
+      "source_type": "news",
+      "published_at": "2026-12-29T13:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-bdc547481824",
+      "title": "Το Ισραήλ περνά στην εποχή του ρομποτικού πολέμου με νέο κλάδο στις  Ενοπλες Δυναμεις και ένα εκατομμύριο drones έως το 2028",
+      "url": "https://www.protothema.gr/world/article/1934675/to-israil-dimiourgei-neo-klado-stis-enoples-dunameis-podarei-sta-robot-kai-rihnei-sta-pedia-ena-ekatommurio-drones/",
+      "source": "protothema.gr",
+      "source_type": "news",
+      "published_at": "2026-12-29T13:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-59f2f7fe22d1",
+      "title": "Потап і Каменських заспівали з росіянами у новорічному шоу ( фото )",
+      "url": "https://focus.ua/uk/lifestyle/779805-potap-i-kamenskih-zaspivali-z-rosiyanami-u-novorichnomu-shou-foto",
+      "source": "focus.ua",
+      "source_type": "news",
+      "published_at": "2026-12-29T13:15:00Z",
+      "categories": [
+        "geopolitics"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-d0b2878ac225",
+      "title": "2026热销车前十格局生变 ： 新能源霸榜 燃油车仅剩博越L - 智能汽车 - ITBear科技资讯",
+      "url": "https://www.itbear.com.cn/html/2026-12/1648574.html",
+      "source": "itbear.com.cn",
+      "source_type": "news",
+      "published_at": "2026-12-29T13:15:00Z",
+      "categories": [
+        "geopolitics"
       ],
       "importance": 3,
       "facts": null,
