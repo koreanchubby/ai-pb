@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T22:35:44Z",
+  "generated_at": "2026-12-29T04:40:23Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 30
+      "count": 15
     },
     {
       "source": "한국은행 ECOS",
@@ -36,8 +36,9 @@
     },
     {
       "source": "한국투자증권",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "skipped": true,
+      "reason": "수집 시각 아님(KST 7시·15시만, 이전 값 유지)"
     },
     {
       "source": "FRED",
@@ -46,6 +47,31 @@
     }
   ],
   "items": [
+    {
+      "id": "market-0ccdc602471c",
+      "title": "원/달러 환율(매매기준율) 1336.7원 (직전 대비 +1.3원)",
+      "url": "https://ecos.bok.or.kr/#731Y001",
+      "source": "한국은행 ECOS",
+      "source_type": "market",
+      "published_at": "2026-12-28T15:00:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 5,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null,
+      "value": {
+        "latest": 1336.7,
+        "previous": 1335.4,
+        "change": 1.3,
+        "unit": "원",
+        "date": "20261229",
+        "alert_threshold": 15.0
+      }
+    },
     {
       "id": "market-42ddab02eaf0",
       "title": "미국 10년물 국채금리 5.04% (직전 대비 0%p)",
@@ -70,31 +96,6 @@
         "date": "2026-12-28",
         "alert_threshold": 0.15,
         "indicator": "us10y"
-      }
-    },
-    {
-      "id": "market-1f6c85f2a73f",
-      "title": "원/달러 환율(매매기준율) 1335.4원 (직전 대비 -2.8원)",
-      "url": "https://ecos.bok.or.kr/#731Y001",
-      "source": "한국은행 ECOS",
-      "source_type": "market",
-      "published_at": "2026-12-27T15:00:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 5,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null,
-      "value": {
-        "latest": 1335.4,
-        "previous": 1338.2,
-        "change": -2.8,
-        "unit": "원",
-        "date": "20261228",
-        "alert_threshold": 15.0
       }
     },
     {
@@ -147,6 +148,42 @@
         "alert_threshold": 3.0,
         "indicator": "wti"
       }
+    },
+    {
+      "id": "news-89306a5cb679",
+      "title": "Update : China to adjust import tariff rates and tariff lines from 2027",
+      "url": "http://www.vietnamtribune.com/news/279530832/update-china-to-adjust-import-tariff-rates-and-tariff-lines-from-2027",
+      "source": "vietnamtribune.com",
+      "source_type": "news",
+      "published_at": "2026-12-29T04:00:00Z",
+      "categories": [
+        "oil",
+        "geopolitics"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-d539313ec028",
+      "title": "Colombian Peso Slips to 3 , 416 per Dollar | Colombia Market Report …",
+      "url": "https://www.riotimesonline.com/colombia-markets-colcap-peso-monday-december-28-2026/",
+      "source": "riotimesonline.com",
+      "source_type": "news",
+      "published_at": "2026-12-29T04:00:00Z",
+      "categories": [
+        "oil",
+        "fx"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
     },
     {
       "id": "news-500436b6f403",
@@ -401,6 +438,193 @@
       "change_condition": null
     },
     {
+      "id": "news-52f2783cf508",
+      "title": "Ngày càng có nhiều người tử vong vì tiểu đường , bác sĩ nói thẳng : Thà ăn nhiều thịt còn ít hại hơn 4 món !",
+      "url": "https://cafebiz.vn/ngay-cang-co-nhieu-nguoi-tu-vong-vi-tieu-duong-bac-si-noi-thang-tha-an-nhieu-thit-con-it-hai-hon-4-mon-176261229092455728.chn",
+      "source": "cafebiz.vn",
+      "source_type": "news",
+      "published_at": "2026-12-29T04:15:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f57fc151e229",
+      "title": "Здесь никто не сдается ! Что известно о ситуации на Кубе на утро вторника",
+      "url": "https://rg.ru/2026/12/29/kuba-rezko-otreagirovala-na-udary-ssha-iskliuchiv-dialog-s-vashingtonom.html",
+      "source": "rg.ru",
+      "source_type": "news",
+      "published_at": "2026-12-29T04:15:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a20b60469613",
+      "title": "笃行研究路 ， 上医学子再添新成果",
+      "url": "https://news.fudan.edu.cn/2026/1221/c40a151678/page.htm",
+      "source": "news.fudan.edu.cn",
+      "source_type": "news",
+      "published_at": "2026-12-29T04:15:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-d5ef9644fce1",
+      "title": "Russian shadow fleet tankers go dark near North Atlantic deep - sea cable",
+      "url": "https://www.thenationalnews.com/news/uk/2026/12/28/russian-shadow-fleet-tankers-go-dark-near-north-atlantic-deep-sea-cable/",
+      "source": "thenationalnews.com",
+      "source_type": "news",
+      "published_at": "2026-12-29T04:15:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-0f2eac6d1520",
+      "title": "Experts question Trump claim of Cuban  deadly threat",
+      "url": "https://www.dailyadvertiser.com.au/story/9414908/experts-question-trumps-claim-of-cuban-deadly-threat/",
+      "source": "dailyadvertiser.com.au",
+      "source_type": "news",
+      "published_at": "2026-12-29T04:15:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7b07e86fc069",
+      "title": "Trump bets on Cuba strike as uncertainty grows over next phase of US policy",
+      "url": "https://www.business-standard.com/world-news/trump-bets-on-cuba-strike-as-uncertainty-grows-over-next-phase-of-us-policy-126122900100_1.html",
+      "source": "business-standard.com",
+      "source_type": "news",
+      "published_at": "2026-12-29T04:15:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-3baa5b88f609",
+      "title": "Markets likely to open flat as Hormuz tanker attacks lift crude above $91",
+      "url": "https://www.thehindubusinessline.com/markets/markets-likely-to-open-flat-as-hormuz-tanker-attacks-lift-crude-above-91/article71867316.ece",
+      "source": "thehindubusinessline.com",
+      "source_type": "news",
+      "published_at": "2026-12-29T04:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-32925998603f",
+      "title": "미국 쿠바 공습 , 불법적인 침략 행위  진보당과 농민단체 비판",
+      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298299&PAGE_CD=N0002&BLCK_NO=&CMPT_CD=M0147",
+      "source": "ohmynews.com",
+      "source_type": "news",
+      "published_at": "2026-12-29T04:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a31e52bfd350",
+      "title": "Argentina rumbo a un récord de exportaciones y a un superávit de u$s30 . 000M",
+      "url": "https://www.iprofesional.com/comex/473570-record-exportador-argentino-sacude-economia-afectar-bolsillo-diciembre-2026",
+      "source": "iprofesional.com",
+      "source_type": "news",
+      "published_at": "2026-12-29T04:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-81504c3c33e0",
+      "title": "Bí quyết để không gian sống luôn thảnh thơi và tươi mới suốt năm 2027",
+      "url": "https://dantri.com.vn/cong-nghe/bi-quyet-de-khong-gian-song-luon-thanh-thoi-va-tuoi-moi-suot-nam-2027-20261228153501714.htm",
+      "source": "dantri.com.vn",
+      "source_type": "news",
+      "published_at": "2026-12-29T04:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-389c63508433",
+      "title": "Plzeňské novinky - Domácí - Kroky united states vytvářejí nebezpečný precedent a hrozby pro celý svět",
+      "url": "https://www.plzenskenovinky.cz/zpravy/zpravy/kroky-usa-vytvareji-nebezpecny-precedent-a-hrozby-pro-cely-svet/",
+      "source": "plzenskenovinky.cz",
+      "source_type": "news",
+      "published_at": "2026-12-29T04:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
       "id": "news-222efbae5e1f",
       "title": "Inside Dangote grand plan to take over regional petroleum sector",
       "url": "https://www.standardmedia.co.ke/national/article/2001565041/inside-dangotes-grand-plan-to-take-over-regional-petroleum-sector",
@@ -545,227 +769,6 @@
       "published_at": "2026-12-28T22:15:00Z",
       "categories": [
         "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-9eee82af6edc",
-      "title": "Στον αέρα η ευρωπαϊκή στρατηγική ; Η TotalEnergies συνεχίζει να ποντάρει στο ρωσικό φυσικό αέριο",
-      "url": "https://www.bankingnews.gr/diethni/articles/919671/ston-aera-e-europaike-strategike-e-totalenergies-synechizei-na-pontarei-sto-rosiko-physiko-aerio",
-      "source": "bankingnews.gr",
-      "source_type": "news",
-      "published_at": "2026-12-28T21:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-e1db29be1939",
-      "title": "الوطني مؤشرات النشاط الاقتصادي مستقرة مع",
-      "url": "https://www.alanba.com.kw/1391162/",
-      "source": "alanba.com.kw",
-      "source_type": "news",
-      "published_at": "2026-12-28T21:45:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-54d0f3d426c4",
-      "title": "쿠바 타격직후 원 - 달러 환율 1340원대로 … 비트코인 3 . 2 % 하락",
-      "url": "https://www.donga.com/news/Economy/article/all/20261229/135280428/2",
-      "source": "donga.com",
-      "source_type": "news",
-      "published_at": "2026-12-28T20:00:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-b90567dc677a",
-      "title": "FPI outflows dont indicate weakness in Indian market : MoS Finance",
-      "url": "https://www.business-standard.com/economy/news/fpi-outflows-don-t-indicate-weakness-in-indian-market-mos-finance-126122800975_1.html",
-      "source": "business-standard.com",
-      "source_type": "news",
-      "published_at": "2026-12-28T20:00:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-c4c473711bbd",
-      "title": "窮人才去日本玩 ？ 旅日達人揭台灣人原話 ： 不是瞧不起日本 - 生活",
-      "url": "https://news.ltn.com.tw/news/life/breakingnews/5686339",
-      "source": "news.ltn.com.tw",
-      "source_type": "news",
-      "published_at": "2026-12-28T18:00:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a2214f20e000",
-      "title": "印尼资源出口外汇专户资金可全额兑换为盾币",
-      "url": "https://www.shangbaoindonesia.com/read/2026/12/28/economy-1798464295",
-      "source": "shangbaoindonesia.com",
-      "source_type": "news",
-      "published_at": "2026-12-28T16:00:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-0fa401c66c2c",
-      "title": "美国空袭古巴再推升美元 ！ 华尔街最拥挤的多头交易 ， 2027年还能走多远 ？",
-      "url": "https://stock.jrj.com.cn/2026/12/28192859684111.shtml",
-      "source": "stock.jrj.com.cn",
-      "source_type": "news",
-      "published_at": "2026-12-28T15:45:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1eb4f1071d4e",
-      "title": "[ 收购 ] 丽尚国潮 ( 600738 ): 财通证券股份有限公司关于浙江元明控股有限公司要约收购兰州丽尚国潮实业集团股份有限公司之独立核查意见 - CFi . CN 中财网",
-      "url": "http://www.cfi.net.cn/p20261228003243.html",
-      "source": "cfi.net.cn",
-      "source_type": "news",
-      "published_at": "2026-12-28T14:00:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-e1e379e621ab",
-      "title": "World shares are mixed and US futures slip after US launches strikes on Cuba – KTBB News , Weather , Talk",
-      "url": "https://ktbb.com/post/?p=1571066",
-      "source": "ktbb.com",
-      "source_type": "news",
-      "published_at": "2026-12-28T14:00:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-fa1d3eb4a542",
-      "title": "_ 大地熊 ( 688077 ) 股吧 _ 东方财富网股吧",
-      "url": "https://guba.eastmoney.com/o/news,688077,1815778619.html",
-      "source": "guba.eastmoney.com",
-      "source_type": "news",
-      "published_at": "2026-12-28T14:00:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-80f008a8ae86",
-      "title": "美 , 쿠바 정밀 타격 … 韓 금융 · 산업 · 안보 영향 촉각",
-      "url": "https://www.etnews.com/20261228000427",
-      "source": "etnews.com",
-      "source_type": "news",
-      "published_at": "2026-12-28T13:15:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-8d7a8a4d0bd5",
-      "title": "[ 收购 ] 丽尚国潮 ( 600738 ): 兰州丽尚董事会关于浙江元明控股有限公司要约收购事宜致全体股东的报告书 - CFi . CN 中财网",
-      "url": "http://www.cfi.net.cn/p20261228002623.html",
-      "source": "cfi.net.cn",
-      "source_type": "news",
-      "published_at": "2026-12-28T12:15:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-58844a49fc49",
-      "title": "AI热潮推动美元强势 2026年或成最佳一年 - CFi . CN 中财网",
-      "url": "http://www.cfi.net.cn/p20261228002470.html",
-      "source": "cfi.net.cn",
-      "source_type": "news",
-      "published_at": "2026-12-28T12:00:00Z",
-      "categories": [
-        "fx"
       ],
       "importance": 3,
       "facts": null,
