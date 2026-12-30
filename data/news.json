@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T09:26:27Z",
+  "generated_at": "2026-12-30T17:42:51Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
     },
     {
       "source": "한국은행 ECOS",
@@ -393,24 +393,6 @@
       "categories": [
         "fx",
         "semis"
-      ],
-      "importance": 4,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f90d769ae80a",
-      "title": "IRGC Christmas message shatters anti - Iran propaganda , calls out Washington war - driven agenda",
-      "url": "https://www.presstv.co.uk/Detail/2026/12/27/784195/irgcs-christmas-message-shatters-anti-iran-propaganda-and-calls-out-washingtons-war-driven-agenda",
-      "source": "presstv.co.uk",
-      "source_type": "news",
-      "published_at": "2026-12-27T16:00:00Z",
-      "categories": [
-        "oil",
-        "geopolitics"
       ],
       "importance": 4,
       "facts": null,
