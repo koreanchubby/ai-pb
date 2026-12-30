@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T17:42:51Z",
+  "generated_at": "2026-12-30T23:41:44Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -48,6 +48,23 @@
   ],
   "items": [
     {
+      "id": "official-7baaf2851199",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "source": "Federal Reserve",
+      "source_type": "official",
+      "published_at": "2026-12-30T19:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 7,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
       "id": "market-d95ba05f4111",
       "title": "원/달러 환율(매매기준율) 1332.8원 (직전 대비 -3.9원)",
       "url": "https://ecos.bok.or.kr/#731Y001",
@@ -70,6 +87,32 @@
         "unit": "원",
         "date": "20261230",
         "alert_threshold": 15.0
+      }
+    },
+    {
+      "id": "market-172fc07c75fb",
+      "title": "WTI 원유 가격 80.9달러 (직전 대비 -1.52달러)",
+      "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "source": "FRED",
+      "source_type": "market",
+      "published_at": "2026-12-29T00:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 5,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null,
+      "value": {
+        "latest": 80.9,
+        "previous": 82.42,
+        "change": -1.52,
+        "unit": "달러",
+        "date": "2026-12-29",
+        "alert_threshold": 3.0,
+        "indicator": "wti"
       }
     },
     {
@@ -121,32 +164,6 @@
         "unit": "%",
         "date": "20261228",
         "alert_threshold": 0.25
-      }
-    },
-    {
-      "id": "market-161aa2f209cb",
-      "title": "WTI 원유 가격 86.64달러 (직전 대비 +2.17달러)",
-      "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-      "source": "FRED",
-      "source_type": "market",
-      "published_at": "2026-12-22T00:00:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 5,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null,
-      "value": {
-        "latest": 86.64,
-        "previous": 84.47,
-        "change": 2.17,
-        "unit": "달러",
-        "date": "2026-12-22",
-        "alert_threshold": 3.0,
-        "indicator": "wti"
       }
     },
     {
