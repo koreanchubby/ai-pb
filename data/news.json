@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T01:56:48Z",
+  "generated_at": "2026-12-30T09:26:27Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": false,
-      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
+      "ok": true,
+      "count": 30
     },
     {
       "source": "한국은행 ECOS",
@@ -99,12 +99,12 @@
       }
     },
     {
-      "id": "market-67fb7f90e538",
+      "id": "market-ff9e65ce6711",
       "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
       "url": "https://ecos.bok.or.kr/#722Y001",
       "source": "한국은행 ECOS",
       "source_type": "market",
-      "published_at": "2026-12-26T15:00:00Z",
+      "published_at": "2026-12-27T15:00:00Z",
       "categories": [
         "rates"
       ],
@@ -119,7 +119,7 @@
         "previous": 3.25,
         "change": 0.0,
         "unit": "%",
-        "date": "20261227",
+        "date": "20261228",
         "alert_threshold": 0.25
       }
     },
@@ -148,6 +148,24 @@
         "alert_threshold": 3.0,
         "indicator": "wti"
       }
+    },
+    {
+      "id": "news-60921fbdf42e",
+      "title": "Asia divisa e chip sotto pressione : perché il mercato aspetta la Fed",
+      "url": "https://www.soldionline.it/notizie/mercati-esteri/asia-divisa-e-chip-sotto-pressione-perche-il-mercato-aspetta-la-fed",
+      "source": "soldionline.it",
+      "source_type": "news",
+      "published_at": "2026-12-30T09:00:00Z",
+      "categories": [
+        "rates",
+        "semis"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
     },
     {
       "id": "news-ff823f0bb815",
@@ -402,17 +420,16 @@
       "change_condition": null
     },
     {
-      "id": "news-4683365a2286",
-      "title": "반도체가 받쳐 세운 수출 1조달러 … 새해에도 기댈 곳은 반도체",
-      "url": "https://www.etoday.co.kr/news/view/2665474",
-      "source": "etoday.co.kr",
+      "id": "news-7ebefe2e8cd7",
+      "title": "BÖRSE ONLINE : Börsennachrichten & Aktienanalysen",
+      "url": "https://www.boerse-online.de/dpa-afx/aktien-asien-ueberwiegend-leichte-gewinne-575591.html",
+      "source": "boerse-online.de",
       "source_type": "news",
-      "published_at": "2026-12-27T05:30:00Z",
+      "published_at": "2026-12-30T09:00:00Z",
       "categories": [
-        "fx",
-        "semis"
+        "rates"
       ],
-      "importance": 4,
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -420,12 +437,80 @@
       "change_condition": null
     },
     {
-      "id": "news-ef15ce7f3278",
-      "title": "Arab News | Chinese foreign minister hails  historic  year in US ties",
-      "url": "https://www.arabnews.com/world/chinese-foreign-minister-hails-historic-year-in-us-ties-3018215",
-      "source": "arabnews.com",
+      "id": "news-21492a867f54",
+      "title": "金融业大事追踪 ： 国家中小企业发展基金二期成立大会在北京举行",
+      "url": "https://finance.jrj.com.cn/2026/12/30161259714468.shtml",
+      "source": "finance.jrj.com.cn",
       "source_type": "news",
-      "published_at": "2026-12-29T20:45:00Z",
+      "published_at": "2026-12-30T09:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a8cbb4659433",
+      "title": "Háir vextir skekkja myndina af arsemi íslensku bankanna",
+      "url": "https://www.visir.is/g/20262983667d/hair-vextir-skekkja-myndina-af-ardsemi-islensku-bankanna",
+      "source": "visir.is",
+      "source_type": "news",
+      "published_at": "2026-12-30T09:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-4bfccff79ba6",
+      "title": "ارتفاع أسعار الذهب من أدنى مستوى في شهر قبل صدور « محضر الفيدرالي »",
+      "url": "https://www.vetogate.com/5801786",
+      "source": "vetogate.com",
+      "source_type": "news",
+      "published_at": "2026-12-30T09:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-de6a89540cbd",
+      "title": "30 Aralık Çarşamba küresel piyasalarda gözler Fedin toplantı tutanaklarına çevrildi",
+      "url": "https://www.gunes.com/ekonomi/30-aralik-carsamba-kuresel-piyasalarda-gozler-fedin-toplanti-tutanaklarina-cevrildi-1231920",
+      "source": "gunes.com",
+      "source_type": "news",
+      "published_at": "2026-12-30T09:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-be23cea54cc9",
+      "title": "3000元左右春节换机 ， 三台热门手机怎么挑 ？ 首推OPPO Reno17",
+      "url": "https://mobile.zol.com.cn/1290/12908064.html",
+      "source": "mobile.zol.com.cn",
+      "source_type": "news",
+      "published_at": "2026-12-30T09:00:00Z",
       "categories": [
         "semis"
       ],
@@ -437,14 +522,14 @@
       "change_condition": null
     },
     {
-      "id": "news-1e0c99c6068a",
-      "title": "Walsin Techology to boost capacity 10 %",
-      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/30/2003870298",
-      "source": "taipeitimes.com",
+      "id": "news-cddeb37cb2a3",
+      "title": "Yen Rises Amid Rising Fx Intervention Risks",
+      "url": "https://www.rttnews.com/story.aspx?Id=3726006",
+      "source": "rttnews.com",
       "source_type": "news",
-      "published_at": "2026-12-29T20:45:00Z",
+      "published_at": "2026-12-30T08:45:00Z",
       "categories": [
-        "semis"
+        "rates"
       ],
       "importance": 3,
       "facts": null,
@@ -454,63 +539,12 @@
       "change_condition": null
     },
     {
-      "id": "news-b2a629e8baed",
-      "title": "AI - free Haiku OS seeing lots of AI - related activity",
-      "url": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
-      "source": "theregister.com",
-      "source_type": "news",
-      "published_at": "2026-12-29T20:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-ae412827e7b5",
-      "title": "Musk , Altman among AI bosses to face Congress under heightened Democratic scrutiny",
-      "url": "https://wabx.net/2026/12/29/us-house-panel-sets-february-hearing-with-leading-ai-executives/",
-      "source": "wabx.net",
-      "source_type": "news",
-      "published_at": "2026-12-29T20:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-33b880038a34",
-      "title": "US export curbs would not affect Taiwan : minister",
-      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/30/2003870299",
-      "source": "taipeitimes.com",
-      "source_type": "news",
-      "published_at": "2026-12-29T20:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-ed8d161c2d8d",
-      "title": "Should Nvidia Investors Be Worried About Anthropic Custom Chip Deals ?",
-      "url": "https://www.fool.com/investing/2026/12/29/should-nvidia-investors-be-worried-about-anthropics-custom-chip-deals/",
+      "id": "news-7eb521f41f32",
+      "title": "President Donald Trump 3 Largest Stock Holdings : The 2 Stocks Id Buy and 1 Id Hold",
+      "url": "https://www.fool.com/investing/2026/12/30/president-donald-trump-s-3-largest-stock-holdings-the-2-stocks-i-d-buy-and-1-i-d-hold/",
       "source": "fool.com",
       "source_type": "news",
-      "published_at": "2026-12-29T20:30:00Z",
+      "published_at": "2026-12-30T08:45:00Z",
       "categories": [
         "semis"
       ],
@@ -522,12 +556,12 @@
       "change_condition": null
     },
     {
-      "id": "news-ce54ba32aac2",
-      "title": "DIGITIMES Today ： 三星追不上台積電不只因良率 ？ | 解讀長鑫反覆進出Section 1260H名單",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000779687_6KE5A9AK91J6ZQ6KVSZ59",
-      "source": "digitimes.com.tw",
+      "id": "news-ab0f63557833",
+      "title": "동부건설 , SK하이닉스 용인 공사 3213억원 수주",
+      "url": "http://www.newstomato.com/ReadNews.aspx?no=1325792",
+      "source": "newstomato.com",
       "source_type": "news",
-      "published_at": "2026-12-29T20:15:00Z",
+      "published_at": "2026-12-30T08:45:00Z",
       "categories": [
         "semis"
       ],
@@ -539,12 +573,12 @@
       "change_condition": null
     },
     {
-      "id": "news-dfecefcaa3b1",
-      "title": "Taiwan pushes back against Trump repeated suggestions the island is part of China",
-      "url": "https://www.wccbcharlotte.com/2026/12/29/taiwan-pushes-back-against-trumps-repeated-suggestions-the-island-is-part-of-china/",
-      "source": "wccbcharlotte.com",
+      "id": "news-250baad1fdd2",
+      "title": "Cuba liberator or impeached President ? - Trinidad Guardian",
+      "url": "https://www.guardian.co.tt/opinion/cubas-liberator-or-impeached-president-6.2.2739546.a1a510ec9e",
+      "source": "guardian.co.tt",
       "source_type": "news",
-      "published_at": "2026-12-29T20:15:00Z",
+      "published_at": "2026-12-30T08:45:00Z",
       "categories": [
         "semis"
       ],
@@ -556,12 +590,29 @@
       "change_condition": null
     },
     {
-      "id": "news-56d95e686003",
-      "title": "SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027",
-      "url": "https://www.fool.com/investing/2026/12/29/spacex-ceo-elon-musk-just-delivered-fantastic-news-for-nvidia-shareholders/?source=iedfolrf0000001",
+      "id": "news-f32fd5225ae8",
+      "title": "朗矽科技联合创始人管理 ： 硅电容风起2026 、 定势2027",
+      "url": "https://www.163.com/dy/article/LFDKT01A0511RIVP.html",
+      "source": "163.com",
+      "source_type": "news",
+      "published_at": "2026-12-30T08:45:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-ac56a62b2e93",
+      "title": "Amazon Just Signed Up for 20 Years of Nuclear Power",
+      "url": "https://www.fool.com/investing/2026/12/30/amazon-just-signed-up-for-20-years-of-nuclear-power/",
       "source": "fool.com",
       "source_type": "news",
-      "published_at": "2026-12-29T20:15:00Z",
+      "published_at": "2026-12-30T08:45:00Z",
       "categories": [
         "semis"
       ],
@@ -573,12 +624,12 @@
       "change_condition": null
     },
     {
-      "id": "news-54a39bf0d4ee",
-      "title": "Nvidia faces growing customer pushback as Google , AMD gain ground",
-      "url": "https://economictimes.indiatimes.com/news/international/business/nvidia-faces-growing-customer-pushback-as-google-amd-gain-ground/articleshow/137147465.cms",
-      "source": "economictimes.indiatimes.com",
+      "id": "news-52d87d999635",
+      "title": "Beyond the US markets : Should Indian investors look to Europe for portfolio diversification in 2027 ?",
+      "url": "https://www.moneycontrol.com/news/business/personal-finance/beyond-the-us-markets-should-indian-investors-look-to-europe-for-portfolio-diversification-in-2027-14113636.html",
+      "source": "moneycontrol.com",
       "source_type": "news",
-      "published_at": "2026-12-29T20:15:00Z",
+      "published_at": "2026-12-30T08:45:00Z",
       "categories": [
         "semis"
       ],
@@ -590,12 +641,46 @@
       "change_condition": null
     },
     {
-      "id": "news-295a3d20e969",
-      "title": "Prediction : This Artificial Intelligence ( AI ) Memory Stock Will Beat Micron in 2027",
-      "url": "https://www.fool.com/investing/2026/12/29/prediction-this-artificial-intelligence-ai-memory-stock-will-beat-micron-in-2027/?source=iedfolrf0000001",
-      "source": "fool.com",
+      "id": "news-8b67add68ae9",
+      "title": "Cosa guardare su Netflix – catalogo aggiornato a Gennaio 2027 - Grazia",
+      "url": "https://www.grazia.it/stile-di-vita/cinema-e-tv/cosa-guardare-su-netflix-gennaio-2027-1024198",
+      "source": "grazia.it",
       "source_type": "news",
-      "published_at": "2026-12-29T20:15:00Z",
+      "published_at": "2026-12-30T08:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-cc82a89324dc",
+      "title": "Sensex , Nifty open higher amid continued FII inflows ; global rate concerns cap gains",
+      "url": "http://www.tucsonpost.com/news/279532817/sensex-nifty-open-higher-amid-continued-fii-inflows-global-rate-concerns-cap-gains",
+      "source": "tucsonpost.com",
+      "source_type": "news",
+      "published_at": "2026-12-30T08:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f6a7c7d67b5c",
+      "title": "מניות השבבים מפילות את סיאול , והאירוע שיכתיב את כיוון השווקים",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001569598",
+      "source": "globes.co.il",
+      "source_type": "news",
+      "published_at": "2026-12-30T08:30:00Z",
       "categories": [
         "semis"
       ],
@@ -607,12 +692,12 @@
       "change_condition": null
     },
     {
-      "id": "news-8b616e7791ef",
-      "title": "The 5 Best Semiconductor ETFs for 2027 | The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/29/5-best-semiconductor-etfs-for-2027/?source=iedfolrf0000001",
-      "source": "fool.com",
+      "id": "news-343d8d45f5d6",
+      "title": "9천  찍었던 코스피 , 5 , 177로 올해 마감 … 연간 상승률 22 . 9 %( 종합 )",
+      "url": "https://www.fnnews.com/news/202612301607582735",
+      "source": "fnnews.com",
       "source_type": "news",
-      "published_at": "2026-12-29T20:15:00Z",
+      "published_at": "2026-12-30T08:30:00Z",
       "categories": [
         "semis"
       ],
@@ -624,12 +709,12 @@
       "change_condition": null
     },
     {
-      "id": "news-c459802b3673",
-      "title": "Moore Threads MTT S180 : herní karta s 96 GB paměti",
-      "url": "https://www.objevit.cz/moore-threads-mtt-s180-herni-karta-96-gb-pameti-t1020405",
-      "source": "objevit.cz",
+      "id": "news-6984177454ba",
+      "title": "פתיחה מעורבת בתל אביב ; מניות הבנייה ממשיכות לאבד גובה",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001569480",
+      "source": "globes.co.il",
       "source_type": "news",
-      "published_at": "2026-12-29T20:15:00Z",
+      "published_at": "2026-12-30T08:30:00Z",
       "categories": [
         "semis"
       ],
@@ -641,12 +726,12 @@
       "change_condition": null
     },
     {
-      "id": "news-d5d3a90c3abf",
-      "title": "Moto G Max : 5 motivos para comprar em 2026",
-      "url": "https://www.oficinadanet.com.br/smartphones/75272-motorola-moto-g-max-motivos-comprar",
-      "source": "oficinadanet.com.br",
+      "id": "news-957365875a1d",
+      "title": "韓半導體生產連2月減 庫存年增45 . 7 %",
+      "url": "https://n.yam.com/Article/20261230633158",
+      "source": "n.yam.com",
       "source_type": "news",
-      "published_at": "2026-12-29T20:00:00Z",
+      "published_at": "2026-12-30T08:30:00Z",
       "categories": [
         "semis"
       ],
@@ -658,99 +743,31 @@
       "change_condition": null
     },
     {
-      "id": "news-5b102639afed",
-      "title": "Red Cross deal renews scrutiny over Trump presidential library foundation donations – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/29/red-cross-deal-renews-scrutiny-over-trumps-presidential-library-foundation-donations-18/",
-      "source": "ghanamma.com",
+      "id": "news-9163dd2ee9dd",
+      "title": "Devisen : Eurokurs fällt weiter - tiefster Stand seit März 2025 | wallstreetONLINE",
+      "url": "https://www.wallstreet-online.de/nachricht/21900924-devisen-eurokurs-faellt-tiefster-stand-maerz-2025",
+      "source": "wallstreet-online.de",
       "source_type": "news",
-      "published_at": "2026-12-29T20:00:00Z",
+      "published_at": "2026-12-30T08:15:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f9fa16bca033",
+      "title": "Asian shares mixed after pullback in major tech stocks drags Wall St lower",
+      "url": "https://japantoday.com/category/business/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower",
+      "source": "japantoday.com",
+      "source_type": "news",
+      "published_at": "2026-12-30T08:15:00Z",
       "categories": [
         "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-61a2ae18b410",
-      "title": "Borsa : lEuropa resiste , future united states in rosso , Milano +0 , 05 %",
-      "url": "https://www.ilgiornaledivicenza.it/argomenti/economia/economia-nazionale/borsa-l-europa-resiste-future-usa-in-rosso-milano-0-05-1.13224123",
-      "source": "ilgiornaledivicenza.it",
-      "source_type": "news",
-      "published_at": "2026-12-29T13:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-b58f4cf1f3dd",
-      "title": "Stock Market : ಷೇರುಪೇಟೆ ಸೂಚ್ಯಂಕ 300ಕ್ಕೂ ಅಧಿಕ ಅಂಕ ಇಳಿಕೆ : ವಹಿವಾಟು ಅಂತ್ಯ | Udayavani - Latest Kannada News , Udayavani Newspaper",
-      "url": "https://udayavani.com/business-news/stock-settles-350-pts-lower-from-days-high-nifty-ends-below-25300-113282",
-      "source": "udayavani.com",
-      "source_type": "news",
-      "published_at": "2026-12-29T13:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-2a58fc9e46fa",
-      "title": "FRONTERA AND EXCELERATE FINALIZE AGREEMENTS TO SECURE FSRU DEPLOYMENTS FOR THE PUERTO BAHÍA REGASIFICATION PROJECT",
-      "url": "https://www.prnewswire.com/news-releases/frontera-and-excelerate-finalize-agreements-to-secure-fsru-deployments-for-the-puerto-bahia-regasification-project-302975810.html",
-      "source": "prnewswire.com",
-      "source_type": "news",
-      "published_at": "2026-12-29T13:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-b2f9692eb798",
-      "title": "El mercado anticipa que YPF invertirá u$s8 . 000 M en 2027",
-      "url": "https://www.iprofesional.com/energia/473559-el-mercado-anticipa-que-ypf-invertira-8000-millones-de-dolares-en-2027",
-      "source": "iprofesional.com",
-      "source_type": "news",
-      "published_at": "2026-12-29T13:15:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d32c2b6b1ca2",
-      "title": "Markets decline as rising crude prices weigh on sentiment ; Sensex falls 337 points , Nifty slips below 25 , 300",
-      "url": "https://www.tribuneindia.com/news/business/markets-decline-as-rising-crude-prices-weigh-on-sentiment-sensex-falls-337-points-nifty-slips-below-25300/",
-      "source": "tribuneindia.com",
-      "source_type": "news",
-      "published_at": "2026-12-29T13:15:00Z",
-      "categories": [
-        "oil"
       ],
       "importance": 3,
       "facts": null,
