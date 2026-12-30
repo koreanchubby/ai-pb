@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T21:15:44Z",
+  "generated_at": "2026-12-30T01:56:48Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
     },
     {
       "source": "한국은행 ECOS",
@@ -48,12 +48,12 @@
   ],
   "items": [
     {
-      "id": "market-0ccdc602471c",
-      "title": "원/달러 환율(매매기준율) 1336.7원 (직전 대비 +1.3원)",
+      "id": "market-d95ba05f4111",
+      "title": "원/달러 환율(매매기준율) 1332.8원 (직전 대비 -3.9원)",
       "url": "https://ecos.bok.or.kr/#731Y001",
       "source": "한국은행 ECOS",
       "source_type": "market",
-      "published_at": "2026-12-28T15:00:00Z",
+      "published_at": "2026-12-29T15:00:00Z",
       "categories": [
         "fx"
       ],
@@ -64,11 +64,11 @@
       "counter_evidence": null,
       "change_condition": null,
       "value": {
-        "latest": 1336.7,
-        "previous": 1335.4,
-        "change": 1.3,
+        "latest": 1332.8,
+        "previous": 1336.7,
+        "change": -3.9,
         "unit": "원",
-        "date": "20261229",
+        "date": "20261230",
         "alert_threshold": 15.0
       }
     },
@@ -410,24 +410,6 @@
       "published_at": "2026-12-27T05:30:00Z",
       "categories": [
         "fx",
-        "semis"
-      ],
-      "importance": 4,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-8a041e5910e7",
-      "title": "Trump to sign chip export bill but keep say on chip sales",
-      "url": "http://www.newyorktelegraph.com/news/279525153/trump-to-sign-chip-export-bill-but-keep-say-on-chip-sales",
-      "source": "newyorktelegraph.com",
-      "source_type": "news",
-      "published_at": "2026-12-26T22:30:00Z",
-      "categories": [
-        "geopolitics",
         "semis"
       ],
       "importance": 4,
