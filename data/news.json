@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T15:22:20Z",
+  "generated_at": "2026-12-31T21:54:01Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -284,24 +284,6 @@
       "categories": [
         "fx",
         "oil"
-      ],
-      "importance": 4,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-0d942bd9d755",
-      "title": "Stocks falter on chip woes ; attack on Cuba lifts dollar",
-      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/29/2003870239",
-      "source": "taipeitimes.com",
-      "source_type": "news",
-      "published_at": "2026-12-28T17:00:00Z",
-      "categories": [
-        "fx",
-        "semis"
       ],
       "importance": 4,
       "facts": null,
