@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T11:16:07Z",
+  "generated_at": "2027-01-01T18:55:27Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 30
+      "count": 14
     },
     {
       "source": "한국은행 ECOS",
@@ -258,17 +258,237 @@
       "change_condition": null
     },
     {
-      "id": "news-ff823f0bb815",
-      "title": "[ fn광장 ] 반도체산업 지속성장 위한 5가지 조건",
-      "url": "https://www.fnnews.com/news/202612291910366136",
-      "source": "fnnews.com",
+      "id": "news-43b4f412aa02",
+      "title": "قيود الرقائق الأمريكية على الصين تقترب من أن تصبح قانونا وتنذر بتجدد التوتر التجاري",
+      "url": "https://alquds.com/ar/posts/535294-us-chip-restrictions-become-law-china",
+      "source": "alquds.com",
       "source_type": "news",
-      "published_at": "2026-12-29T12:00:00Z",
+      "published_at": "2027-01-01T18:30:00Z",
       "categories": [
-        "rates",
         "semis"
       ],
-      "importance": 4,
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-93b662d11e92",
+      "title": "الجامعة الأردنيّة في 2026 إنجازاتٌ تُروى وأثرٌ يبقى | تعليم و جامعات",
+      "url": "https://www.ammonnews.net/article/1056335",
+      "source": "ammonnews.net",
+      "source_type": "news",
+      "published_at": "2027-01-01T18:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-5baa865f079f",
+      "title": "Trump Best Big Stock Buy of 2026 Nearly Tripled",
+      "url": "https://www.aol.com/articles/trump-best-big-stock-buy-174349000.html",
+      "source": "aol.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T18:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-4e02d154e3e3",
+      "title": "قيود الرقائق الأميركية على الصين تقترب من التحول لقانون وينذر بتجدد التوتر التجاري | اقتصاد",
+      "url": "https://www.ammonnews.net/article/1056336",
+      "source": "ammonnews.net",
+      "source_type": "news",
+      "published_at": "2027-01-01T18:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7ab1712dcb64",
+      "title": "Massive Amazon winter sale starts now and here are the 31 deals I recommend",
+      "url": "https://www.tomsguide.com/sales-events/massive-amazon-winter-sale-starts-now-and-here-are-the-31-deals-i-recommend",
+      "source": "tomsguide.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T18:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-13032f6a0301",
+      "title": "These 3 AI Stocks Could Be 2027 Biggest Winners If Nvidia Woes Continue",
+      "url": "https://www.fool.com/investing/2027/01/01/these-3-ai-stocks-could-be-2027-s-biggest-winners-if-nvidia-s-woes-continue/?source=iedfolrf0000001",
+      "source": "fool.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T18:00:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-e835381b0df3",
+      "title": "الصين تتوعد بالرد بعد حظر بيع سياراتها في الولايات المتحدة",
+      "url": "https://www.aljazeera.net/ebusiness/2027/1/1/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AA%D9%88%D8%B9%D8%AF-%D8%A8%D8%A7%D9%84%D8%B1%D8%AF-%D8%A8%D8%B9%D8%AF-%D8%AD%D8%B8%D8%B1-%D8%A8%D9%8A%D8%B9-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA%D9%87%D8%A7",
+      "source": "aljazeera.net",
+      "source_type": "news",
+      "published_at": "2027-01-01T17:45:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-90eb132e19b9",
+      "title": "US stocks stumble to end 2026 , down for fourth straight day",
+      "url": "https://www.mvariety.com/business/business_news/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day/article_e7aa4301-3b2f-4420-8b0d-7645bb41d1d2.html",
+      "source": "mvariety.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T17:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-0f37c7154193",
+      "title": "The Chip Crash Spared Just 4 of 21 Stocks , Led by Broadcom and NXP",
+      "url": "https://www.aol.com/articles/chip-crash-spared-just-4-162738000.html",
+      "source": "aol.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T17:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-190feb20d519",
+      "title": "South Carolina Becoming a Power Player in Manufacturing Equipment for Data Centers",
+      "url": "http://www.greenvillebusinessmag.com/stories/south-carolina-becoming-a-power-player-in-manufacturing-equipment-for-data-centers,68589",
+      "source": "greenvillebusinessmag.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T17:15:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-8cdced4369bd",
+      "title": "Wall Street Review : Stocks Lose Momentum in Final Week of 2026 Despite Annual Gains",
+      "url": "https://www.theepochtimes.com/business/wall-street-review-stocks-lose-momentum-in-final-week-of-2026-despite-annual-gains-6143493",
+      "source": "theepochtimes.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T16:45:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-250cd2fb48b6",
+      "title": "قيود الرقائق الأميركية على الصين تقترب من أن تصبح قانونا وتنذر بتجدد التوتر التجاري",
+      "url": "https://assabeel.net/97458",
+      "source": "assabeel.net",
+      "source_type": "news",
+      "published_at": "2027-01-01T16:45:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-4643ca45ce8a",
+      "title": "Jensen Huang Gave Away $126 Million in Nvidia Stock in One Day , but the Public May Never See Where Some Went",
+      "url": "https://www.ibtimes.com.au/jensen-huang-nvidia-share-donation-donor-advised-fund-1882661",
+      "source": "ibtimes.com.au",
+      "source_type": "news",
+      "published_at": "2027-01-01T16:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-5cbb4b144097",
+      "title": "Chips lead South Korea 19th month of export gains",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2027/01/02/2003870472",
+      "source": "taipeitimes.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T16:30:00Z",
+      "categories": [
+        "semis"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -539,227 +759,6 @@
       "published_at": "2027-01-01T09:00:00Z",
       "categories": [
         "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-e2a0bd81079e",
-      "title": "Vietnamese childhood snack wins hearts in South Korea",
-      "url": "https://vietnamnet.vn/en/vietnamese-childhood-snack-wins-hearts-in-south-korea-2588270.html",
-      "source": "vietnamnet.vn",
-      "source_type": "news",
-      "published_at": "2027-01-01T08:45:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f0e055e6f90e",
-      "title": "AI 基建需求暴涨 ， 韩国 12 月半导体出口首破 700 亿美元同比增 258 . 5 %",
-      "url": "https://finance.sina.com.cn/tech/digi/2027-01-01/doc-inkhcnym5503448.shtml",
-      "source": "finance.sina.com.cn",
-      "source_type": "news",
-      "published_at": "2027-01-01T08:15:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-8e93c60677f3",
-      "title": "2027年资本市场 ： 关注  预期差  _ 东方财富网",
-      "url": "https://finance.eastmoney.com/a/202701013969842425.html",
-      "source": "finance.eastmoney.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T08:00:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-18ea8352d934",
-      "title": "美元創逾十年最大年度漲幅 強勢匯率恐重擊跨國企業獲利",
-      "url": "https://n.yam.com/Article/20270101628168",
-      "source": "n.yam.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T04:00:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-082c4359d49b",
-      "title": "新年贺词释放信号 ： 高质量发展  向新向优 ， 背后是一场用人机制之变 _ 凤凰网",
-      "url": "https://news.ifeng.com/c/8zKB1DLm1HZ",
-      "source": "news.ifeng.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T03:00:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-06ea4dfb9812",
-      "title": "집 나간 외국인 , 새해엔 돌아올까 … 연말  팔자  주춤 , 코스피 반등 기대↑ [ 투자360 ]",
-      "url": "https://biz.heraldcorp.com/article/10985932",
-      "source": "biz.heraldcorp.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T02:30:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-8241ebb9fa5d",
-      "title": "Prospera Energy Restarts Operations at Hearts Hill Field",
-      "url": "https://www.elliotlakestandard.ca/press-releases/newsfile/prospera-energy-restarts-operations-at-hearts-hill-field/",
-      "source": "elliotlakestandard.ca",
-      "source_type": "news",
-      "published_at": "2027-01-01T02:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f3e7bf0b8db0",
-      "title": "Petróleo , inflación e IA : las tres amenazas que no lograron tumbar a las bolsas en 2026",
-      "url": "https://www.mundiario.com/economia/petroleo-inflacion-ia-tres-amenazas-que-lograron-tumbar-bolsas-2026/20261231235213461808.html",
-      "source": "mundiario.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T02:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-971baa33687f",
-      "title": "TP . HCM chính thức thu ngân sách vượt 1 triệu tỉ đồng",
-      "url": "https://thanhnien.vn/tphcm-chinh-thuc-thu-ngan-sach-vuot-1-trieu-ti-dong-185261231215232057.htm",
-      "source": "thanhnien.vn",
-      "source_type": "news",
-      "published_at": "2027-01-01T02:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-87b9ee8a902e",
-      "title": "Cómo será Navarra en 2027 : la visión de 10 representantes institucionales",
-      "url": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2027/01/01/sera-navarra-2027-vision-10-representantes-institucionales-847674-84.html",
-      "source": "diariodenavarra.es",
-      "source_type": "news",
-      "published_at": "2027-01-01T02:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-47803f6a145b",
-      "title": "Somebody Lying About Oil  | Peak Oil News and Message Boards",
-      "url": "https://peakoil.com/generalideas/somebodys-lying-about-oil",
-      "source": "peakoil.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T02:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-968b5fa2ea04",
-      "title": "Libya Oil Revival Faces a Crisis of Confidence",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html",
-      "source": "oilprice.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T02:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-b59cfea4bc1e",
-      "title": "Oil Turning turbulence into leverage - The HinduBusinessLine",
-      "url": "https://www.thehindubusinessline.com/opinion/oil-turning-turbulence-into-leverage/article71877326.ece",
-      "source": "thehindubusinessline.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T02:30:00Z",
-      "categories": [
-        "oil"
       ],
       "importance": 3,
       "facts": null,
