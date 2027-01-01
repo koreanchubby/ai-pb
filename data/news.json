@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T02:47:53Z",
+  "generated_at": "2027-01-01T11:16:07Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 15
+      "count": 30
     },
     {
       "source": "한국은행 ECOS",
@@ -116,6 +116,31 @@
       }
     },
     {
+      "id": "market-8f2154f4b98e",
+      "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
+      "url": "https://ecos.bok.or.kr/#722Y001",
+      "source": "한국은행 ECOS",
+      "source_type": "market",
+      "published_at": "2026-12-29T15:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 5,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null,
+      "value": {
+        "latest": 3.25,
+        "previous": 3.25,
+        "change": 0.0,
+        "unit": "%",
+        "date": "20261230",
+        "alert_threshold": 0.25
+      }
+    },
+    {
       "id": "market-172fc07c75fb",
       "title": "WTI 원유 가격 80.9달러 (직전 대비 -1.52달러)",
       "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
@@ -142,29 +167,77 @@
       }
     },
     {
-      "id": "market-e1a8da218111",
-      "title": "한국은행 기준금리 3.25% (직전 대비 0%p)",
-      "url": "https://ecos.bok.or.kr/#722Y001",
-      "source": "한국은행 ECOS",
-      "source_type": "market",
-      "published_at": "2026-12-28T15:00:00Z",
+      "id": "news-340002c7e5c6",
+      "title": "AI chip boom drives South Korea exports to 53 - year high",
+      "url": "https://www.freemalaysiatoday.com/category/business/2027/01/01/ai-chip-boom-drives-south-korea-exports-to-53-year-high",
+      "source": "freemalaysiatoday.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T10:45:00Z",
       "categories": [
-        "rates"
+        "rates",
+        "semis"
       ],
-      "importance": 5,
+      "importance": 4,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
       "counter_evidence": null,
-      "change_condition": null,
-      "value": {
-        "latest": 3.25,
-        "previous": 3.25,
-        "change": 0.0,
-        "unit": "%",
-        "date": "20261229",
-        "alert_threshold": 0.25
-      }
+      "change_condition": null
+    },
+    {
+      "id": "news-b3244f960964",
+      "title": "美 국채금리 급등 , 27년만 최고치 … 새해 코스피  긴장",
+      "url": "https://www.segye.com:443/newsView/20270101507153",
+      "source": "segye.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T10:45:00Z",
+      "categories": [
+        "fx",
+        "rates"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-0b6a8a8b6173",
+      "title": "반도체가 쏘아올린 수출 1조2천억달러 … 새해에도 이어지나",
+      "url": "https://www.fnnews.com/news/202701011115210134",
+      "source": "fnnews.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T04:00:00Z",
+      "categories": [
+        "fx",
+        "semis"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-180a3dee533d",
+      "title": "뉴욕증시 , 유가 급등ㆍ구리 관세 우려에 하락⋯나스닥 0 . 96 % ↓ [ 종합 ]",
+      "url": "https://www.etoday.co.kr/news/view/2667545",
+      "source": "etoday.co.kr",
+      "source_type": "news",
+      "published_at": "2027-01-01T00:00:00Z",
+      "categories": [
+        "fx",
+        "oil",
+        "geopolitics"
+      ],
+      "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
     },
     {
       "id": "news-60921fbdf42e",
@@ -203,17 +276,16 @@
       "change_condition": null
     },
     {
-      "id": "news-89306a5cb679",
-      "title": "Update : China to adjust import tariff rates and tariff lines from 2027",
-      "url": "http://www.vietnamtribune.com/news/279530832/update-china-to-adjust-import-tariff-rates-and-tariff-lines-from-2027",
-      "source": "vietnamtribune.com",
+      "id": "news-a0e0691603b5",
+      "title": "Inflation Tests Central Banks in 2027 as Battle to Tame Prices is Far From Over",
+      "url": "https://english.aawsat.com/business/5359162-inflation-tests-central-banks-2027-battle-tame-prices-far-over",
+      "source": "english.aawsat.com",
       "source_type": "news",
-      "published_at": "2026-12-29T04:00:00Z",
+      "published_at": "2027-01-01T10:45:00Z",
       "categories": [
-        "oil",
-        "geopolitics"
+        "rates"
       ],
-      "importance": 4,
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -221,17 +293,356 @@
       "change_condition": null
     },
     {
-      "id": "news-d539313ec028",
-      "title": "Colombian Peso Slips to 3 , 416 per Dollar | Colombia Market Report …",
-      "url": "https://www.riotimesonline.com/colombia-markets-colcap-peso-monday-december-28-2026/",
-      "source": "riotimesonline.com",
+      "id": "news-8d16f9e4fc20",
+      "title": "30 - year average mortgage rate rises to 7 . 25 % | The Arkansas Democrat - Gazette",
+      "url": "https://www.arkansasonline.com/news/2027/jan/01/30-year-average-mortgage-rate-rises-to-725/",
+      "source": "arkansasonline.com",
       "source_type": "news",
-      "published_at": "2026-12-29T04:00:00Z",
+      "published_at": "2027-01-01T10:45:00Z",
       "categories": [
-        "oil",
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1ca10ea651cd",
+      "title": "This chart shows Europe is ( still ) in trouble",
+      "url": "https://investinglive.com/forex/this-chart-shows-europe-is-still-in-trouble/",
+      "source": "investinglive.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T10:45:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-e848fcd71790",
+      "title": "전 세계 금융권  AI 먹통  공포 … 전산망 복구까지 버틸 대체 수단 준비",
+      "url": "https://www.fnnews.com/news/202701011701360999",
+      "source": "fnnews.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T10:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1c55b82e8791",
+      "title": "Inflation in Kenya edges up to 7 . 7 % as shilling holds steady & global rates loom",
+      "url": "https://hapakenya.com/2027/01/01/inflation-in-kenya-edges-up-to-7-7-as-shilling-holds-steady-global-rates-loom/",
+      "source": "hapakenya.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T10:15:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1def99776e58",
+      "title": "Türkiyenin dev bankasından 2027 beklentisi ! Yıl sonu enflasyon ve faiz tahminlerini açıkladı",
+      "url": "https://www.turkiyegazetesi.com.tr/ekonomi/turkiyenin-dev-bankasindan-2027-beklentisi-yil-sonu-enflasyon-ve-faiz-tahminlerini-ac-1839780",
+      "source": "turkiyegazetesi.com.tr",
+      "source_type": "news",
+      "published_at": "2027-01-01T10:15:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-9869475a9cc0",
+      "title": "직장인도 자영업자도 … 이제는  AI 문해력  이 경쟁력",
+      "url": "https://www.koreatimes.com/article/11637597",
+      "source": "koreatimes.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T10:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-d15ebaa51d79",
+      "title": "Year in review : A look at events in July 2026",
+      "url": "https://www.wellandtribune.ca/news/canada/year-in-review-a-look-at-events-in-july-2026/article_6a3411ad-9f1a-57da-91ac-5943eb9ddf7d.html",
+      "source": "wellandtribune.ca",
+      "source_type": "news",
+      "published_at": "2027-01-01T10:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-2e6f2402373c",
+      "title": "LA 전역이 들썩 … 수퍼보울 축제 어디서 즐길까",
+      "url": "https://www.koreatimes.com/article/11637593",
+      "source": "koreatimes.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T10:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-e49050aae4a8",
+      "title": "침체 피하지만 성장세 둔화 … 고금리 · 고물가는 여전",
+      "url": "https://www.koreatimes.com/article/11637590",
+      "source": "koreatimes.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T10:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-df540abfcf67",
+      "title": "Traders price Fed rate rise in January and further move by March",
+      "url": "https://econotimes.com/Traders-price-Fed-rate-rise-in-January-and-further-move-by-March-1791191",
+      "source": "econotimes.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T09:45:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-0bdf7119416c",
+      "title": "Najveći rast dolara u poslednjih 11 godina : Evro i funta tonu",
+      "url": "https://www.blic.rs/biznis/vesti/najveci-rast-dolara-u-poslednjih-11-godina-evro-i-funta-tonu/388ydtm",
+      "source": "blic.rs",
+      "source_type": "news",
+      "published_at": "2027-01-01T09:30:00Z",
+      "categories": [
+        "rates"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f08ccee7b494",
+      "title": "刚刚 ， 利好来了 ！ 暴增258 . 5 %！",
+      "url": "https://www.163.com/dy/article/LFIRRG4S0519JFL1.html",
+      "source": "163.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T09:15:00Z",
+      "categories": [
         "fx"
       ],
-      "importance": 4,
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-3a7139babd94",
+      "title": "2027年 ， 中国股市机会在哪 ?",
+      "url": "https://www.163.com/dy/article/LFIRE4BV0519DDOA.html",
+      "source": "163.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T09:15:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-53202e5acd86",
+      "title": "Tonga fuel prices to decrease in January 2027",
+      "url": "https://matangitonga.to/2027/01/01/tongas-fuel-prices-decrease-january-2027",
+      "source": "matangitonga.to",
+      "source_type": "news",
+      "published_at": "2027-01-01T09:00:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-84eb78e7edba",
+      "title": "押注  AI交易  买美元 ， 逃离AI泡沫也买美元 ！ 美元指数创下11年来最强年度表现 - 外汇 - 金融界",
+      "url": "https://forex.jrj.com.cn/2027/01/01150859735480.shtml",
+      "source": "forex.jrj.com.cn",
+      "source_type": "news",
+      "published_at": "2027-01-01T09:00:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-e2a0bd81079e",
+      "title": "Vietnamese childhood snack wins hearts in South Korea",
+      "url": "https://vietnamnet.vn/en/vietnamese-childhood-snack-wins-hearts-in-south-korea-2588270.html",
+      "source": "vietnamnet.vn",
+      "source_type": "news",
+      "published_at": "2027-01-01T08:45:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f0e055e6f90e",
+      "title": "AI 基建需求暴涨 ， 韩国 12 月半导体出口首破 700 亿美元同比增 258 . 5 %",
+      "url": "https://finance.sina.com.cn/tech/digi/2027-01-01/doc-inkhcnym5503448.shtml",
+      "source": "finance.sina.com.cn",
+      "source_type": "news",
+      "published_at": "2027-01-01T08:15:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-8e93c60677f3",
+      "title": "2027年资本市场 ： 关注  预期差  _ 东方财富网",
+      "url": "https://finance.eastmoney.com/a/202701013969842425.html",
+      "source": "finance.eastmoney.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T08:00:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-18ea8352d934",
+      "title": "美元創逾十年最大年度漲幅 強勢匯率恐重擊跨國企業獲利",
+      "url": "https://n.yam.com/Article/20270101628168",
+      "source": "n.yam.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T04:00:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-082c4359d49b",
+      "title": "新年贺词释放信号 ： 高质量发展  向新向优 ， 背后是一场用人机制之变 _ 凤凰网",
+      "url": "https://news.ifeng.com/c/8zKB1DLm1HZ",
+      "source": "news.ifeng.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T03:00:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-06ea4dfb9812",
+      "title": "집 나간 외국인 , 새해엔 돌아올까 … 연말  팔자  주춤 , 코스피 반등 기대↑ [ 투자360 ]",
+      "url": "https://biz.heraldcorp.com/article/10985932",
+      "source": "biz.heraldcorp.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T02:30:00Z",
+      "categories": [
+        "fx"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -349,414 +760,6 @@
       "published_at": "2027-01-01T02:30:00Z",
       "categories": [
         "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-6384043b5c48",
-      "title": "Oil Prices Surge Amid Rising Tensions With Iran | NewsRadio WKCY",
-      "url": "https://newsradiowkcy.iheart.com/content/2026-12-31-oil-prices-surge-amid-rising-tensions-with-iran/",
-      "source": "newsradiowkcy.iheart.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T02:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-fbedf3fac232",
-      "title": "Oil Prices Surge Amid Rising Tensions With Iran",
-      "url": "https://960weli.iheart.com/content/2026-12-31-oil-prices-surge-amid-rising-tensions-with-iran/",
-      "source": "960weli.iheart.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T02:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f56331bd3841",
-      "title": "Tankrabatt weg , Steuern steigen : Nach Mitternacht kam der Tank - Schock",
-      "url": "https://www.bild.de/politik/inland/tankrabatt-weg-steuern-steigen-nach-mitternacht-kam-der-tank-schock-6b3612781dbc9f294681e27d",
-      "source": "bild.de",
-      "source_type": "news",
-      "published_at": "2027-01-01T02:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1ec0d5f753de",
-      "title": "一堂和AI  较真  的思政课",
-      "url": "https://baijiahao.baidu.com/s?id=1885868474759235982",
-      "source": "baijiahao.baidu.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T02:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-03488a2e8d6d",
-      "title": "Oil Prices Surge Amid Rising Tensions With Iran | Newsradio WOOD 1300 and 106 . 9 FM",
-      "url": "https://woodradio.iheart.com/content/2026-12-31-oil-prices-surge-amid-rising-tensions-with-iran/",
-      "source": "woodradio.iheart.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T02:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a5d9957c5625",
-      "title": "Bourse de Toronto : les gagnants et les perdants du 31 décembre 2026",
-      "url": "https://www.lesaffaires.com/bourse/revue-des-marches/bourse-de-toronto-les-gagnants-et-les-perdants-du-31-decembre-2026/",
-      "source": "lesaffaires.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T02:30:00Z",
-      "categories": [
-        "oil"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-7ebefe2e8cd7",
-      "title": "BÖRSE ONLINE : Börsennachrichten & Aktienanalysen",
-      "url": "https://www.boerse-online.de/dpa-afx/aktien-asien-ueberwiegend-leichte-gewinne-575591.html",
-      "source": "boerse-online.de",
-      "source_type": "news",
-      "published_at": "2026-12-30T09:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-21492a867f54",
-      "title": "金融业大事追踪 ： 国家中小企业发展基金二期成立大会在北京举行",
-      "url": "https://finance.jrj.com.cn/2026/12/30161259714468.shtml",
-      "source": "finance.jrj.com.cn",
-      "source_type": "news",
-      "published_at": "2026-12-30T09:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-a8cbb4659433",
-      "title": "Háir vextir skekkja myndina af arsemi íslensku bankanna",
-      "url": "https://www.visir.is/g/20262983667d/hair-vextir-skekkja-myndina-af-ardsemi-islensku-bankanna",
-      "source": "visir.is",
-      "source_type": "news",
-      "published_at": "2026-12-30T09:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-4bfccff79ba6",
-      "title": "ارتفاع أسعار الذهب من أدنى مستوى في شهر قبل صدور « محضر الفيدرالي »",
-      "url": "https://www.vetogate.com/5801786",
-      "source": "vetogate.com",
-      "source_type": "news",
-      "published_at": "2026-12-30T09:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-de6a89540cbd",
-      "title": "30 Aralık Çarşamba küresel piyasalarda gözler Fedin toplantı tutanaklarına çevrildi",
-      "url": "https://www.gunes.com/ekonomi/30-aralik-carsamba-kuresel-piyasalarda-gozler-fedin-toplanti-tutanaklarina-cevrildi-1231920",
-      "source": "gunes.com",
-      "source_type": "news",
-      "published_at": "2026-12-30T09:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-be23cea54cc9",
-      "title": "3000元左右春节换机 ， 三台热门手机怎么挑 ？ 首推OPPO Reno17",
-      "url": "https://mobile.zol.com.cn/1290/12908064.html",
-      "source": "mobile.zol.com.cn",
-      "source_type": "news",
-      "published_at": "2026-12-30T09:00:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-cddeb37cb2a3",
-      "title": "Yen Rises Amid Rising Fx Intervention Risks",
-      "url": "https://www.rttnews.com/story.aspx?Id=3726006",
-      "source": "rttnews.com",
-      "source_type": "news",
-      "published_at": "2026-12-30T08:45:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-7eb521f41f32",
-      "title": "President Donald Trump 3 Largest Stock Holdings : The 2 Stocks Id Buy and 1 Id Hold",
-      "url": "https://www.fool.com/investing/2026/12/30/president-donald-trump-s-3-largest-stock-holdings-the-2-stocks-i-d-buy-and-1-i-d-hold/",
-      "source": "fool.com",
-      "source_type": "news",
-      "published_at": "2026-12-30T08:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-ab0f63557833",
-      "title": "동부건설 , SK하이닉스 용인 공사 3213억원 수주",
-      "url": "http://www.newstomato.com/ReadNews.aspx?no=1325792",
-      "source": "newstomato.com",
-      "source_type": "news",
-      "published_at": "2026-12-30T08:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-250baad1fdd2",
-      "title": "Cuba liberator or impeached President ? - Trinidad Guardian",
-      "url": "https://www.guardian.co.tt/opinion/cubas-liberator-or-impeached-president-6.2.2739546.a1a510ec9e",
-      "source": "guardian.co.tt",
-      "source_type": "news",
-      "published_at": "2026-12-30T08:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f32fd5225ae8",
-      "title": "朗矽科技联合创始人管理 ： 硅电容风起2026 、 定势2027",
-      "url": "https://www.163.com/dy/article/LFDKT01A0511RIVP.html",
-      "source": "163.com",
-      "source_type": "news",
-      "published_at": "2026-12-30T08:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-ac56a62b2e93",
-      "title": "Amazon Just Signed Up for 20 Years of Nuclear Power",
-      "url": "https://www.fool.com/investing/2026/12/30/amazon-just-signed-up-for-20-years-of-nuclear-power/",
-      "source": "fool.com",
-      "source_type": "news",
-      "published_at": "2026-12-30T08:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-52d87d999635",
-      "title": "Beyond the US markets : Should Indian investors look to Europe for portfolio diversification in 2027 ?",
-      "url": "https://www.moneycontrol.com/news/business/personal-finance/beyond-the-us-markets-should-indian-investors-look-to-europe-for-portfolio-diversification-in-2027-14113636.html",
-      "source": "moneycontrol.com",
-      "source_type": "news",
-      "published_at": "2026-12-30T08:45:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-8b67add68ae9",
-      "title": "Cosa guardare su Netflix – catalogo aggiornato a Gennaio 2027 - Grazia",
-      "url": "https://www.grazia.it/stile-di-vita/cinema-e-tv/cosa-guardare-su-netflix-gennaio-2027-1024198",
-      "source": "grazia.it",
-      "source_type": "news",
-      "published_at": "2026-12-30T08:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-cc82a89324dc",
-      "title": "Sensex , Nifty open higher amid continued FII inflows ; global rate concerns cap gains",
-      "url": "http://www.tucsonpost.com/news/279532817/sensex-nifty-open-higher-amid-continued-fii-inflows-global-rate-concerns-cap-gains",
-      "source": "tucsonpost.com",
-      "source_type": "news",
-      "published_at": "2026-12-30T08:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f6a7c7d67b5c",
-      "title": "מניות השבבים מפילות את סיאול , והאירוע שיכתיב את כיוון השווקים",
-      "url": "https://www.globes.co.il/news/article.aspx?did=1001569598",
-      "source": "globes.co.il",
-      "source_type": "news",
-      "published_at": "2026-12-30T08:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-343d8d45f5d6",
-      "title": "9천  찍었던 코스피 , 5 , 177로 올해 마감 … 연간 상승률 22 . 9 %( 종합 )",
-      "url": "https://www.fnnews.com/news/202612301607582735",
-      "source": "fnnews.com",
-      "source_type": "news",
-      "published_at": "2026-12-30T08:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-6984177454ba",
-      "title": "פתיחה מעורבת בתל אביב ; מניות הבנייה ממשיכות לאבד גובה",
-      "url": "https://www.globes.co.il/news/article.aspx?did=1001569480",
-      "source": "globes.co.il",
-      "source_type": "news",
-      "published_at": "2026-12-30T08:30:00Z",
-      "categories": [
-        "semis"
       ],
       "importance": 3,
       "facts": null,
