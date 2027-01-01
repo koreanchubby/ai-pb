@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T21:54:01Z",
+  "generated_at": "2027-01-01T02:47:53Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -26,8 +26,8 @@
     },
     {
       "source": "GDELT",
-      "ok": false,
-      "reason": "RuntimeError: GDELT 전체 실패 — rates: HTTPError: HTTP Error 429: Too Many Requests / fx: HTTPError: HTTP Error 429: Too Many Requests / oil: HTTPError: HTTP Error 429: Too Many Requests / semis: HTTPErro"
+      "ok": true,
+      "count": 15
     },
     {
       "source": "한국은행 ECOS",
@@ -239,17 +239,16 @@
       "change_condition": null
     },
     {
-      "id": "news-500436b6f403",
-      "title": "뉴욕증시 , 반도체 수출통제 · 쿠바 공습에 하락 … 나스닥 0 . 38 % ↓",
-      "url": "https://www.newspim.com/news/view/20261229000017",
-      "source": "newspim.com",
+      "id": "news-8241ebb9fa5d",
+      "title": "Prospera Energy Restarts Operations at Hearts Hill Field",
+      "url": "https://www.elliotlakestandard.ca/press-releases/newsfile/prospera-energy-restarts-operations-at-hearts-hill-field/",
+      "source": "elliotlakestandard.ca",
       "source_type": "news",
-      "published_at": "2026-12-28T22:15:00Z",
+      "published_at": "2027-01-01T02:30:00Z",
       "categories": [
-        "oil",
-        "semis"
+        "oil"
       ],
-      "importance": 4,
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -257,17 +256,16 @@
       "change_condition": null
     },
     {
-      "id": "news-7df5ae11145f",
-      "title": "뉴욕증시 , 쿠바 공습 · 대중 AI 칩 규제에 하락 … WTI 80달러 붕괴",
-      "url": "https://www.ddaily.co.kr:443/page/view/2026122906330101404",
-      "source": "ddaily.co.kr",
+      "id": "news-f3e7bf0b8db0",
+      "title": "Petróleo , inflación e IA : las tres amenazas que no lograron tumbar a las bolsas en 2026",
+      "url": "https://www.mundiario.com/economia/petroleo-inflacion-ia-tres-amenazas-que-lograron-tumbar-bolsas-2026/20261231235213461808.html",
+      "source": "mundiario.com",
       "source_type": "news",
-      "published_at": "2026-12-28T22:15:00Z",
+      "published_at": "2027-01-01T02:30:00Z",
       "categories": [
-        "fx",
         "oil"
       ],
-      "importance": 4,
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -275,17 +273,186 @@
       "change_condition": null
     },
     {
-      "id": "news-9c934c49c9c1",
-      "title": "[ 금 / 유가 ] 美 쿠바 공습에도 달러 강세에 유가 하락 … 금값도 후퇴",
-      "url": "https://www.newspim.com/news/view/20261229000016",
-      "source": "newspim.com",
+      "id": "news-971baa33687f",
+      "title": "TP . HCM chính thức thu ngân sách vượt 1 triệu tỉ đồng",
+      "url": "https://thanhnien.vn/tphcm-chinh-thuc-thu-ngan-sach-vuot-1-trieu-ti-dong-185261231215232057.htm",
+      "source": "thanhnien.vn",
       "source_type": "news",
-      "published_at": "2026-12-28T22:15:00Z",
+      "published_at": "2027-01-01T02:30:00Z",
       "categories": [
-        "fx",
         "oil"
       ],
-      "importance": 4,
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-87b9ee8a902e",
+      "title": "Cómo será Navarra en 2027 : la visión de 10 representantes institucionales",
+      "url": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2027/01/01/sera-navarra-2027-vision-10-representantes-institucionales-847674-84.html",
+      "source": "diariodenavarra.es",
+      "source_type": "news",
+      "published_at": "2027-01-01T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-47803f6a145b",
+      "title": "Somebody Lying About Oil  | Peak Oil News and Message Boards",
+      "url": "https://peakoil.com/generalideas/somebodys-lying-about-oil",
+      "source": "peakoil.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-968b5fa2ea04",
+      "title": "Libya Oil Revival Faces a Crisis of Confidence",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html",
+      "source": "oilprice.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-b59cfea4bc1e",
+      "title": "Oil Turning turbulence into leverage - The HinduBusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/oil-turning-turbulence-into-leverage/article71877326.ece",
+      "source": "thehindubusinessline.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-6384043b5c48",
+      "title": "Oil Prices Surge Amid Rising Tensions With Iran | NewsRadio WKCY",
+      "url": "https://newsradiowkcy.iheart.com/content/2026-12-31-oil-prices-surge-amid-rising-tensions-with-iran/",
+      "source": "newsradiowkcy.iheart.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-fbedf3fac232",
+      "title": "Oil Prices Surge Amid Rising Tensions With Iran",
+      "url": "https://960weli.iheart.com/content/2026-12-31-oil-prices-surge-amid-rising-tensions-with-iran/",
+      "source": "960weli.iheart.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f56331bd3841",
+      "title": "Tankrabatt weg , Steuern steigen : Nach Mitternacht kam der Tank - Schock",
+      "url": "https://www.bild.de/politik/inland/tankrabatt-weg-steuern-steigen-nach-mitternacht-kam-der-tank-schock-6b3612781dbc9f294681e27d",
+      "source": "bild.de",
+      "source_type": "news",
+      "published_at": "2027-01-01T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-1ec0d5f753de",
+      "title": "一堂和AI  较真  的思政课",
+      "url": "https://baijiahao.baidu.com/s?id=1885868474759235982",
+      "source": "baijiahao.baidu.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-03488a2e8d6d",
+      "title": "Oil Prices Surge Amid Rising Tensions With Iran | Newsradio WOOD 1300 and 106 . 9 FM",
+      "url": "https://woodradio.iheart.com/content/2026-12-31-oil-prices-surge-amid-rising-tensions-with-iran/",
+      "source": "woodradio.iheart.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-a5d9957c5625",
+      "title": "Bourse de Toronto : les gagnants et les perdants du 31 décembre 2026",
+      "url": "https://www.lesaffaires.com/bourse/revue-des-marches/bourse-de-toronto-les-gagnants-et-les-perdants-du-31-decembre-2026/",
+      "source": "lesaffaires.com",
+      "source_type": "news",
+      "published_at": "2027-01-01T02:30:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -588,57 +755,6 @@
       "source": "globes.co.il",
       "source_type": "news",
       "published_at": "2026-12-30T08:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-957365875a1d",
-      "title": "韓半導體生產連2月減 庫存年增45 . 7 %",
-      "url": "https://n.yam.com/Article/20261230633158",
-      "source": "n.yam.com",
-      "source_type": "news",
-      "published_at": "2026-12-30T08:30:00Z",
-      "categories": [
-        "semis"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-9163dd2ee9dd",
-      "title": "Devisen : Eurokurs fällt weiter - tiefster Stand seit März 2025 | wallstreetONLINE",
-      "url": "https://www.wallstreet-online.de/nachricht/21900924-devisen-eurokurs-faellt-tiefster-stand-maerz-2025",
-      "source": "wallstreet-online.de",
-      "source_type": "news",
-      "published_at": "2026-12-30T08:15:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f9fa16bca033",
-      "title": "Asian shares mixed after pullback in major tech stocks drags Wall St lower",
-      "url": "https://japantoday.com/category/business/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower",
-      "source": "japantoday.com",
-      "source_type": "news",
-      "published_at": "2026-12-30T08:15:00Z",
       "categories": [
         "semis"
       ],
