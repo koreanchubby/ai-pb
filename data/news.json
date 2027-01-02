@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T18:55:27Z",
+  "generated_at": "2027-01-02T00:46:56Z",
   "demo": false,
   "attribution": [
     "뉴스 헤드라인: The GDELT Project (https://www.gdeltproject.org/)",
@@ -27,7 +27,7 @@
     {
       "source": "GDELT",
       "ok": true,
-      "count": 14
+      "count": 15
     },
     {
       "source": "한국은행 ECOS",
@@ -251,6 +251,244 @@
         "semis"
       ],
       "importance": 4,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-b2b7ccacda57",
+      "title": "Cuba Fuel Crisis Deepens After US Strike",
+      "url": "https://www.riotimesonline.com/why-cuba-runs-short-of-fuel-who-supplies-it-2026/",
+      "source": "riotimesonline.com",
+      "source_type": "news",
+      "published_at": "2027-01-02T00:15:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-9e993899146d",
+      "title": "주유소 휘발윳값 33주째 하락 … 경유 10개월만에 1천800원 밑돌아",
+      "url": "https://www.fnnews.com/news/202701020600584431",
+      "source": "fnnews.com",
+      "source_type": "news",
+      "published_at": "2027-01-02T00:15:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-bf515aa66426",
+      "title": "SEO Title : Trump Launches New Iran Strikes After Months of Military Stalemate",
+      "url": "https://finchannel.com/trump-opens-a-new-front-in-the-iran-war-as-israel-targets-the-countrys-supreme-leader/146610/world-2/2027/01/",
+      "source": "finchannel.com",
+      "source_type": "news",
+      "published_at": "2027-01-02T00:15:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f250bc62d0e2",
+      "title": "Iran Leader Exit Odds Jump to 67 % in a Day",
+      "url": "https://www.riotimesonline.com/iran-leader-exit-odds-jump-after-us-strikes/",
+      "source": "riotimesonline.com",
+      "source_type": "news",
+      "published_at": "2027-01-02T00:15:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-3bc9c0b8dc03",
+      "title": "2026年 ， 习近平总书记带领我们开局起步",
+      "url": "http://news.china.com.cn/2027-01/02/content_118836432.shtml",
+      "source": "news.china.com.cn",
+      "source_type": "news",
+      "published_at": "2027-01-02T00:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-f637da00985a",
+      "title": "Съобщения за експлозии в Иран засилват опасенията за възобновяване на военните действия",
+      "url": "https://www.investor.bg/a/593-sigurnost-i-otbrana/441695-saobshteniya-za-eksplozii-v-iran-zasilvat-opaseniyata-za-vazobnovyavane-na-voennite-deystviya",
+      "source": "investor.bg",
+      "source_type": "news",
+      "published_at": "2027-01-02T00:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-3f71bcf74123",
+      "title": "战争阴影下的哈瓦那跨年 ： 黑豆饭 、 骑墙派  与潘多拉魔盒",
+      "url": "https://baijiahao.baidu.com/s?id=1886227384909095592",
+      "source": "baijiahao.baidu.com",
+      "source_type": "news",
+      "published_at": "2027-01-02T00:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-7dad69c5d101",
+      "title": "Estrecho de Ormuz , la ruta petrolera que se convirtió en arma de presión de Irán",
+      "url": "https://www.globalmedia.mx/articles/estrecho_de_ormuz_la_ruta_petrolera_que_se_convirtio_en_arma_de_presion_de_iran",
+      "source": "globalmedia.mx",
+      "source_type": "news",
+      "published_at": "2027-01-02T00:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-d5beab7c8f98",
+      "title": "在新的长征路上奋力创造新的辉煌  -- 时政 -- 人民网",
+      "url": "http://politics.people.com.cn/n1/2027/0102/c461001-40861995.html",
+      "source": "politics.people.com.cn",
+      "source_type": "news",
+      "published_at": "2027-01-02T00:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-6fbd86b3f31b",
+      "title": "El Gobierno Nacional avaló préstamos para rutas , agua y energía en diez distritos en todo 2026",
+      "url": "https://elintransigente.com/2027/01/01/gobierno-nacional-avalo-prestamos-rutas-agua-energia-diez-distritos-todo-2026/",
+      "source": "elintransigente.com",
+      "source_type": "news",
+      "published_at": "2027-01-02T00:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-82f63480bd27",
+      "title": "战争阴影下的哈瓦那跨年 ： 黑豆饭 、 骑墙派  与潘多拉魔盒|华盛顿|古巴政府|委内瑞拉",
+      "url": "https://www.163.com/dy/article/LFKE6TAG0514R9P4.html",
+      "source": "163.com",
+      "source_type": "news",
+      "published_at": "2027-01-02T00:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-d24a21ad63f4",
+      "title": "Guyana now sells America more oil than Saudi Arabia * WorldNetDaily * by Simon August , Daily Caller News Foundation",
+      "url": "https://www.wnd.com/2027/01/guyana-now-sells-america-more-oil-than-saudi/",
+      "source": "wnd.com",
+      "source_type": "news",
+      "published_at": "2027-01-02T00:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-134693203fa5",
+      "title": "Ghana dual citizenship debate must focus on integrity – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2027/01/01/ghanas-dual-citizenship-debate-must-focus-on-integrity-4/",
+      "source": "ghanamma.com",
+      "source_type": "news",
+      "published_at": "2027-01-02T00:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
+      "facts": null,
+      "ai_interpretation": null,
+      "asset_impact": null,
+      "counter_evidence": null,
+      "change_condition": null
+    },
+    {
+      "id": "news-cb9a6240e274",
+      "title": "If I Were Entering 2027 in My 60s , Id Anchor It With These 3 Rock - Solid Dividend Stocks .",
+      "url": "https://www.aol.com/articles/were-entering-2027-60s-d-225302000.html",
+      "source": "aol.com",
+      "source_type": "news",
+      "published_at": "2027-01-02T00:00:00Z",
+      "categories": [
+        "oil"
+      ],
+      "importance": 3,
       "facts": null,
       "ai_interpretation": null,
       "asset_impact": null,
@@ -521,244 +759,6 @@
       "published_at": "2027-01-01T10:45:00Z",
       "categories": [
         "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1ca10ea651cd",
-      "title": "This chart shows Europe is ( still ) in trouble",
-      "url": "https://investinglive.com/forex/this-chart-shows-europe-is-still-in-trouble/",
-      "source": "investinglive.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T10:45:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-e848fcd71790",
-      "title": "전 세계 금융권  AI 먹통  공포 … 전산망 복구까지 버틸 대체 수단 준비",
-      "url": "https://www.fnnews.com/news/202701011701360999",
-      "source": "fnnews.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T10:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1c55b82e8791",
-      "title": "Inflation in Kenya edges up to 7 . 7 % as shilling holds steady & global rates loom",
-      "url": "https://hapakenya.com/2027/01/01/inflation-in-kenya-edges-up-to-7-7-as-shilling-holds-steady-global-rates-loom/",
-      "source": "hapakenya.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T10:15:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-1def99776e58",
-      "title": "Türkiyenin dev bankasından 2027 beklentisi ! Yıl sonu enflasyon ve faiz tahminlerini açıkladı",
-      "url": "https://www.turkiyegazetesi.com.tr/ekonomi/turkiyenin-dev-bankasindan-2027-beklentisi-yil-sonu-enflasyon-ve-faiz-tahminlerini-ac-1839780",
-      "source": "turkiyegazetesi.com.tr",
-      "source_type": "news",
-      "published_at": "2027-01-01T10:15:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-9869475a9cc0",
-      "title": "직장인도 자영업자도 … 이제는  AI 문해력  이 경쟁력",
-      "url": "https://www.koreatimes.com/article/11637597",
-      "source": "koreatimes.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T10:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-d15ebaa51d79",
-      "title": "Year in review : A look at events in July 2026",
-      "url": "https://www.wellandtribune.ca/news/canada/year-in-review-a-look-at-events-in-july-2026/article_6a3411ad-9f1a-57da-91ac-5943eb9ddf7d.html",
-      "source": "wellandtribune.ca",
-      "source_type": "news",
-      "published_at": "2027-01-01T10:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-2e6f2402373c",
-      "title": "LA 전역이 들썩 … 수퍼보울 축제 어디서 즐길까",
-      "url": "https://www.koreatimes.com/article/11637593",
-      "source": "koreatimes.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T10:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-e49050aae4a8",
-      "title": "침체 피하지만 성장세 둔화 … 고금리 · 고물가는 여전",
-      "url": "https://www.koreatimes.com/article/11637590",
-      "source": "koreatimes.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T10:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-df540abfcf67",
-      "title": "Traders price Fed rate rise in January and further move by March",
-      "url": "https://econotimes.com/Traders-price-Fed-rate-rise-in-January-and-further-move-by-March-1791191",
-      "source": "econotimes.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T09:45:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-0bdf7119416c",
-      "title": "Najveći rast dolara u poslednjih 11 godina : Evro i funta tonu",
-      "url": "https://www.blic.rs/biznis/vesti/najveci-rast-dolara-u-poslednjih-11-godina-evro-i-funta-tonu/388ydtm",
-      "source": "blic.rs",
-      "source_type": "news",
-      "published_at": "2027-01-01T09:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-f08ccee7b494",
-      "title": "刚刚 ， 利好来了 ！ 暴增258 . 5 %！",
-      "url": "https://www.163.com/dy/article/LFIRRG4S0519JFL1.html",
-      "source": "163.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T09:15:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-3a7139babd94",
-      "title": "2027年 ， 中国股市机会在哪 ?",
-      "url": "https://www.163.com/dy/article/LFIRE4BV0519DDOA.html",
-      "source": "163.com",
-      "source_type": "news",
-      "published_at": "2027-01-01T09:15:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-53202e5acd86",
-      "title": "Tonga fuel prices to decrease in January 2027",
-      "url": "https://matangitonga.to/2027/01/01/tongas-fuel-prices-decrease-january-2027",
-      "source": "matangitonga.to",
-      "source_type": "news",
-      "published_at": "2027-01-01T09:00:00Z",
-      "categories": [
-        "fx"
-      ],
-      "importance": 3,
-      "facts": null,
-      "ai_interpretation": null,
-      "asset_impact": null,
-      "counter_evidence": null,
-      "change_condition": null
-    },
-    {
-      "id": "news-84eb78e7edba",
-      "title": "押注  AI交易  买美元 ， 逃离AI泡沫也买美元 ！ 美元指数创下11年来最强年度表现 - 外汇 - 金融界",
-      "url": "https://forex.jrj.com.cn/2027/01/01150859735480.shtml",
-      "source": "forex.jrj.com.cn",
-      "source_type": "news",
-      "published_at": "2027-01-01T09:00:00Z",
-      "categories": [
-        "fx"
       ],
       "importance": 3,
       "facts": null,
